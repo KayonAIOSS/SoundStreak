@@ -1,0 +1,3942 @@
+{
+ "families": [
+  {
+   "base": "青",
+   "sound": "セイ",
+   "meaning": "blue",
+   "note": "",
+   "members": [
+    {
+     "k": "清",
+     "r": "セイ",
+     "m": "pure",
+     "f": "same"
+    },
+    {
+     "k": "晴",
+     "r": "セイ",
+     "m": "clear weather",
+     "f": "same"
+    },
+    {
+     "k": "精",
+     "r": "セイ",
+     "m": "spirit, refined",
+     "f": "same"
+    },
+    {
+     "k": "静",
+     "r": "セイ",
+     "m": "quiet",
+     "f": "same"
+    },
+    {
+     "k": "請",
+     "r": "セイ",
+     "m": "request",
+     "f": "same"
+    },
+    {
+     "k": "情",
+     "r": "ジョウ",
+     "m": "feelings",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "寺",
+   "sound": "ジ",
+   "meaning": "temple",
+   "note": "",
+   "members": [
+    {
+     "k": "時",
+     "r": "ジ",
+     "m": "time",
+     "f": "same"
+    },
+    {
+     "k": "持",
+     "r": "ジ",
+     "m": "hold",
+     "f": "same"
+    },
+    {
+     "k": "侍",
+     "r": "ジ",
+     "m": "samurai",
+     "f": "same"
+    },
+    {
+     "k": "詩",
+     "r": "シ",
+     "m": "poem",
+     "f": "close"
+    },
+    {
+     "k": "特",
+     "r": "トク",
+     "m": "special",
+     "f": "odd"
+    },
+    {
+     "k": "等",
+     "r": "トウ",
+     "m": "equal, etc.",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "生",
+   "sound": "セイ",
+   "meaning": "life",
+   "note": "also ショウ",
+   "members": [
+    {
+     "k": "性",
+     "r": "セイ",
+     "m": "nature, sex",
+     "f": "same"
+    },
+    {
+     "k": "星",
+     "r": "セイ",
+     "m": "star",
+     "f": "same"
+    },
+    {
+     "k": "姓",
+     "r": "セイ",
+     "m": "surname",
+     "f": "same"
+    },
+    {
+     "k": "牲",
+     "r": "セイ",
+     "m": "sacrifice",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "正",
+   "sound": "セイ",
+   "meaning": "correct",
+   "note": "also ショウ",
+   "members": [
+    {
+     "k": "政",
+     "r": "セイ",
+     "m": "politics",
+     "f": "same"
+    },
+    {
+     "k": "整",
+     "r": "セイ",
+     "m": "arrange",
+     "f": "same"
+    },
+    {
+     "k": "征",
+     "r": "セイ",
+     "m": "conquer",
+     "f": "same"
+    },
+    {
+     "k": "証",
+     "r": "ショウ",
+     "m": "proof",
+     "f": "close"
+    },
+    {
+     "k": "症",
+     "r": "ショウ",
+     "m": "symptom",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "成",
+   "sound": "セイ",
+   "meaning": "become",
+   "note": "also ジョウ",
+   "members": [
+    {
+     "k": "誠",
+     "r": "セイ",
+     "m": "sincerity",
+     "f": "same"
+    },
+    {
+     "k": "盛",
+     "r": "セイ",
+     "m": "prosper, heap",
+     "f": "same"
+    },
+    {
+     "k": "城",
+     "r": "ジョウ",
+     "m": "castle",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "方",
+   "sound": "ホウ",
+   "meaning": "direction",
+   "note": "",
+   "members": [
+    {
+     "k": "放",
+     "r": "ホウ",
+     "m": "release",
+     "f": "same"
+    },
+    {
+     "k": "訪",
+     "r": "ホウ",
+     "m": "visit",
+     "f": "same"
+    },
+    {
+     "k": "芳",
+     "r": "ホウ",
+     "m": "fragrant",
+     "f": "same"
+    },
+    {
+     "k": "防",
+     "r": "ボウ",
+     "m": "defend",
+     "f": "close"
+    },
+    {
+     "k": "妨",
+     "r": "ボウ",
+     "m": "obstruct",
+     "f": "close"
+    },
+    {
+     "k": "房",
+     "r": "ボウ",
+     "m": "room, tassel",
+     "f": "close"
+    },
+    {
+     "k": "肪",
+     "r": "ボウ",
+     "m": "fat",
+     "f": "close"
+    },
+    {
+     "k": "紡",
+     "r": "ボウ",
+     "m": "spin thread",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "包",
+   "sound": "ホウ",
+   "meaning": "wrap",
+   "note": "",
+   "members": [
+    {
+     "k": "抱",
+     "r": "ホウ",
+     "m": "embrace",
+     "f": "same"
+    },
+    {
+     "k": "泡",
+     "r": "ホウ",
+     "m": "bubble",
+     "f": "same"
+    },
+    {
+     "k": "胞",
+     "r": "ホウ",
+     "m": "cell (biology)",
+     "f": "same"
+    },
+    {
+     "k": "砲",
+     "r": "ホウ",
+     "m": "cannon",
+     "f": "same"
+    },
+    {
+     "k": "飽",
+     "r": "ホウ",
+     "m": "full, bored",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "交",
+   "sound": "コウ",
+   "meaning": "mix",
+   "note": "",
+   "members": [
+    {
+     "k": "校",
+     "r": "コウ",
+     "m": "school",
+     "f": "same"
+    },
+    {
+     "k": "効",
+     "r": "コウ",
+     "m": "effect",
+     "f": "same"
+    },
+    {
+     "k": "郊",
+     "r": "コウ",
+     "m": "suburb",
+     "f": "same"
+    },
+    {
+     "k": "絞",
+     "r": "コウ",
+     "m": "wring",
+     "f": "same"
+    },
+    {
+     "k": "較",
+     "r": "カク",
+     "m": "compare",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "工",
+   "sound": "コウ",
+   "meaning": "craft",
+   "note": "also ク",
+   "members": [
+    {
+     "k": "功",
+     "r": "コウ",
+     "m": "achievement",
+     "f": "same"
+    },
+    {
+     "k": "紅",
+     "r": "コウ",
+     "m": "crimson",
+     "f": "same"
+    },
+    {
+     "k": "攻",
+     "r": "コウ",
+     "m": "attack",
+     "f": "same"
+    },
+    {
+     "k": "江",
+     "r": "コウ",
+     "m": "inlet",
+     "f": "same"
+    },
+    {
+     "k": "項",
+     "r": "コウ",
+     "m": "item, clause",
+     "f": "same"
+    },
+    {
+     "k": "控",
+     "r": "コウ",
+     "m": "hold back",
+     "f": "same"
+    },
+    {
+     "k": "空",
+     "r": "クウ",
+     "m": "sky, empty",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "古",
+   "sound": "コ",
+   "meaning": "old",
+   "note": "",
+   "members": [
+    {
+     "k": "固",
+     "r": "コ",
+     "m": "hard, firm",
+     "f": "same"
+    },
+    {
+     "k": "個",
+     "r": "コ",
+     "m": "individual",
+     "f": "same"
+    },
+    {
+     "k": "故",
+     "r": "コ",
+     "m": "reason; the late",
+     "f": "same"
+    },
+    {
+     "k": "湖",
+     "r": "コ",
+     "m": "lake",
+     "f": "same"
+    },
+    {
+     "k": "枯",
+     "r": "コ",
+     "m": "wither",
+     "f": "same"
+    },
+    {
+     "k": "苦",
+     "r": "ク",
+     "m": "suffering",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "化",
+   "sound": "カ",
+   "meaning": "change",
+   "note": "",
+   "members": [
+    {
+     "k": "花",
+     "r": "カ",
+     "m": "flower",
+     "f": "same"
+    },
+    {
+     "k": "貨",
+     "r": "カ",
+     "m": "goods",
+     "f": "same"
+    },
+    {
+     "k": "靴",
+     "r": "カ",
+     "m": "shoes",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "可",
+   "sound": "カ",
+   "meaning": "possible",
+   "note": "",
+   "members": [
+    {
+     "k": "何",
+     "r": "カ",
+     "m": "what",
+     "f": "same"
+    },
+    {
+     "k": "河",
+     "r": "カ",
+     "m": "river",
+     "f": "same"
+    },
+    {
+     "k": "歌",
+     "r": "カ",
+     "m": "song",
+     "f": "same"
+    },
+    {
+     "k": "荷",
+     "r": "カ",
+     "m": "cargo",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "果",
+   "sound": "カ",
+   "meaning": "fruit, result",
+   "note": "",
+   "members": [
+    {
+     "k": "課",
+     "r": "カ",
+     "m": "section, lesson",
+     "f": "same"
+    },
+    {
+     "k": "菓",
+     "r": "カ",
+     "m": "sweets",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "加",
+   "sound": "カ",
+   "meaning": "add",
+   "note": "",
+   "members": [
+    {
+     "k": "架",
+     "r": "カ",
+     "m": "shelf, bridge",
+     "f": "same"
+    },
+    {
+     "k": "賀",
+     "r": "ガ",
+     "m": "congratulations",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "召",
+   "sound": "ショウ",
+   "meaning": "summon",
+   "note": "",
+   "members": [
+    {
+     "k": "招",
+     "r": "ショウ",
+     "m": "invite",
+     "f": "same"
+    },
+    {
+     "k": "紹",
+     "r": "ショウ",
+     "m": "introduce",
+     "f": "same"
+    },
+    {
+     "k": "照",
+     "r": "ショウ",
+     "m": "illuminate",
+     "f": "same"
+    },
+    {
+     "k": "昭",
+     "r": "ショウ",
+     "m": "bright (Shōwa)",
+     "f": "same"
+    },
+    {
+     "k": "沼",
+     "r": "ショウ",
+     "m": "swamp",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "長",
+   "sound": "チョウ",
+   "meaning": "long",
+   "note": "",
+   "members": [
+    {
+     "k": "張",
+     "r": "チョウ",
+     "m": "stretch",
+     "f": "same"
+    },
+    {
+     "k": "帳",
+     "r": "チョウ",
+     "m": "notebook",
+     "f": "same"
+    },
+    {
+     "k": "脹",
+     "r": "チョウ",
+     "m": "swell",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "官",
+   "sound": "カン",
+   "meaning": "official",
+   "note": "",
+   "members": [
+    {
+     "k": "管",
+     "r": "カン",
+     "m": "pipe, manage",
+     "f": "same"
+    },
+    {
+     "k": "館",
+     "r": "カン",
+     "m": "building, hall",
+     "f": "same"
+    },
+    {
+     "k": "棺",
+     "r": "カン",
+     "m": "coffin",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "門",
+   "sound": "モン",
+   "meaning": "gate",
+   "note": "",
+   "members": [
+    {
+     "k": "問",
+     "r": "モン",
+     "m": "question",
+     "f": "same"
+    },
+    {
+     "k": "悶",
+     "r": "モン",
+     "m": "agony",
+     "f": "same"
+    },
+    {
+     "k": "聞",
+     "r": "ブン",
+     "m": "hear",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "反",
+   "sound": "ハン",
+   "meaning": "oppose",
+   "note": "",
+   "members": [
+    {
+     "k": "坂",
+     "r": "ハン",
+     "m": "slope",
+     "f": "same"
+    },
+    {
+     "k": "板",
+     "r": "ハン",
+     "m": "board",
+     "f": "same"
+    },
+    {
+     "k": "版",
+     "r": "ハン",
+     "m": "edition, printing",
+     "f": "same"
+    },
+    {
+     "k": "飯",
+     "r": "ハン",
+     "m": "meal, rice",
+     "f": "same"
+    },
+    {
+     "k": "販",
+     "r": "ハン",
+     "m": "sell",
+     "f": "same"
+    },
+    {
+     "k": "返",
+     "r": "ヘン",
+     "m": "return",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "半",
+   "sound": "ハン",
+   "meaning": "half",
+   "note": "",
+   "members": [
+    {
+     "k": "判",
+     "r": "ハン",
+     "m": "judge",
+     "f": "same"
+    },
+    {
+     "k": "伴",
+     "r": "ハン",
+     "m": "accompany",
+     "f": "same"
+    },
+    {
+     "k": "畔",
+     "r": "ハン",
+     "m": "shore",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "白",
+   "sound": "ハク",
+   "meaning": "white",
+   "note": "",
+   "members": [
+    {
+     "k": "泊",
+     "r": "ハク",
+     "m": "stay overnight",
+     "f": "same"
+    },
+    {
+     "k": "拍",
+     "r": "ハク",
+     "m": "clap, beat",
+     "f": "same"
+    },
+    {
+     "k": "迫",
+     "r": "ハク",
+     "m": "press, urge",
+     "f": "same"
+    },
+    {
+     "k": "舶",
+     "r": "ハク",
+     "m": "ship",
+     "f": "same"
+    },
+    {
+     "k": "伯",
+     "r": "ハク",
+     "m": "count; aunt/uncle",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "同",
+   "sound": "ドウ",
+   "meaning": "same",
+   "note": "",
+   "members": [
+    {
+     "k": "銅",
+     "r": "ドウ",
+     "m": "copper",
+     "f": "same"
+    },
+    {
+     "k": "洞",
+     "r": "ドウ",
+     "m": "cave",
+     "f": "same"
+    },
+    {
+     "k": "胴",
+     "r": "ドウ",
+     "m": "torso",
+     "f": "same"
+    },
+    {
+     "k": "筒",
+     "r": "トウ",
+     "m": "tube",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "中",
+   "sound": "チュウ",
+   "meaning": "middle",
+   "note": "",
+   "members": [
+    {
+     "k": "仲",
+     "r": "チュウ",
+     "m": "relationship",
+     "f": "same"
+    },
+    {
+     "k": "沖",
+     "r": "チュウ",
+     "m": "offshore",
+     "f": "same"
+    },
+    {
+     "k": "忠",
+     "r": "チュウ",
+     "m": "loyalty",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "主",
+   "sound": "シュ",
+   "meaning": "master",
+   "note": "Members rhyme on -ュウ rather than matching exactly.",
+   "members": [
+    {
+     "k": "住",
+     "r": "ジュウ",
+     "m": "live, reside",
+     "f": "close"
+    },
+    {
+     "k": "注",
+     "r": "チュウ",
+     "m": "pour, note",
+     "f": "close"
+    },
+    {
+     "k": "柱",
+     "r": "チュウ",
+     "m": "pillar",
+     "f": "close"
+    },
+    {
+     "k": "駐",
+     "r": "チュウ",
+     "m": "park, be stationed",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "申",
+   "sound": "シン",
+   "meaning": "say (humbly)",
+   "note": "",
+   "members": [
+    {
+     "k": "神",
+     "r": "シン",
+     "m": "god",
+     "f": "same"
+    },
+    {
+     "k": "紳",
+     "r": "シン",
+     "m": "gentleman",
+     "f": "same"
+    },
+    {
+     "k": "伸",
+     "r": "シン",
+     "m": "stretch",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "真",
+   "sound": "シン",
+   "meaning": "true",
+   "note": "",
+   "members": [
+    {
+     "k": "慎",
+     "r": "シン",
+     "m": "careful",
+     "f": "same"
+    },
+    {
+     "k": "鎮",
+     "r": "チン",
+     "m": "calm, suppress",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "義",
+   "sound": "ギ",
+   "meaning": "righteousness",
+   "note": "",
+   "members": [
+    {
+     "k": "議",
+     "r": "ギ",
+     "m": "discuss",
+     "f": "same"
+    },
+    {
+     "k": "儀",
+     "r": "ギ",
+     "m": "ceremony",
+     "f": "same"
+    },
+    {
+     "k": "犠",
+     "r": "ギ",
+     "m": "sacrifice",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "我",
+   "sound": "ガ",
+   "meaning": "I, self",
+   "note": "",
+   "members": [
+    {
+     "k": "餓",
+     "r": "ガ",
+     "m": "starve",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "苗",
+   "sound": "ビョウ",
+   "meaning": "seedling",
+   "note": "",
+   "members": [
+    {
+     "k": "描",
+     "r": "ビョウ",
+     "m": "draw",
+     "f": "same"
+    },
+    {
+     "k": "猫",
+     "r": "ビョウ",
+     "m": "cat",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "令",
+   "sound": "レイ",
+   "meaning": "order",
+   "note": "",
+   "members": [
+    {
+     "k": "冷",
+     "r": "レイ",
+     "m": "cold",
+     "f": "same"
+    },
+    {
+     "k": "齢",
+     "r": "レイ",
+     "m": "age",
+     "f": "same"
+    },
+    {
+     "k": "零",
+     "r": "レイ",
+     "m": "zero",
+     "f": "same"
+    },
+    {
+     "k": "鈴",
+     "r": "レイ",
+     "m": "bell",
+     "f": "same"
+    },
+    {
+     "k": "領",
+     "r": "リョウ",
+     "m": "territory",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "里",
+   "sound": "リ",
+   "meaning": "village",
+   "note": "",
+   "members": [
+    {
+     "k": "理",
+     "r": "リ",
+     "m": "reason, logic",
+     "f": "same"
+    },
+    {
+     "k": "裏",
+     "r": "リ",
+     "m": "back side",
+     "f": "same"
+    },
+    {
+     "k": "埋",
+     "r": "マイ",
+     "m": "bury",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "列",
+   "sound": "レツ",
+   "meaning": "row",
+   "note": "",
+   "members": [
+    {
+     "k": "烈",
+     "r": "レツ",
+     "m": "violent",
+     "f": "same"
+    },
+    {
+     "k": "裂",
+     "r": "レツ",
+     "m": "split",
+     "f": "same"
+    },
+    {
+     "k": "例",
+     "r": "レイ",
+     "m": "example",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "侖",
+   "sound": "リン",
+   "meaning": "(order)",
+   "note": "The base is only a part, not a word on its own.",
+   "members": [
+    {
+     "k": "輪",
+     "r": "リン",
+     "m": "ring, wheel",
+     "f": "same"
+    },
+    {
+     "k": "倫",
+     "r": "リン",
+     "m": "ethics",
+     "f": "same"
+    },
+    {
+     "k": "論",
+     "r": "ロン",
+     "m": "argument, theory",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "及",
+   "sound": "キュウ",
+   "meaning": "reach",
+   "note": "",
+   "members": [
+    {
+     "k": "級",
+     "r": "キュウ",
+     "m": "rank, class",
+     "f": "same"
+    },
+    {
+     "k": "吸",
+     "r": "キュウ",
+     "m": "inhale",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "求",
+   "sound": "キュウ",
+   "meaning": "seek",
+   "note": "",
+   "members": [
+    {
+     "k": "球",
+     "r": "キュウ",
+     "m": "ball",
+     "f": "same"
+    },
+    {
+     "k": "救",
+     "r": "キュウ",
+     "m": "rescue",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "采",
+   "sound": "サイ",
+   "meaning": "gather",
+   "note": "",
+   "members": [
+    {
+     "k": "採",
+     "r": "サイ",
+     "m": "pick, adopt",
+     "f": "same"
+    },
+    {
+     "k": "菜",
+     "r": "サイ",
+     "m": "vegetable",
+     "f": "same"
+    },
+    {
+     "k": "彩",
+     "r": "サイ",
+     "m": "colour",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "才",
+   "sound": "サイ",
+   "meaning": "talent",
+   "note": "",
+   "members": [
+    {
+     "k": "材",
+     "r": "ザイ",
+     "m": "material",
+     "f": "close"
+    },
+    {
+     "k": "財",
+     "r": "ザイ",
+     "m": "wealth",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "司",
+   "sound": "シ",
+   "meaning": "administer",
+   "note": "",
+   "members": [
+    {
+     "k": "詞",
+     "r": "シ",
+     "m": "words; part of speech",
+     "f": "same"
+    },
+    {
+     "k": "飼",
+     "r": "シ",
+     "m": "keep (animals)",
+     "f": "same"
+    },
+    {
+     "k": "伺",
+     "r": "シ",
+     "m": "ask (humbly)",
+     "f": "same"
+    },
+    {
+     "k": "嗣",
+     "r": "シ",
+     "m": "heir",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "次",
+   "sound": "ジ",
+   "meaning": "next",
+   "note": "also シ",
+   "members": [
+    {
+     "k": "姿",
+     "r": "シ",
+     "m": "figure, form",
+     "f": "same"
+    },
+    {
+     "k": "資",
+     "r": "シ",
+     "m": "resources",
+     "f": "same"
+    },
+    {
+     "k": "諮",
+     "r": "シ",
+     "m": "consult",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "付",
+   "sound": "フ",
+   "meaning": "attach",
+   "note": "",
+   "members": [
+    {
+     "k": "府",
+     "r": "フ",
+     "m": "government office",
+     "f": "same"
+    },
+    {
+     "k": "符",
+     "r": "フ",
+     "m": "sign, ticket",
+     "f": "same"
+    },
+    {
+     "k": "附",
+     "r": "フ",
+     "m": "attach",
+     "f": "same"
+    },
+    {
+     "k": "腐",
+     "r": "フ",
+     "m": "rot",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "复",
+   "sound": "フク",
+   "meaning": "(repeat)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "復",
+     "r": "フク",
+     "m": "return, restore",
+     "f": "same"
+    },
+    {
+     "k": "腹",
+     "r": "フク",
+     "m": "belly",
+     "f": "same"
+    },
+    {
+     "k": "複",
+     "r": "フク",
+     "m": "multiple",
+     "f": "same"
+    },
+    {
+     "k": "覆",
+     "r": "フク",
+     "m": "overturn, cover",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "畐",
+   "sound": "フク",
+   "meaning": "(full)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "福",
+     "r": "フク",
+     "m": "fortune",
+     "f": "same"
+    },
+    {
+     "k": "副",
+     "r": "フク",
+     "m": "vice-, secondary",
+     "f": "same"
+    },
+    {
+     "k": "幅",
+     "r": "フク",
+     "m": "width",
+     "f": "same"
+    },
+    {
+     "k": "富",
+     "r": "フ",
+     "m": "wealth",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "冓",
+   "sound": "コウ",
+   "meaning": "(framework)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "構",
+     "r": "コウ",
+     "m": "construct",
+     "f": "same"
+    },
+    {
+     "k": "講",
+     "r": "コウ",
+     "m": "lecture",
+     "f": "same"
+    },
+    {
+     "k": "購",
+     "r": "コウ",
+     "m": "purchase",
+     "f": "same"
+    },
+    {
+     "k": "溝",
+     "r": "コウ",
+     "m": "ditch",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "right side of 検",
+   "sound": "ケン",
+   "meaning": "(all)",
+   "note": "This base has no everyday character of its own; spot it as the right side of 検.",
+   "members": [
+    {
+     "k": "検",
+     "r": "ケン",
+     "m": "examine",
+     "f": "same"
+    },
+    {
+     "k": "険",
+     "r": "ケン",
+     "m": "steep, danger",
+     "f": "same"
+    },
+    {
+     "k": "験",
+     "r": "ケン",
+     "m": "test",
+     "f": "same"
+    },
+    {
+     "k": "剣",
+     "r": "ケン",
+     "m": "sword",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "建",
+   "sound": "ケン",
+   "meaning": "build",
+   "note": "",
+   "members": [
+    {
+     "k": "健",
+     "r": "ケン",
+     "m": "health",
+     "f": "same"
+    },
+    {
+     "k": "鍵",
+     "r": "ケン",
+     "m": "key",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "兼",
+   "sound": "ケン",
+   "meaning": "concurrently",
+   "note": "",
+   "members": [
+    {
+     "k": "嫌",
+     "r": "ケン",
+     "m": "dislike",
+     "f": "same"
+    },
+    {
+     "k": "謙",
+     "r": "ケン",
+     "m": "modest",
+     "f": "same"
+    },
+    {
+     "k": "廉",
+     "r": "レン",
+     "m": "cheap, honest",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "帝",
+   "sound": "テイ",
+   "meaning": "emperor",
+   "note": "",
+   "members": [
+    {
+     "k": "締",
+     "r": "テイ",
+     "m": "tighten",
+     "f": "same"
+    },
+    {
+     "k": "諦",
+     "r": "テイ",
+     "m": "give up",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "廷",
+   "sound": "テイ",
+   "meaning": "court",
+   "note": "",
+   "members": [
+    {
+     "k": "庭",
+     "r": "テイ",
+     "m": "garden",
+     "f": "same"
+    },
+    {
+     "k": "艇",
+     "r": "テイ",
+     "m": "boat",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "票",
+   "sound": "ヒョウ",
+   "meaning": "ballot",
+   "note": "",
+   "members": [
+    {
+     "k": "標",
+     "r": "ヒョウ",
+     "m": "sign, mark",
+     "f": "same"
+    },
+    {
+     "k": "漂",
+     "r": "ヒョウ",
+     "m": "drift",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "啇",
+   "sound": "テキ",
+   "meaning": "(base)",
+   "note": "The base is only a part: the right side of 適.",
+   "members": [
+    {
+     "k": "適",
+     "r": "テキ",
+     "m": "suitable",
+     "f": "same"
+    },
+    {
+     "k": "敵",
+     "r": "テキ",
+     "m": "enemy",
+     "f": "same"
+    },
+    {
+     "k": "摘",
+     "r": "テキ",
+     "m": "pluck",
+     "f": "same"
+    },
+    {
+     "k": "滴",
+     "r": "テキ",
+     "m": "drop",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "則",
+   "sound": "ソク",
+   "meaning": "rule",
+   "note": "",
+   "members": [
+    {
+     "k": "側",
+     "r": "ソク",
+     "m": "side",
+     "f": "same"
+    },
+    {
+     "k": "測",
+     "r": "ソク",
+     "m": "measure",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "旦",
+   "sound": "タン",
+   "meaning": "dawn",
+   "note": "",
+   "members": [
+    {
+     "k": "担",
+     "r": "タン",
+     "m": "carry, bear",
+     "f": "same"
+    },
+    {
+     "k": "胆",
+     "r": "タン",
+     "m": "gall, nerve",
+     "f": "same"
+    },
+    {
+     "k": "但",
+     "r": "タン",
+     "m": "however",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "監",
+   "sound": "カン",
+   "meaning": "oversee",
+   "note": "",
+   "members": [
+    {
+     "k": "鑑",
+     "r": "カン",
+     "m": "mirror, model",
+     "f": "same"
+    },
+    {
+     "k": "艦",
+     "r": "カン",
+     "m": "warship",
+     "f": "same"
+    },
+    {
+     "k": "濫",
+     "r": "ラン",
+     "m": "overflow",
+     "f": "odd"
+    },
+    {
+     "k": "藍",
+     "r": "ラン",
+     "m": "indigo",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "干",
+   "sound": "カン",
+   "meaning": "dry",
+   "note": "",
+   "members": [
+    {
+     "k": "刊",
+     "r": "カン",
+     "m": "publish",
+     "f": "same"
+    },
+    {
+     "k": "汗",
+     "r": "カン",
+     "m": "sweat",
+     "f": "same"
+    },
+    {
+     "k": "幹",
+     "r": "カン",
+     "m": "trunk",
+     "f": "same"
+    },
+    {
+     "k": "肝",
+     "r": "カン",
+     "m": "liver",
+     "f": "same"
+    },
+    {
+     "k": "岸",
+     "r": "ガン",
+     "m": "shore",
+     "f": "close"
+    },
+    {
+     "k": "軒",
+     "r": "ケン",
+     "m": "eaves",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "奂",
+   "sound": "カン",
+   "meaning": "(bright)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "換",
+     "r": "カン",
+     "m": "exchange",
+     "f": "same"
+    },
+    {
+     "k": "喚",
+     "r": "カン",
+     "m": "call out",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "己",
+   "sound": "キ",
+   "meaning": "self",
+   "note": "also コ",
+   "members": [
+    {
+     "k": "記",
+     "r": "キ",
+     "m": "record",
+     "f": "same"
+    },
+    {
+     "k": "紀",
+     "r": "キ",
+     "m": "chronicle",
+     "f": "same"
+    },
+    {
+     "k": "起",
+     "r": "キ",
+     "m": "wake, rise",
+     "f": "same"
+    },
+    {
+     "k": "忌",
+     "r": "キ",
+     "m": "mourning, avoid",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "奇",
+   "sound": "キ",
+   "meaning": "strange",
+   "note": "",
+   "members": [
+    {
+     "k": "寄",
+     "r": "キ",
+     "m": "approach, drop by",
+     "f": "same"
+    },
+    {
+     "k": "騎",
+     "r": "キ",
+     "m": "ride (a horse)",
+     "f": "same"
+    },
+    {
+     "k": "椅",
+     "r": "イ",
+     "m": "chair",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "其",
+   "sound": "キ",
+   "meaning": "(that)",
+   "note": "",
+   "members": [
+    {
+     "k": "期",
+     "r": "キ",
+     "m": "period",
+     "f": "same"
+    },
+    {
+     "k": "旗",
+     "r": "キ",
+     "m": "flag",
+     "f": "same"
+    },
+    {
+     "k": "棋",
+     "r": "キ",
+     "m": "shogi",
+     "f": "same"
+    },
+    {
+     "k": "基",
+     "r": "キ",
+     "m": "foundation",
+     "f": "same"
+    },
+    {
+     "k": "欺",
+     "r": "ギ",
+     "m": "deceive",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "巨",
+   "sound": "キョ",
+   "meaning": "huge",
+   "note": "",
+   "members": [
+    {
+     "k": "拒",
+     "r": "キョ",
+     "m": "refuse",
+     "f": "same"
+    },
+    {
+     "k": "距",
+     "r": "キョ",
+     "m": "distance",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "竟",
+   "sound": "キョウ",
+   "meaning": "after all",
+   "note": "",
+   "members": [
+    {
+     "k": "境",
+     "r": "キョウ",
+     "m": "border",
+     "f": "same"
+    },
+    {
+     "k": "鏡",
+     "r": "キョウ",
+     "m": "mirror",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "侯",
+   "sound": "コウ",
+   "meaning": "marquis",
+   "note": "",
+   "members": [
+    {
+     "k": "候",
+     "r": "コウ",
+     "m": "season, candidate",
+     "f": "same"
+    },
+    {
+     "k": "喉",
+     "r": "コウ",
+     "m": "throat",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "孝",
+   "sound": "コウ",
+   "meaning": "filial piety",
+   "note": "",
+   "members": [
+    {
+     "k": "酵",
+     "r": "コウ",
+     "m": "ferment",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "袁",
+   "sound": "エン",
+   "meaning": "(long robe)",
+   "note": "",
+   "members": [
+    {
+     "k": "遠",
+     "r": "エン",
+     "m": "far",
+     "f": "same"
+    },
+    {
+     "k": "園",
+     "r": "エン",
+     "m": "garden",
+     "f": "same"
+    },
+    {
+     "k": "猿",
+     "r": "エン",
+     "m": "monkey",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "永",
+   "sound": "エイ",
+   "meaning": "eternal",
+   "note": "",
+   "members": [
+    {
+     "k": "泳",
+     "r": "エイ",
+     "m": "swim",
+     "f": "same"
+    },
+    {
+     "k": "詠",
+     "r": "エイ",
+     "m": "recite (a poem)",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "安",
+   "sound": "アン",
+   "meaning": "peace, cheap",
+   "note": "",
+   "members": [
+    {
+     "k": "案",
+     "r": "アン",
+     "m": "plan, proposal",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "韋",
+   "sound": "イ",
+   "meaning": "(leather)",
+   "note": "",
+   "members": [
+    {
+     "k": "違",
+     "r": "イ",
+     "m": "differ",
+     "f": "same"
+    },
+    {
+     "k": "偉",
+     "r": "イ",
+     "m": "great",
+     "f": "same"
+    },
+    {
+     "k": "緯",
+     "r": "イ",
+     "m": "latitude",
+     "f": "same"
+    },
+    {
+     "k": "衛",
+     "r": "エイ",
+     "m": "guard",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "屈",
+   "sound": "クツ",
+   "meaning": "bend",
+   "note": "",
+   "members": [
+    {
+     "k": "掘",
+     "r": "クツ",
+     "m": "dig",
+     "f": "same"
+    },
+    {
+     "k": "窟",
+     "r": "クツ",
+     "m": "cave",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "乍",
+   "sound": "サ",
+   "meaning": "(sudden)",
+   "note": "also サク",
+   "members": [
+    {
+     "k": "作",
+     "r": "サク",
+     "m": "make",
+     "f": "same"
+    },
+    {
+     "k": "昨",
+     "r": "サク",
+     "m": "yesterday, last",
+     "f": "same"
+    },
+    {
+     "k": "酢",
+     "r": "サク",
+     "m": "vinegar",
+     "f": "same"
+    },
+    {
+     "k": "搾",
+     "r": "サク",
+     "m": "squeeze",
+     "f": "same"
+    },
+    {
+     "k": "詐",
+     "r": "サ",
+     "m": "deceive",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "受",
+   "sound": "ジュ",
+   "meaning": "receive",
+   "note": "",
+   "members": [
+    {
+     "k": "授",
+     "r": "ジュ",
+     "m": "grant, teach",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "末",
+   "sound": "マツ",
+   "meaning": "end",
+   "note": "",
+   "members": [
+    {
+     "k": "抹",
+     "r": "マツ",
+     "m": "erase; powder (抹茶)",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "要",
+   "sound": "ヨウ",
+   "meaning": "need",
+   "note": "",
+   "members": [
+    {
+     "k": "腰",
+     "r": "ヨウ",
+     "m": "waist, lower back",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "象",
+   "sound": "ゾウ",
+   "meaning": "elephant, image",
+   "note": "also ショウ",
+   "members": [
+    {
+     "k": "像",
+     "r": "ゾウ",
+     "m": "statue, image",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "告",
+   "sound": "コク",
+   "meaning": "announce",
+   "note": "",
+   "members": [
+    {
+     "k": "酷",
+     "r": "コク",
+     "m": "cruel",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "系",
+   "sound": "ケイ",
+   "meaning": "system",
+   "note": "",
+   "members": [
+    {
+     "k": "係",
+     "r": "ケイ",
+     "m": "person in charge",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "未",
+   "sound": "ミ",
+   "meaning": "not yet",
+   "note": "",
+   "members": [
+    {
+     "k": "味",
+     "r": "ミ",
+     "m": "taste",
+     "f": "same"
+    },
+    {
+     "k": "魅",
+     "r": "ミ",
+     "m": "charm",
+     "f": "same"
+    },
+    {
+     "k": "妹",
+     "r": "マイ",
+     "m": "younger sister",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "曼",
+   "sound": "マン",
+   "meaning": "(long)",
+   "note": "",
+   "members": [
+    {
+     "k": "慢",
+     "r": "マン",
+     "m": "lazy, arrogant",
+     "f": "same"
+    },
+    {
+     "k": "漫",
+     "r": "マン",
+     "m": "rambling (漫画 manga)",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "賁",
+   "sound": "フン",
+   "meaning": "(decorate)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "噴",
+     "r": "フン",
+     "m": "erupt",
+     "f": "same"
+    },
+    {
+     "k": "墳",
+     "r": "フン",
+     "m": "burial mound",
+     "f": "same"
+    },
+    {
+     "k": "憤",
+     "r": "フン",
+     "m": "resent",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "辟",
+   "sound": "ヘキ",
+   "meaning": "(avoid)",
+   "note": "",
+   "members": [
+    {
+     "k": "壁",
+     "r": "ヘキ",
+     "m": "wall",
+     "f": "same"
+    },
+    {
+     "k": "癖",
+     "r": "ヘキ",
+     "m": "habit",
+     "f": "same"
+    },
+    {
+     "k": "避",
+     "r": "ヒ",
+     "m": "avoid",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "相",
+   "sound": "ソウ",
+   "meaning": "mutual",
+   "note": "also ショウ",
+   "members": [
+    {
+     "k": "想",
+     "r": "ソウ",
+     "m": "think, imagine (妄想)",
+     "f": "same"
+    },
+    {
+     "k": "霜",
+     "r": "ソウ",
+     "m": "frost",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "倉",
+   "sound": "ソウ",
+   "meaning": "storehouse",
+   "note": "",
+   "members": [
+    {
+     "k": "創",
+     "r": "ソウ",
+     "m": "create",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "責",
+   "sound": "セキ",
+   "meaning": "blame",
+   "note": "",
+   "members": [
+    {
+     "k": "積",
+     "r": "セキ",
+     "m": "pile up",
+     "f": "same"
+    },
+    {
+     "k": "績",
+     "r": "セキ",
+     "m": "achievement",
+     "f": "same"
+    },
+    {
+     "k": "債",
+     "r": "サイ",
+     "m": "debt",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "朱",
+   "sound": "シュ",
+   "meaning": "vermilion",
+   "note": "",
+   "members": [
+    {
+     "k": "珠",
+     "r": "シュ",
+     "m": "pearl",
+     "f": "same"
+    },
+    {
+     "k": "殊",
+     "r": "シュ",
+     "m": "especially",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "東",
+   "sound": "トウ",
+   "meaning": "east",
+   "note": "",
+   "members": [
+    {
+     "k": "凍",
+     "r": "トウ",
+     "m": "freeze",
+     "f": "same"
+    },
+    {
+     "k": "棟",
+     "r": "トウ",
+     "m": "ridge, building",
+     "f": "same"
+    },
+    {
+     "k": "陳",
+     "r": "チン",
+     "m": "exhibit, state",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "弋",
+   "sound": "ダイ",
+   "meaning": "(stake)",
+   "note": "弋 itself reads ヨク and is rare; its members read ダイ or タイ.",
+   "members": [
+    {
+     "k": "代",
+     "r": "ダイ",
+     "m": "generation, replace",
+     "f": "same"
+    },
+    {
+     "k": "貸",
+     "r": "タイ",
+     "m": "lend",
+     "f": "close"
+    },
+    {
+     "k": "袋",
+     "r": "タイ",
+     "m": "bag",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "泉",
+   "sound": "セン",
+   "meaning": "spring (water)",
+   "note": "",
+   "members": [
+    {
+     "k": "線",
+     "r": "セン",
+     "m": "line",
+     "f": "same"
+    },
+    {
+     "k": "腺",
+     "r": "セン",
+     "m": "gland",
+     "f": "same"
+    }
+   ]
+  },
+  {
+   "base": "戋",
+   "sound": "セン",
+   "meaning": "(small)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "浅",
+     "r": "セン",
+     "m": "shallow",
+     "f": "same"
+    },
+    {
+     "k": "銭",
+     "r": "セン",
+     "m": "coin",
+     "f": "same"
+    },
+    {
+     "k": "践",
+     "r": "セン",
+     "m": "put into practice",
+     "f": "same"
+    },
+    {
+     "k": "残",
+     "r": "ザン",
+     "m": "remain",
+     "f": "close"
+    },
+    {
+     "k": "桟",
+     "r": "サン",
+     "m": "pier",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "原",
+   "sound": "ゲン",
+   "meaning": "origin, plain",
+   "note": "",
+   "members": [
+    {
+     "k": "源",
+     "r": "ゲン",
+     "m": "source",
+     "f": "same"
+    },
+    {
+     "k": "願",
+     "r": "ガン",
+     "m": "wish",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "元",
+   "sound": "ゲン",
+   "meaning": "origin",
+   "note": "also ガン",
+   "members": [
+    {
+     "k": "頑",
+     "r": "ガン",
+     "m": "stubborn",
+     "f": "close"
+    },
+    {
+     "k": "玩",
+     "r": "ガン",
+     "m": "toy",
+     "f": "close"
+    },
+    {
+     "k": "完",
+     "r": "カン",
+     "m": "complete",
+     "f": "close"
+    },
+    {
+     "k": "院",
+     "r": "イン",
+     "m": "institution",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "曽",
+   "sound": "ソウ",
+   "meaning": "formerly",
+   "note": "",
+   "members": [
+    {
+     "k": "僧",
+     "r": "ソウ",
+     "m": "monk",
+     "f": "same"
+    },
+    {
+     "k": "層",
+     "r": "ソウ",
+     "m": "layer",
+     "f": "same"
+    },
+    {
+     "k": "増",
+     "r": "ゾウ",
+     "m": "increase",
+     "f": "close"
+    },
+    {
+     "k": "憎",
+     "r": "ゾウ",
+     "m": "hate",
+     "f": "close"
+    },
+    {
+     "k": "贈",
+     "r": "ゾウ",
+     "m": "give (a gift)",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "共",
+   "sound": "キョウ",
+   "meaning": "together",
+   "note": "",
+   "members": [
+    {
+     "k": "供",
+     "r": "キョウ",
+     "m": "offer, companion",
+     "f": "same"
+    },
+    {
+     "k": "恭",
+     "r": "キョウ",
+     "m": "respectful",
+     "f": "same"
+    },
+    {
+     "k": "洪",
+     "r": "コウ",
+     "m": "flood",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "敬",
+   "sound": "ケイ",
+   "meaning": "respect",
+   "note": "",
+   "members": [
+    {
+     "k": "警",
+     "r": "ケイ",
+     "m": "warn",
+     "f": "same"
+    },
+    {
+     "k": "驚",
+     "r": "キョウ",
+     "m": "surprise",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "圣",
+   "sound": "ケイ",
+   "meaning": "(warp thread)",
+   "note": "The base is only a part (the right side of 経).",
+   "members": [
+    {
+     "k": "経",
+     "r": "ケイ",
+     "m": "pass through; sutra",
+     "f": "same"
+    },
+    {
+     "k": "軽",
+     "r": "ケイ",
+     "m": "light (weight)",
+     "f": "same"
+    },
+    {
+     "k": "径",
+     "r": "ケイ",
+     "m": "path, diameter",
+     "f": "same"
+    },
+    {
+     "k": "茎",
+     "r": "ケイ",
+     "m": "stem",
+     "f": "same"
+    },
+    {
+     "k": "怪",
+     "r": "カイ",
+     "m": "strange, mysterious",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "京",
+   "sound": "キョウ",
+   "meaning": "capital",
+   "note": "also ケイ",
+   "members": [
+    {
+     "k": "景",
+     "r": "ケイ",
+     "m": "scenery",
+     "f": "same"
+    },
+    {
+     "k": "鯨",
+     "r": "ゲイ",
+     "m": "whale",
+     "f": "close"
+    },
+    {
+     "k": "影",
+     "r": "エイ",
+     "m": "shadow",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "吉",
+   "sound": "キチ",
+   "meaning": "luck",
+   "note": "also キツ",
+   "members": [
+    {
+     "k": "詰",
+     "r": "キツ",
+     "m": "pack, cram",
+     "f": "same"
+    },
+    {
+     "k": "結",
+     "r": "ケツ",
+     "m": "tie, bind",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "彔",
+   "sound": "ロク",
+   "meaning": "(carve)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "録",
+     "r": "ロク",
+     "m": "record",
+     "f": "same"
+    },
+    {
+     "k": "緑",
+     "r": "リョク",
+     "m": "green",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "童",
+   "sound": "ドウ",
+   "meaning": "child",
+   "note": "also ショウ",
+   "members": [
+    {
+     "k": "瞳",
+     "r": "ドウ",
+     "m": "pupil (of the eye)",
+     "f": "same"
+    },
+    {
+     "k": "憧",
+     "r": "ショウ",
+     "m": "yearn (憧れ)",
+     "f": "close"
+    },
+    {
+     "k": "鐘",
+     "r": "ショウ",
+     "m": "bell",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "奉",
+   "sound": "ホウ",
+   "meaning": "offer",
+   "note": "",
+   "members": [
+    {
+     "k": "俸",
+     "r": "ホウ",
+     "m": "salary",
+     "f": "same"
+    },
+    {
+     "k": "棒",
+     "r": "ボウ",
+     "m": "stick",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "君",
+   "sound": "クン",
+   "meaning": "you, lord",
+   "note": "",
+   "members": [
+    {
+     "k": "群",
+     "r": "グン",
+     "m": "group, flock",
+     "f": "close"
+    },
+    {
+     "k": "郡",
+     "r": "グン",
+     "m": "county",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "亡",
+   "sound": "ボウ",
+   "meaning": "die, lose",
+   "note": "also モウ",
+   "members": [
+    {
+     "k": "忙",
+     "r": "ボウ",
+     "m": "busy",
+     "f": "same"
+    },
+    {
+     "k": "忘",
+     "r": "ボウ",
+     "m": "forget",
+     "f": "same"
+    },
+    {
+     "k": "望",
+     "r": "ボウ",
+     "m": "hope (also モウ)",
+     "f": "same"
+    },
+    {
+     "k": "盲",
+     "r": "モウ",
+     "m": "blind",
+     "f": "close"
+    },
+    {
+     "k": "妄",
+     "r": "モウ",
+     "m": "delusion (妄想)",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "各",
+   "sound": "カク",
+   "meaning": "each",
+   "note": "Two regular sounds: the カク branch and the ラク/ロ branch.",
+   "members": [
+    {
+     "k": "格",
+     "r": "カク",
+     "m": "status, case",
+     "f": "same"
+    },
+    {
+     "k": "閣",
+     "r": "カク",
+     "m": "tower, cabinet",
+     "f": "same"
+    },
+    {
+     "k": "客",
+     "r": "キャク",
+     "m": "guest",
+     "f": "close"
+    },
+    {
+     "k": "額",
+     "r": "ガク",
+     "m": "forehead, amount",
+     "f": "close"
+    },
+    {
+     "k": "落",
+     "r": "ラク",
+     "m": "fall",
+     "f": "branch"
+    },
+    {
+     "k": "絡",
+     "r": "ラク",
+     "m": "entwine",
+     "f": "branch"
+    },
+    {
+     "k": "酪",
+     "r": "ラク",
+     "m": "dairy",
+     "f": "branch"
+    },
+    {
+     "k": "略",
+     "r": "リャク",
+     "m": "abbreviate",
+     "f": "branch"
+    },
+    {
+     "k": "路",
+     "r": "ロ",
+     "m": "road",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "皮",
+   "sound": "ヒ",
+   "meaning": "skin",
+   "note": "Branches: ヒ and ハ.",
+   "members": [
+    {
+     "k": "彼",
+     "r": "ヒ",
+     "m": "he, that",
+     "f": "same"
+    },
+    {
+     "k": "被",
+     "r": "ヒ",
+     "m": "suffer, cover",
+     "f": "same"
+    },
+    {
+     "k": "疲",
+     "r": "ヒ",
+     "m": "tired",
+     "f": "same"
+    },
+    {
+     "k": "披",
+     "r": "ヒ",
+     "m": "open, reveal",
+     "f": "same"
+    },
+    {
+     "k": "波",
+     "r": "ハ",
+     "m": "wave",
+     "f": "branch"
+    },
+    {
+     "k": "破",
+     "r": "ハ",
+     "m": "tear, break",
+     "f": "branch"
+    },
+    {
+     "k": "婆",
+     "r": "バ",
+     "m": "old woman",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "非",
+   "sound": "ヒ",
+   "meaning": "not, wrong",
+   "note": "Branches: ヒ and ハイ.",
+   "members": [
+    {
+     "k": "悲",
+     "r": "ヒ",
+     "m": "sad",
+     "f": "same"
+    },
+    {
+     "k": "扉",
+     "r": "ヒ",
+     "m": "door",
+     "f": "same"
+    },
+    {
+     "k": "俳",
+     "r": "ハイ",
+     "m": "actor, haiku",
+     "f": "branch"
+    },
+    {
+     "k": "排",
+     "r": "ハイ",
+     "m": "expel",
+     "f": "branch"
+    },
+    {
+     "k": "輩",
+     "r": "ハイ",
+     "m": "fellow (先輩)",
+     "f": "branch"
+    },
+    {
+     "k": "罪",
+     "r": "ザイ",
+     "m": "crime",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "兆",
+   "sound": "チョウ",
+   "meaning": "omen; trillion",
+   "note": "Branches: チョウ and トウ.",
+   "members": [
+    {
+     "k": "挑",
+     "r": "チョウ",
+     "m": "challenge",
+     "f": "same"
+    },
+    {
+     "k": "眺",
+     "r": "チョウ",
+     "m": "gaze",
+     "f": "same"
+    },
+    {
+     "k": "跳",
+     "r": "チョウ",
+     "m": "leap",
+     "f": "same"
+    },
+    {
+     "k": "桃",
+     "r": "トウ",
+     "m": "peach",
+     "f": "branch"
+    },
+    {
+     "k": "逃",
+     "r": "トウ",
+     "m": "escape",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "周",
+   "sound": "シュウ",
+   "meaning": "around",
+   "note": "Branches: シュウ and チョウ.",
+   "members": [
+    {
+     "k": "週",
+     "r": "シュウ",
+     "m": "week",
+     "f": "same"
+    },
+    {
+     "k": "調",
+     "r": "チョウ",
+     "m": "tune, investigate",
+     "f": "branch"
+    },
+    {
+     "k": "彫",
+     "r": "チョウ",
+     "m": "carve",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "分",
+   "sound": "ブン",
+   "meaning": "divide",
+   "note": "also フン, ブ",
+   "members": [
+    {
+     "k": "粉",
+     "r": "フン",
+     "m": "powder",
+     "f": "same"
+    },
+    {
+     "k": "紛",
+     "r": "フン",
+     "m": "confuse, mix up",
+     "f": "same"
+    },
+    {
+     "k": "雰",
+     "r": "フン",
+     "m": "atmosphere",
+     "f": "same"
+    },
+    {
+     "k": "盆",
+     "r": "ボン",
+     "m": "tray; Obon",
+     "f": "close"
+    },
+    {
+     "k": "貧",
+     "r": "ヒン",
+     "m": "poor",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "莫",
+   "sound": "バク",
+   "meaning": "(none)",
+   "note": "Branches: バク/マク, ボ and モ.",
+   "members": [
+    {
+     "k": "漠",
+     "r": "バク",
+     "m": "desert, vague",
+     "f": "same"
+    },
+    {
+     "k": "幕",
+     "r": "マク",
+     "m": "curtain",
+     "f": "branch"
+    },
+    {
+     "k": "膜",
+     "r": "マク",
+     "m": "membrane",
+     "f": "branch"
+    },
+    {
+     "k": "模",
+     "r": "モ",
+     "m": "imitate, pattern",
+     "f": "branch"
+    },
+    {
+     "k": "募",
+     "r": "ボ",
+     "m": "recruit",
+     "f": "branch"
+    },
+    {
+     "k": "墓",
+     "r": "ボ",
+     "m": "grave",
+     "f": "branch"
+    },
+    {
+     "k": "暮",
+     "r": "ボ",
+     "m": "live; evening",
+     "f": "branch"
+    },
+    {
+     "k": "慕",
+     "r": "ボ",
+     "m": "yearn for",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "良",
+   "sound": "リョウ",
+   "meaning": "good",
+   "note": "Members branch to ロウ.",
+   "members": [
+    {
+     "k": "浪",
+     "r": "ロウ",
+     "m": "wave, wander",
+     "f": "branch"
+    },
+    {
+     "k": "朗",
+     "r": "ロウ",
+     "m": "cheerful",
+     "f": "branch"
+    },
+    {
+     "k": "郎",
+     "r": "ロウ",
+     "m": "son, man",
+     "f": "branch"
+    },
+    {
+     "k": "廊",
+     "r": "ロウ",
+     "m": "corridor",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "央",
+   "sound": "オウ",
+   "meaning": "centre",
+   "note": "Members branch to エイ.",
+   "members": [
+    {
+     "k": "映",
+     "r": "エイ",
+     "m": "reflect, project",
+     "f": "branch"
+    },
+    {
+     "k": "英",
+     "r": "エイ",
+     "m": "excellent; England",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "意",
+   "sound": "イ",
+   "meaning": "mind",
+   "note": "Members branch to オク.",
+   "members": [
+    {
+     "k": "億",
+     "r": "オク",
+     "m": "hundred million",
+     "f": "branch"
+    },
+    {
+     "k": "憶",
+     "r": "オク",
+     "m": "memory",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "免",
+   "sound": "メン",
+   "meaning": "excuse",
+   "note": "Members branch to ベン and バン.",
+   "members": [
+    {
+     "k": "勉",
+     "r": "ベン",
+     "m": "effort, study",
+     "f": "branch"
+    },
+    {
+     "k": "晩",
+     "r": "バン",
+     "m": "evening",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "必",
+   "sound": "ヒツ",
+   "meaning": "certain",
+   "note": "Branches: ヒ and ミツ.",
+   "members": [
+    {
+     "k": "泌",
+     "r": "ヒツ",
+     "m": "secrete",
+     "f": "same"
+    },
+    {
+     "k": "秘",
+     "r": "ヒ",
+     "m": "secret",
+     "f": "close"
+    },
+    {
+     "k": "密",
+     "r": "ミツ",
+     "m": "dense, secret",
+     "f": "branch"
+    },
+    {
+     "k": "蜜",
+     "r": "ミツ",
+     "m": "honey",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "直",
+   "sound": "チョク",
+   "meaning": "straight",
+   "note": "Branches: ショク and チ.",
+   "members": [
+    {
+     "k": "植",
+     "r": "ショク",
+     "m": "plant",
+     "f": "branch"
+    },
+    {
+     "k": "殖",
+     "r": "ショク",
+     "m": "multiply",
+     "f": "branch"
+    },
+    {
+     "k": "値",
+     "r": "チ",
+     "m": "value, price",
+     "f": "branch"
+    },
+    {
+     "k": "置",
+     "r": "チ",
+     "m": "put, place",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "失",
+   "sound": "シツ",
+   "meaning": "lose",
+   "note": "Branch: テツ.",
+   "members": [
+    {
+     "k": "鉄",
+     "r": "テツ",
+     "m": "iron",
+     "f": "branch"
+    },
+    {
+     "k": "迭",
+     "r": "テツ",
+     "m": "alternate",
+     "f": "branch"
+    },
+    {
+     "k": "秩",
+     "r": "チツ",
+     "m": "order",
+     "f": "close"
+    }
+   ]
+  },
+  {
+   "base": "支",
+   "sound": "シ",
+   "meaning": "branch, support",
+   "note": "Branch: キ/ギ.",
+   "members": [
+    {
+     "k": "枝",
+     "r": "シ",
+     "m": "branch",
+     "f": "same"
+    },
+    {
+     "k": "肢",
+     "r": "シ",
+     "m": "limb",
+     "f": "same"
+    },
+    {
+     "k": "技",
+     "r": "ギ",
+     "m": "skill",
+     "f": "branch"
+    },
+    {
+     "k": "岐",
+     "r": "キ",
+     "m": "fork (in a road)",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "者",
+   "sound": "シャ",
+   "meaning": "person",
+   "note": "Branches: ショ, チョ, ト.",
+   "members": [
+    {
+     "k": "煮",
+     "r": "シャ",
+     "m": "boil",
+     "f": "same"
+    },
+    {
+     "k": "暑",
+     "r": "ショ",
+     "m": "hot",
+     "f": "branch"
+    },
+    {
+     "k": "署",
+     "r": "ショ",
+     "m": "office, station",
+     "f": "branch"
+    },
+    {
+     "k": "諸",
+     "r": "ショ",
+     "m": "various",
+     "f": "branch"
+    },
+    {
+     "k": "緒",
+     "r": "ショ",
+     "m": "cord; together",
+     "f": "branch"
+    },
+    {
+     "k": "著",
+     "r": "チョ",
+     "m": "author; notable",
+     "f": "branch"
+    },
+    {
+     "k": "都",
+     "r": "ト",
+     "m": "capital",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "尚",
+   "sound": "ショウ",
+   "meaning": "esteem",
+   "note": "Branch: トウ/ドウ.",
+   "members": [
+    {
+     "k": "賞",
+     "r": "ショウ",
+     "m": "prize",
+     "f": "same"
+    },
+    {
+     "k": "償",
+     "r": "ショウ",
+     "m": "compensate",
+     "f": "same"
+    },
+    {
+     "k": "掌",
+     "r": "ショウ",
+     "m": "palm",
+     "f": "same"
+    },
+    {
+     "k": "常",
+     "r": "ジョウ",
+     "m": "always, normal",
+     "f": "close"
+    },
+    {
+     "k": "堂",
+     "r": "ドウ",
+     "m": "hall",
+     "f": "branch"
+    },
+    {
+     "k": "党",
+     "r": "トウ",
+     "m": "political party",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "羊",
+   "sound": "ヨウ",
+   "meaning": "sheep",
+   "note": "Branch: ショウ.",
+   "members": [
+    {
+     "k": "洋",
+     "r": "ヨウ",
+     "m": "ocean; Western",
+     "f": "same"
+    },
+    {
+     "k": "様",
+     "r": "ヨウ",
+     "m": "manner (also さま)",
+     "f": "same"
+    },
+    {
+     "k": "養",
+     "r": "ヨウ",
+     "m": "nourish",
+     "f": "same"
+    },
+    {
+     "k": "詳",
+     "r": "ショウ",
+     "m": "detailed",
+     "f": "branch"
+    },
+    {
+     "k": "祥",
+     "r": "ショウ",
+     "m": "good omen",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "甫",
+   "sound": "ホ",
+   "meaning": "(begin)",
+   "note": "Branch: ハク; and a voiced ボ.",
+   "members": [
+    {
+     "k": "補",
+     "r": "ホ",
+     "m": "supplement",
+     "f": "same"
+    },
+    {
+     "k": "捕",
+     "r": "ホ",
+     "m": "catch",
+     "f": "same"
+    },
+    {
+     "k": "浦",
+     "r": "ホ",
+     "m": "bay",
+     "f": "same"
+    },
+    {
+     "k": "舗",
+     "r": "ホ",
+     "m": "shop; pave",
+     "f": "same"
+    },
+    {
+     "k": "簿",
+     "r": "ボ",
+     "m": "register, ledger",
+     "f": "close"
+    },
+    {
+     "k": "博",
+     "r": "ハク",
+     "m": "broad; expo",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "台",
+   "sound": "タイ",
+   "meaning": "stand, platform",
+   "note": "also ダイ. Branch: ジ/シ.",
+   "members": [
+    {
+     "k": "胎",
+     "r": "タイ",
+     "m": "womb",
+     "f": "same"
+    },
+    {
+     "k": "怠",
+     "r": "タイ",
+     "m": "lazy",
+     "f": "same"
+    },
+    {
+     "k": "治",
+     "r": "ジ",
+     "m": "govern, cure",
+     "f": "branch"
+    },
+    {
+     "k": "始",
+     "r": "シ",
+     "m": "begin",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "丁",
+   "sound": "チョウ",
+   "meaning": "block; counter",
+   "note": "also テイ",
+   "members": [
+    {
+     "k": "町",
+     "r": "チョウ",
+     "m": "town",
+     "f": "same"
+    },
+    {
+     "k": "頂",
+     "r": "チョウ",
+     "m": "summit",
+     "f": "same"
+    },
+    {
+     "k": "庁",
+     "r": "チョウ",
+     "m": "government agency",
+     "f": "same"
+    },
+    {
+     "k": "訂",
+     "r": "テイ",
+     "m": "revise",
+     "f": "same"
+    },
+    {
+     "k": "灯",
+     "r": "トウ",
+     "m": "lamp",
+     "f": "close"
+    },
+    {
+     "k": "打",
+     "r": "ダ",
+     "m": "hit",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "軍",
+   "sound": "グン",
+   "meaning": "army",
+   "note": "Branches: ウン and キ.",
+   "members": [
+    {
+     "k": "運",
+     "r": "ウン",
+     "m": "carry; luck",
+     "f": "branch"
+    },
+    {
+     "k": "揮",
+     "r": "キ",
+     "m": "wave, command",
+     "f": "branch"
+    },
+    {
+     "k": "輝",
+     "r": "キ",
+     "m": "shine",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "是",
+   "sound": "ゼ",
+   "meaning": "right; this",
+   "note": "Branches: テイ and ダイ.",
+   "members": [
+    {
+     "k": "提",
+     "r": "テイ",
+     "m": "present, propose",
+     "f": "branch"
+    },
+    {
+     "k": "堤",
+     "r": "テイ",
+     "m": "embankment",
+     "f": "branch"
+    },
+    {
+     "k": "題",
+     "r": "ダイ",
+     "m": "topic, title",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "曷",
+   "sound": "カツ",
+   "meaning": "(why)",
+   "note": "The base is only a part.",
+   "members": [
+    {
+     "k": "喝",
+     "r": "カツ",
+     "m": "shout",
+     "f": "same"
+    },
+    {
+     "k": "渇",
+     "r": "カツ",
+     "m": "thirst",
+     "f": "same"
+    },
+    {
+     "k": "褐",
+     "r": "カツ",
+     "m": "brown",
+     "f": "same"
+    },
+    {
+     "k": "掲",
+     "r": "ケイ",
+     "m": "post, display",
+     "f": "odd"
+    },
+    {
+     "k": "謁",
+     "r": "エツ",
+     "m": "audience (with a ruler)",
+     "f": "odd"
+    }
+   ]
+  },
+  {
+   "base": "云",
+   "sound": "ウン",
+   "meaning": "say",
+   "note": "Branch: テン/デン.",
+   "members": [
+    {
+     "k": "雲",
+     "r": "ウン",
+     "m": "cloud",
+     "f": "same"
+    },
+    {
+     "k": "転",
+     "r": "テン",
+     "m": "roll, turn over",
+     "f": "branch"
+    },
+    {
+     "k": "伝",
+     "r": "デン",
+     "m": "transmit",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "音",
+   "sound": "オン",
+   "meaning": "sound",
+   "note": "Branches: アン and イン.",
+   "members": [
+    {
+     "k": "暗",
+     "r": "アン",
+     "m": "dark",
+     "f": "branch"
+    },
+    {
+     "k": "韻",
+     "r": "イン",
+     "m": "rhyme",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "艮",
+   "sound": "コン",
+   "meaning": "(stubborn)",
+   "note": "Branches: ガン and ゲン.",
+   "members": [
+    {
+     "k": "根",
+     "r": "コン",
+     "m": "root",
+     "f": "same"
+    },
+    {
+     "k": "恨",
+     "r": "コン",
+     "m": "grudge",
+     "f": "same"
+    },
+    {
+     "k": "眼",
+     "r": "ガン",
+     "m": "eye",
+     "f": "branch"
+    },
+    {
+     "k": "限",
+     "r": "ゲン",
+     "m": "limit",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "斉",
+   "sound": "セイ",
+   "meaning": "equal",
+   "note": "Branch: サイ/ザイ.",
+   "members": [
+    {
+     "k": "済",
+     "r": "サイ",
+     "m": "finish, settle",
+     "f": "branch"
+    },
+    {
+     "k": "剤",
+     "r": "ザイ",
+     "m": "medicine, agent",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "卒",
+   "sound": "ソツ",
+   "meaning": "graduate",
+   "note": "Branches: スイ and サイ.",
+   "members": [
+    {
+     "k": "粋",
+     "r": "スイ",
+     "m": "chic, pure",
+     "f": "branch"
+    },
+    {
+     "k": "酔",
+     "r": "スイ",
+     "m": "drunk",
+     "f": "branch"
+    },
+    {
+     "k": "砕",
+     "r": "サイ",
+     "m": "smash",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "単",
+   "sound": "タン",
+   "meaning": "single",
+   "note": "Branches: ダン, セン, ゼン.",
+   "members": [
+    {
+     "k": "弾",
+     "r": "ダン",
+     "m": "bullet; play (an instrument)",
+     "f": "close"
+    },
+    {
+     "k": "戦",
+     "r": "セン",
+     "m": "war, battle",
+     "f": "branch"
+    },
+    {
+     "k": "禅",
+     "r": "ゼン",
+     "m": "Zen",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "炎",
+   "sound": "エン",
+   "meaning": "flame",
+   "note": "Branch: タン/ダン.",
+   "members": [
+    {
+     "k": "淡",
+     "r": "タン",
+     "m": "faint, pale",
+     "f": "branch"
+    },
+    {
+     "k": "談",
+     "r": "ダン",
+     "m": "talk",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "予",
+   "sound": "ヨ",
+   "meaning": "in advance",
+   "note": "Branches: ジョ and ヤ.",
+   "members": [
+    {
+     "k": "預",
+     "r": "ヨ",
+     "m": "deposit",
+     "f": "same"
+    },
+    {
+     "k": "序",
+     "r": "ジョ",
+     "m": "order; preface",
+     "f": "branch"
+    },
+    {
+     "k": "野",
+     "r": "ヤ",
+     "m": "field",
+     "f": "branch"
+    }
+   ]
+  },
+  {
+   "base": "余",
+   "sound": "ヨ",
+   "meaning": "surplus",
+   "note": "Branches: ジョ and ト.",
+   "members": [
+    {
+     "k": "除",
+     "r": "ジョ",
+     "m": "remove",
+     "f": "branch"
+    },
+    {
+     "k": "徐",
+     "r": "ジョ",
+     "m": "gradual",
+     "f": "branch"
+    },
+    {
+     "k": "叙",
+     "r": "ジョ",
+     "m": "describe",
+     "f": "branch"
+    },
+    {
+     "k": "途",
+     "r": "ト",
+     "m": "route",
+     "f": "branch"
+    },
+    {
+     "k": "塗",
+     "r": "ト",
+     "m": "paint, smear",
+     "f": "branch"
+    }
+   ]
+  }
+ ],
+ "meaningParts": [
+  {
+   "k": "氵",
+   "m": "water, liquid"
+  },
+  {
+   "k": "扌",
+   "m": "hand, action"
+  },
+  {
+   "k": "亻",
+   "m": "person"
+  },
+  {
+   "k": "忄",
+   "m": "heart, feelings"
+  },
+  {
+   "k": "言",
+   "m": "words, speech"
+  },
+  {
+   "k": "糸",
+   "m": "thread, connection"
+  },
+  {
+   "k": "木",
+   "m": "tree, wood"
+  },
+  {
+   "k": "日",
+   "m": "sun, day, time"
+  },
+  {
+   "k": "金",
+   "m": "metal"
+  },
+  {
+   "k": "口",
+   "m": "mouth"
+  },
+  {
+   "k": "女",
+   "m": "woman"
+  },
+  {
+   "k": "貝",
+   "m": "money (once shells)"
+  },
+  {
+   "k": "艹",
+   "m": "plant"
+  },
+  {
+   "k": "⺮",
+   "m": "bamboo"
+  },
+  {
+   "k": "⻊",
+   "m": "foot, moving"
+  },
+  {
+   "k": "目",
+   "m": "eye"
+  },
+  {
+   "k": "月",
+   "m": "body (or moon)"
+  },
+  {
+   "k": "火",
+   "m": "fire"
+  },
+  {
+   "k": "土",
+   "m": "earth, ground"
+  },
+  {
+   "k": "石",
+   "m": "stone"
+  },
+  {
+   "k": "米",
+   "m": "rice, grain"
+  },
+  {
+   "k": "禾",
+   "m": "grain crop"
+  },
+  {
+   "k": "礻",
+   "m": "gods, ritual"
+  },
+  {
+   "k": "衤",
+   "m": "clothing"
+  },
+  {
+   "k": "疒",
+   "m": "illness"
+  },
+  {
+   "k": "宀",
+   "m": "roof, house"
+  },
+  {
+   "k": "广",
+   "m": "building"
+  },
+  {
+   "k": "辶",
+   "m": "movement, road"
+  },
+  {
+   "k": "阝(left)",
+   "m": "hill"
+  },
+  {
+   "k": "阝(right)",
+   "m": "town"
+  },
+  {
+   "k": "刂",
+   "m": "knife, cutting"
+  },
+  {
+   "k": "力",
+   "m": "strength"
+  },
+  {
+   "k": "頁",
+   "m": "head"
+  },
+  {
+   "k": "飠",
+   "m": "food"
+  },
+  {
+   "k": "雨",
+   "m": "weather"
+  },
+  {
+   "k": "虫",
+   "m": "insect"
+  },
+  {
+   "k": "魚",
+   "m": "fish"
+  },
+  {
+   "k": "馬",
+   "m": "horse"
+  },
+  {
+   "k": "王",
+   "m": "jewel"
+  },
+  {
+   "k": "彳",
+   "m": "going, path"
+  },
+  {
+   "k": "門",
+   "m": "gate"
+  },
+  {
+   "k": "心",
+   "m": "heart (bottom)"
+  }
+ ]
+}

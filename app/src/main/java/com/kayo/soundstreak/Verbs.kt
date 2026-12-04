@@ -22,19 +22,20 @@ data class Word(val kanji: String, val kana: String) {
 
 /** In learning order: the forms most people meet first come first. */
 enum class Form(val label: String, val english: String) {
-    POLITE("ます", "polite"),
-    POLITE_NEG("ません", "polite, not"),
-    POLITE_PAST("ました", "polite, did"),
+    // The five most charts show, one per stem: ない (a), ます (i), dictionary (u), potential (e), let's (o).
     NEG("ない", "not"),
+    POLITE("ます", "polite"),
+    POTENTIAL("can", "can do (potential)"),
+    VOLITIONAL("う / よう", "let's / I'll"),
     WANT("たい", "want to"),
     TE("て", "and / please (te-form)"),
     TA("た", "did (past)"),
+    POLITE_NEG("ません", "polite, not"),
+    POLITE_PAST("ました", "polite, did"),
     TEIRU("ている", "is doing"),
     TARA("たら", "if / when (after)"),
     NOT_WANT("たくない", "don't want to"),
     PAST_NEG("なかった", "didn't"),
-    POTENTIAL("can", "can do (potential)"),
-    VOLITIONAL("う / よう", "let's / I'll"),
     WHILE("ながら", "while doing"),
     BA("ば", "if"),
     PASSIVE("passive", "is done (to someone)"),
@@ -42,8 +43,8 @@ enum class Form(val label: String, val english: String) {
     IMPERATIVE("command", "do it! (blunt)"),
 }
 
-/** What Kayo already knew on 2026-12-04; the starting marks. */
-val DEFAULT_KNOWN_VERB_FORMS = setOf(Form.POLITE, Form.POLITE_NEG, Form.POLITE_PAST, Form.NEG, Form.WANT, Form.TE, Form.TA)
+/** What Kayo already knew on 2026-12-04: the usual five-stem chart (ない, ます, る, potential, let's), plus たい, て and た. */
+val DEFAULT_KNOWN_VERB_FORMS = setOf(Form.NEG, Form.POLITE, Form.POTENTIAL, Form.VOLITIONAL, Form.WANT, Form.TE, Form.TA)
 
 private val ROWS = mapOf(
     'う' to "わいうえお", 'く' to "かきくけこ", 'ぐ' to "がぎぐげご", 'す' to "さしすせそ", 'つ' to "たちつてと",

@@ -5,24 +5,47 @@ import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material3.DrawerValue
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.ModalDrawerSheet
+import androidx.compose.material3.ModalNavigationDrawer
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.NavigationDrawerItem
+import androidx.compose.material3.NavigationDrawerItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,13 +59,15 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Tab(val glyph: String, val label: String) {
-    RULE("則", "The rule"),
-    FAMILIES("族", "Families"),
-    QUIZ("問", "Guess"),
-    PARTS("部", "Meaning"),
+private class Tab(val glyph: String, val label: String)
+
+private enum class Section(val glyph: String, val title: String, val tabs: List<Tab>) {
+    KANJI("漢", "Kanji", listOf(Tab("則", "The rule"), Tab("族", "Families"), Tab("問", "Guess"), Tab("部", "Meaning"))),
+    VERBS("動", "Verbs", listOf(Tab("段", "Stems"), Tab("て", "て / た"), Tab("形", "Forms"), Tab("作", "Build"))),
+    KANA("あ", "Kana", listOf(Tab("あ", "Hiragana"), Tab("ア", "Katakana"))),
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun App(data: KanjiData) {
     val context = LocalContext.current
@@ -53,36 +78,95 @@ private fun App(data: KanjiData) {
         store.save(got)
     }
     val lookUp: (String) -> Unit = { k -> Jisho.open(context, k) }
-    var tab by rememberSaveable { mutableStateOf(Tab.RULE) }
 
-    Scaffold(
-        containerColor = Black,
-        bottomBar = {
-            NavigationBar(containerColor = Black) {
-                Tab.entries.forEach { t ->
-                    NavigationBarItem(
-                        selected = tab == t,
-                        onClick = { tab = t },
-                        icon = { Text(t.glyph, fontSize = 20.sp) },
-                        label = { Text(t.label) },
-                        colors = NavigationBarItemDefaults.colors(
-                            selectedIconColor = Black,
-                            indicatorColor = Accent,
-                            selectedTextColor = Accent,
-                            unselectedIconColor = Muted,
-                            unselectedTextColor = Muted,
+    var section by rememberSaveable { mutableStateOf(Section.KANJI) }
+    val tabOf = remember { mutableStateMapOf<Section, Int>() }
+    val tab = tabOf[section] ?: 0
+
+    // Every screen keeps its own scroll position and inputs while the app is alive,
+    // so leaving a screen and coming back lands where you were.
+    val holder = rememberSaveableStateHolder()
+    val kanjiQuiz = remember { KanjiQuizState() }
+    val verbQuiz = remember { VerbQuizState() }
+
+    val drawer = rememberDrawerState(DrawerValue.Closed)
+    val scope = rememberCoroutineScope()
+
+    ModalNavigationDrawer(
+        drawerState = drawer,
+        drawerContent = {
+            ModalDrawerSheet(drawerContainerColor = Black, drawerContentColor = Ink) {
+                Spacer(Modifier.height(20.dp))
+                Text("SoundStreak", color = Ink, fontSize = 22.sp, fontWeight = FontWeight.Bold,
+                    modifier = Modifier.padding(horizontal = 28.dp))
+                Spacer(Modifier.height(16.dp))
+                Section.entries.forEach { s ->
+                    NavigationDrawerItem(
+                        icon = { Text(s.glyph, fontSize = 20.sp) },
+                        label = { Text(s.title, fontSize = 16.sp) },
+                        selected = s == section,
+                        onClick = { section = s; scope.launch { drawer.close() } },
+                        modifier = Modifier.padding(horizontal = 12.dp),
+                        colors = NavigationDrawerItemDefaults.colors(
+                            selectedContainerColor = AccentDeep, selectedTextColor = Accent, selectedIconColor = Accent,
+                            unselectedContainerColor = Black, unselectedTextColor = Ink, unselectedIconColor = Muted,
                         ),
                     )
                 }
             }
         },
-    ) { pad ->
-        Box(Modifier.fillMaxSize().padding(pad)) {
-            when (tab) {
-                Tab.RULE -> RuleScreen()
-                Tab.FAMILIES -> FamiliesScreen(data, got, toggle, lookUp)
-                Tab.QUIZ -> QuizScreen(data, got, lookUp)
-                Tab.PARTS -> PartsScreen(data, lookUp)
+    ) {
+        Scaffold(
+            containerColor = Black,
+            topBar = {
+                TopAppBar(
+                    title = { Text(section.title) },
+                    navigationIcon = {
+                        IconButton(onClick = { scope.launch { drawer.open() } }) {
+                            Icon(Icons.Filled.Menu, contentDescription = "Sections", tint = Ink)
+                        }
+                    },
+                    colors = TopAppBarDefaults.topAppBarColors(containerColor = Black, titleContentColor = Ink),
+                )
+            },
+            bottomBar = {
+                NavigationBar(containerColor = Black) {
+                    section.tabs.forEachIndexed { i, t ->
+                        NavigationBarItem(
+                            selected = tab == i,
+                            onClick = { tabOf[section] = i },
+                            icon = { Text(t.glyph, fontSize = 20.sp) },
+                            label = { Text(t.label) },
+                            colors = NavigationBarItemDefaults.colors(
+                                selectedIconColor = Black,
+                                indicatorColor = Accent,
+                                selectedTextColor = Accent,
+                                unselectedIconColor = Muted,
+                                unselectedTextColor = Muted,
+                            ),
+                        )
+                    }
+                }
+            },
+        ) { pad ->
+            Box(Modifier.fillMaxSize().padding(pad)) {
+                holder.SaveableStateProvider("${section.name}/$tab") {
+                    when (section) {
+                        Section.KANJI -> when (tab) {
+                            0 -> RuleScreen()
+                            1 -> FamiliesScreen(data, got, toggle, lookUp)
+                            2 -> QuizScreen(data, got, lookUp, kanjiQuiz)
+                            else -> PartsScreen(data, lookUp)
+                        }
+                        Section.VERBS -> when (tab) {
+                            0 -> StemsScreen()
+                            1 -> TeTaScreen()
+                            2 -> FormsScreen()
+                            else -> BuildScreen(verbQuiz)
+                        }
+                        Section.KANA -> KanaScreen(katakana = tab == 1)
+                    }
+                }
             }
         }
     }

@@ -59,10 +59,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.launch
 
-private val cardShape = RoundedCornerShape(14.dp)
+internal val cardShape = RoundedCornerShape(14.dp)
 
 @Composable
-private fun Panel(modifier: Modifier = Modifier, border: Color = Line, content: @Composable () -> Unit) {
+internal fun Panel(modifier: Modifier = Modifier, border: Color = Line, content: @Composable () -> Unit) {
     Surface(
         modifier = modifier.fillMaxWidth(),
         shape = cardShape,
@@ -72,11 +72,11 @@ private fun Panel(modifier: Modifier = Modifier, border: Color = Line, content: 
 }
 
 @Composable
-private fun Para(text: String, color: Color = Ink, size: Int = 15) =
+internal fun Para(text: String, color: Color = Ink, size: Int = 15) =
     Text(text, color = color, fontSize = size.sp, lineHeight = (size * 1.45).sp)
 
 @Composable
-private fun Heading(text: String) =
+internal fun Heading(text: String) =
     Text(text, color = Accent, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
 
 // ---------------------------------------------------------------- The rule
@@ -87,7 +87,6 @@ fun RuleScreen() {
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Text("SoundStreak", color = Ink, fontSize = 26.sp, fontWeight = FontWeight.Bold)
         Para("Learn a rule, not a list. No daily streaks: open it whenever you feel like it.", Muted, 14)
 
         Panel {
@@ -258,14 +257,14 @@ private fun GotButton(isGot: Boolean, onClick: () -> Unit, modifier: Modifier) {
 }
 
 @Composable
-private fun chipColors() = FilterChipDefaults.filterChipColors(
+internal fun chipColors() = FilterChipDefaults.filterChipColors(
     containerColor = Black, labelColor = Muted,
     selectedContainerColor = AccentDeep, selectedLabelColor = Accent,
 )
 
 // ---------------------------------------------------------------- Quiz
 
-private data class Question(val family: Family, val member: Member, val options: List<String>)
+internal data class Question(val family: Family, val member: Member, val options: List<String>)
 
 private fun makeQuestion(data: KanjiData, got: Set<String>, onlyGot: Boolean, noBranch: Boolean, previous: Member?): Question? {
     val pool = data.families
@@ -283,19 +282,24 @@ private fun makeQuestion(data: KanjiData, got: Set<String>, onlyGot: Boolean, no
     return Question(f, m, opts.shuffled())
 }
 
+/** Lives above the tabs, so a half-answered question survives a trip to another screen. */
+class KanjiQuizState {
+    var onlyGot by mutableStateOf(false)
+    var noBranch by mutableStateOf(false)
+    internal var question by mutableStateOf<Question?>(null)
+    var picked by mutableStateOf<String?>(null)
+    var right by mutableIntStateOf(0)
+    var total by mutableIntStateOf(0)
+}
+
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit) {
-    var onlyGot by rememberSaveable { mutableStateOf(false) }
-    var noBranch by rememberSaveable { mutableStateOf(false) }
-    var question by remember { mutableStateOf(makeQuestion(data, got, false, false, null)) }
-    var picked by remember { mutableStateOf<String?>(null) }
-    var right by rememberSaveable { mutableIntStateOf(0) }
-    var total by rememberSaveable { mutableIntStateOf(0) }
+fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit, st: KanjiQuizState) {
     fun next() {
-        question = makeQuestion(data, got, onlyGot, noBranch, question?.member)
-        picked = null
+        st.question = makeQuestion(data, got, st.onlyGot, st.noBranch, st.question?.member)
+        st.picked = null
     }
+    if (st.question == null) next()
 
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
@@ -303,12 +307,12 @@ fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit) {
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(selected = onlyGot, onClick = { onlyGot = !onlyGot; next() },
+            FilterChip(selected = st.onlyGot, onClick = { st.onlyGot = !st.onlyGot; next() },
                 label = { Text("Only families I've marked") }, colors = chipColors())
-            FilterChip(selected = noBranch, onClick = { noBranch = !noBranch; next() },
+            FilterChip(selected = st.noBranch, onClick = { st.noBranch = !st.noBranch; next() },
                 label = { Text("Skip branches") }, colors = chipColors())
         }
-        val q = question
+        val q = st.question
         if (q == null) {
             Para("Nothing to ask with these settings.", Muted)
             return@Column
@@ -321,22 +325,22 @@ fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit) {
             q.options.forEach { r ->
                 val isRight = r == q.member.reading
                 val bg = when {
-                    picked == null -> Card
+                    st.picked == null -> Card
                     isRight -> FitSame
-                    r == picked -> FitOdd
+                    r == st.picked -> FitOdd
                     else -> Card
                 }
-                val fg = if (picked != null && (isRight || r == picked)) Black else Ink
+                val fg = if (st.picked != null && (isRight || r == st.picked)) Black else Ink
                 Surface(
                     shape = RoundedCornerShape(12.dp), color = bg, border = BorderStroke(1.dp, Line),
-                    modifier = Modifier.widthIn(min = 130.dp).clickable(enabled = picked == null) {
-                        picked = r; total++; if (isRight) right++
+                    modifier = Modifier.widthIn(min = 130.dp).clickable(enabled = st.picked == null) {
+                        st.picked = r; st.total++; if (isRight) st.right++
                     },
                 ) { Text(r, color = fg, fontSize = 24.sp, textAlign = TextAlign.Center, modifier = Modifier.padding(vertical = 12.dp)) }
             }
         }
 
-        if (picked != null) {
+        if (st.picked != null) {
             val why = when (q.member.fit) {
                 Fit.SAME -> "matches the family sound exactly."
                 Fit.CLOSE -> "is a close shift of the family sound."
@@ -353,7 +357,7 @@ fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit) {
             )
             Panel(border = Accent) { FamilyBody(q.family, lookUp) }
         }
-        Text("$right / $total this visit", color = Muted, fontSize = 13.sp)
+        Text("${st.right} / ${st.total} this visit", color = Muted, fontSize = 13.sp)
         Button(
             onClick = { next() },
             colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Black),

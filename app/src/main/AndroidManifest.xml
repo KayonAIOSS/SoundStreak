@@ -3,6 +3,11 @@
 
     <!-- To find a dictionary app (Jisho) that can take a kanji. -->
     <queries>
+        <package android:name="wtf.boomy.jishox" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT" />
             <data android:mimeType="text/plain" />

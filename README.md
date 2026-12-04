@@ -12,7 +12,7 @@ Learn the rule once and you can guess the on'yomi of kanji you've never seen.
   (a second regular sound) or *odd one out*. Mark families "got it"; the next unmarked one is outlined.
 - **Guess**: see a kanji and its meaning, guess its sound, then see the whole family.
 - **Meaning**: the common meaning parts (氵 water, 言 words, …).
-- Tap any kanji to open it in Jisho (the app if installed, otherwise jisho.org).
+- Tap any kanji to look it up in Jisho: a Jisho app that accepts text gets it directly; a launch-only one (like JishoX) opens with the kanji on the clipboard; otherwise jisho.org.
 
 Every on'yomi was checked against KANJIDIC (via kanjiapi.dev), the dictionary data behind Jisho's kanji pages.
 The data lives in `app/src/main/assets/kanji.json`.

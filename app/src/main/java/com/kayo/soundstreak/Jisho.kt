@@ -1,6 +1,8 @@
 package com.kayo.soundstreak
 
 import android.content.ActivityNotFoundException
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -8,8 +10,11 @@ import android.net.Uri
 import android.widget.Toast
 
 /**
- * Looks a kanji up in Jisho. Prefers an installed Jisho app (through "process text" or "share"),
- * and falls back to jisho.org, which opens in the app if it handles those links, or else in the browser.
+ * Looks a kanji up in Jisho.
+ * 1. A Jisho app that accepts text ("process text" or "share") gets the kanji directly.
+ * 2. A Jisho app that can only be launched (like JishoX, wtf.boomy.jishox) is opened with the kanji
+ *    on the clipboard, ready to paste into its search.
+ * 3. Otherwise jisho.org opens in the browser.
  */
 object Jisho {
     private fun isJisho(pkg: String, label: CharSequence?) =
@@ -25,8 +30,25 @@ object Jisho {
             .setClassName(hit.activityInfo.packageName, hit.activityInfo.name)
     }
 
+    private fun findLaunchable(context: Context): Intent? {
+        val pm = context.packageManager
+        val launcher = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
+        val hit = pm.queryIntentActivities(launcher, 0).firstOrNull {
+            isJisho(it.activityInfo.packageName, it.loadLabel(pm))
+        } ?: return null
+        return pm.getLaunchIntentForPackage(hit.activityInfo.packageName)
+    }
+
     fun open(context: Context, kanji: String) {
+        val direct = findHandler(context, Intent.ACTION_PROCESS_TEXT) ?: findHandler(context, Intent.ACTION_SEND)
+        val launchOnly = if (direct == null) findLaunchable(context) else null
+        if (launchOnly != null) {
+            val clip = context.getSystemService(ClipboardManager::class.java)
+            clip.setPrimaryClip(ClipData.newPlainText("kanji", kanji))
+            Toast.makeText(context, "$kanji copied: paste it into Jisho's search", Toast.LENGTH_SHORT).show()
+        }
         val intents = listOfNotNull(
+            launchOnly,
             findHandler(context, Intent.ACTION_PROCESS_TEXT)
                 ?.putExtra(Intent.EXTRA_PROCESS_TEXT, kanji)
                 ?.putExtra(Intent.EXTRA_PROCESS_TEXT_READONLY, true),

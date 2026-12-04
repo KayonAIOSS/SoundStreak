@@ -70,3 +70,10 @@ class GotStore(context: Context) {
     fun load(): Set<String> = prefs.getStringSet("got", emptySet())!!.toSet()
     fun save(got: Set<String>) = prefs.edit().putStringSet("got", got.toSet()).apply()
 }
+
+/** Small string-set settings kept on the phone. */
+class Prefs(context: Context) {
+    private val prefs = context.getSharedPreferences("soundstreak", Context.MODE_PRIVATE)
+    fun names(key: String, default: Set<String>): Set<String> = prefs.getStringSet(key, null)?.toSet() ?: default
+    fun save(key: String, names: Set<String>) = prefs.edit().putStringSet(key, names.toSet()).apply()
+}

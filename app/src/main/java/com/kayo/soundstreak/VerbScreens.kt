@@ -29,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -161,8 +162,20 @@ fun TeTaScreen() {
 
 // ---------------------------------------------------------------- Forms
 
+/** Tap to mark a form as known (it joins the Build quiz) or as new. */
 @Composable
-fun FormsScreen() {
+internal fun KnowChip(known: Boolean, onClick: () -> Unit) = FilterChip(
+    selected = known,
+    onClick = onClick,
+    label = { Text(if (known) "✓ know it" else "new", fontSize = 13.sp) },
+    colors = chipColors(),
+)
+
+@Composable
+fun FormsScreen(known: Set<Form>, toggle: (Form) -> Unit) {
+    // Known forms first, then the rest in learning order. The order is fixed while you're here,
+    // so marking a form doesn't make the list jump under your finger.
+    val order = remember { Form.entries.sortedBy { it !in known } }
     var picked by rememberSaveable { mutableIntStateOf(0) }
     val v = VERBS[picked]
     val chips = rememberLazyListState()
@@ -202,12 +215,16 @@ fun FormsScreen() {
                 if (v.note.isNotEmpty()) Para(v.note, FitClose, 14)
             }
         }
-        items(Form.entries.toList()) { f ->
+        item {
+            Para("Forms you know come first. Tap \"new\" when one feels easy; Build only asks about forms marked \"know it\".", Muted, 13)
+        }
+        items(order) { f ->
             val w = Conj.of(v, f)
             Column(Modifier.fillMaxWidth().padding(horizontal = 4.dp)) {
-                Row(verticalAlignment = Alignment.Bottom) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(f.label, color = Accent, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.width(100.dp))
-                    Text(f.english, color = Muted, fontSize = 14.sp)
+                    Text(f.english, color = Muted, fontSize = 14.sp, modifier = Modifier.weight(1f))
+                    KnowChip(f in known) { toggle(f) }
                 }
                 Text(w.kanji, color = Ink, fontSize = 22.sp)
                 if (w.kanji != w.kana) Text(w.kana, color = Muted, fontSize = 14.sp)
@@ -229,13 +246,17 @@ class VerbQuizState {
     var right by mutableIntStateOf(0)
     var total by mutableIntStateOf(0)
 
-    fun next() {
-        val forms = if (teOnly) listOf(Form.TE, Form.TA, Form.TEIRU, Form.TARA) else Form.entries.toList()
+    fun next(known: Set<Form>) {
+        val forms = when {
+            teOnly -> listOf(Form.TE, Form.TA, Form.TEIRU, Form.TARA)
+            known.isNotEmpty() -> known.toList()
+            else -> Form.entries.toList()
+        }
         var v: Verb
         var f: Form
         do {
             v = VERBS.random(); f = forms.random()
-        } while (v == verb && f == form)
+        } while (v == verb && f == form && (forms.size > 1 || VERBS.size > 1))
         val answer = Conj.of(v, f)
         val opts = linkedSetOf(answer)
         Conj.mistakes(v, f).take(2).forEach { opts += it }
@@ -248,8 +269,8 @@ class VerbQuizState {
 }
 
 @Composable
-fun BuildScreen(st: VerbQuizState) {
-    if (st.verb == null) st.next()
+fun BuildScreen(st: VerbQuizState, known: Set<Form>) {
+    if (st.verb == null) st.next(known)
     val v = st.verb ?: return
     val answer = Conj.of(v, st.form)
     Column(
@@ -257,8 +278,12 @@ fun BuildScreen(st: VerbQuizState) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        FilterChip(selected = st.teOnly, onClick = { st.teOnly = !st.teOnly; st.next() },
+        FilterChip(selected = st.teOnly, onClick = { st.teOnly = !st.teOnly; st.next(known) },
             label = { Text("Only て / た forms") }, colors = chipColors())
+        if (!st.teOnly) Text(
+            if (known.isEmpty()) "Asking about every form (none marked in Forms)" else "Asking about the ${known.size} forms you know",
+            color = Muted, fontSize = 13.sp,
+        )
         Row(verticalAlignment = Alignment.Bottom) {
             Text(v.kanji, color = Ink, fontSize = 48.sp)
             Spacer(Modifier.width(12.dp))
@@ -298,7 +323,7 @@ fun BuildScreen(st: VerbQuizState) {
             }
         }
         Text("${st.right} / ${st.total} this visit", color = Muted, fontSize = 13.sp)
-        Button(onClick = { st.next() }, colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Black)) {
+        Button(onClick = { st.next(known) }, colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Black)) {
             Text("Next →", fontSize = 16.sp)
         }
         Spacer(Modifier.height(8.dp))

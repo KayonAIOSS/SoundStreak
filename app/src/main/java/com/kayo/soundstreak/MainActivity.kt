@@ -63,7 +63,8 @@ private class Tab(val glyph: String, val label: String)
 
 private enum class Section(val glyph: String, val title: String, val tabs: List<Tab>) {
     KANJI("漢", "Kanji", listOf(Tab("則", "The rule"), Tab("族", "Families"), Tab("問", "Guess"), Tab("部", "Meaning"))),
-    VERBS("動", "Verbs", listOf(Tab("段", "Stems"), Tab("て", "て / た"), Tab("形", "Forms"), Tab("作", "Build"))),
+    VERBS("動", "Verbs", listOf(Tab("段", "Stems"), Tab("て", "て / た"), Tab("表", "Forms"), Tab("作", "Build"))),
+    ADJECTIVES("形", "Adjectives", listOf(Tab("則", "The rule"), Tab("表", "Forms"), Tab("作", "Build"))),
     KANA("あ", "Kana", listOf(Tab("あ", "Hiragana"), Tab("ア", "Katakana"))),
 }
 
@@ -88,6 +89,26 @@ private fun App(data: KanjiData) {
     val holder = rememberSaveableStateHolder()
     val kanjiQuiz = remember { KanjiQuizState() }
     val verbQuiz = remember { VerbQuizState() }
+    val adjQuiz = remember { AdjQuizState() }
+
+    // Which verb and adjective forms are marked "know it". Build only asks about these.
+    val prefs = remember { Prefs(context) }
+    var knownVerbs by remember {
+        mutableStateOf(prefs.names("knownVerbForms", DEFAULT_KNOWN_VERB_FORMS.map { it.name }.toSet())
+            .mapNotNull { n -> Form.entries.firstOrNull { it.name == n } }.toSet())
+    }
+    var knownAdjs by remember {
+        mutableStateOf(prefs.names("knownAdjForms", emptySet())
+            .mapNotNull { n -> AForm.entries.firstOrNull { it.name == n } }.toSet())
+    }
+    val toggleVerb: (Form) -> Unit = { f ->
+        knownVerbs = if (f in knownVerbs) knownVerbs - f else knownVerbs + f
+        prefs.save("knownVerbForms", knownVerbs.map { it.name }.toSet())
+    }
+    val toggleAdj: (AForm) -> Unit = { f ->
+        knownAdjs = if (f in knownAdjs) knownAdjs - f else knownAdjs + f
+        prefs.save("knownAdjForms", knownAdjs.map { it.name }.toSet())
+    }
 
     val drawer = rememberDrawerState(DrawerValue.Closed)
     val scope = rememberCoroutineScope()
@@ -161,8 +182,13 @@ private fun App(data: KanjiData) {
                         Section.VERBS -> when (tab) {
                             0 -> StemsScreen()
                             1 -> TeTaScreen()
-                            2 -> FormsScreen()
-                            else -> BuildScreen(verbQuiz)
+                            2 -> FormsScreen(knownVerbs, toggleVerb)
+                            else -> BuildScreen(verbQuiz, knownVerbs)
+                        }
+                        Section.ADJECTIVES -> when (tab) {
+                            0 -> AdjRuleScreen()
+                            1 -> AdjFormsScreen(knownAdjs, toggleAdj)
+                            else -> AdjBuildScreen(adjQuiz, knownAdjs)
                         }
                         Section.KANA -> KanaScreen(katakana = tab == 1)
                     }

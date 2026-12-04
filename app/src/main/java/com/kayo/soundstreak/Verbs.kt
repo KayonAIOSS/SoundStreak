@@ -20,26 +20,30 @@ data class Word(val kanji: String, val kana: String) {
     val label get() = if (kanji == kana) kana else "$kanji（$kana）"
 }
 
+/** In learning order: the forms most people meet first come first. */
 enum class Form(val label: String, val english: String) {
     POLITE("ます", "polite"),
     POLITE_NEG("ません", "polite, not"),
     POLITE_PAST("ました", "polite, did"),
     NEG("ない", "not"),
-    PAST_NEG("なかった", "didn't"),
+    WANT("たい", "want to"),
     TE("て", "and / please (te-form)"),
     TA("た", "did (past)"),
     TEIRU("ている", "is doing"),
     TARA("たら", "if / when (after)"),
-    WANT("たい", "want to"),
     NOT_WANT("たくない", "don't want to"),
+    PAST_NEG("なかった", "didn't"),
+    POTENTIAL("can", "can do (potential)"),
+    VOLITIONAL("う / よう", "let's / I'll"),
     WHILE("ながら", "while doing"),
     BA("ば", "if"),
-    POTENTIAL("can", "can do (potential)"),
-    PASSIVE("passive", "is done to"),
-    CAUSATIVE("causative", "make / let do"),
-    VOLITIONAL("う / よう", "let's"),
-    IMPERATIVE("command", "do it!"),
+    PASSIVE("passive", "is done (to someone)"),
+    CAUSATIVE("causative", "make / let someone do"),
+    IMPERATIVE("command", "do it! (blunt)"),
 }
+
+/** What Kayo already knew on 2026-12-04; the starting marks. */
+val DEFAULT_KNOWN_VERB_FORMS = setOf(Form.POLITE, Form.POLITE_NEG, Form.POLITE_PAST, Form.NEG, Form.WANT, Form.TE, Form.TA)
 
 private val ROWS = mapOf(
     'う' to "わいうえお", 'く' to "かきくけこ", 'ぐ' to "がぎぐげご", 'す' to "さしすせそ", 'つ' to "たちつてと",

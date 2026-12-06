@@ -89,7 +89,7 @@ fun StemsScreen() {
         Panel {
             Heading("たい is a stack of two rules")
             Para("i-stem + たい = want to: 書きたい, 食べたい, したい, 来たい（きたい）.")
-            Para("Then たい behaves like an い-adjective, so you already know the rest:")
+            Para("Then たい behaves like an い-adjective and takes the same endings (see Adjectives):")
             Mono("書きたくない        don't want to", size = 16)
             Mono("書きたかった        wanted to", size = 16)
             Mono("書きたくなかった  didn't want to", size = 16)
@@ -216,7 +216,7 @@ fun FormsScreen(known: Set<Form>, toggle: (Form) -> Unit) {
             }
         }
         item {
-            Para("Forms you know come first. Tap \"new\" when one feels easy; Build only asks about forms marked \"know it\".", Muted, 13)
+            Para("Forms you know come first. Mark one \"know it\" when it feels easy. Build asks about every form; the ones marked new come with a hint.", Muted, 13)
         }
         items(order) { f ->
             val w = Conj.of(v, f)
@@ -229,6 +229,7 @@ fun FormsScreen(known: Set<Form>, toggle: (Form) -> Unit) {
                 Text(w.kanji, color = Ink, fontSize = 22.sp)
                 if (w.kanji != w.kana) Text(w.kana, color = Muted, fontSize = 14.sp)
                 Text(Conj.explain(v, f), color = Muted, fontSize = 13.sp)
+                Text(f.use, color = FitClose, fontSize = 13.sp)
             }
         }
         item { Spacer(Modifier.height(8.dp)) }
@@ -239,6 +240,7 @@ fun FormsScreen(known: Set<Form>, toggle: (Form) -> Unit) {
 
 class VerbQuizState {
     var teOnly by mutableStateOf(false)
+    var onlyKnown by mutableStateOf(false)
     var verb by mutableStateOf<Verb?>(null)
     var form by mutableStateOf(Form.POLITE)
     var options by mutableStateOf<List<Word>>(emptyList())
@@ -249,7 +251,7 @@ class VerbQuizState {
     fun next(known: Set<Form>) {
         val forms = when {
             teOnly -> listOf(Form.TE, Form.TA, Form.TEIRU, Form.TARA)
-            known.isNotEmpty() -> known.toList()
+            onlyKnown && known.isNotEmpty() -> known.toList()
             else -> Form.entries.toList()
         }
         var v: Verb
@@ -278,12 +280,12 @@ fun BuildScreen(st: VerbQuizState, known: Set<Form>) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        FilterChip(selected = st.teOnly, onClick = { st.teOnly = !st.teOnly; st.next(known) },
-            label = { Text("Only て / た forms") }, colors = chipColors())
-        if (!st.teOnly) Text(
-            if (known.isEmpty()) "Asking about every form (none marked in Forms)" else "Asking about the ${known.size} forms you know",
-            color = Muted, fontSize = 13.sp,
-        )
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FilterChip(selected = st.teOnly, onClick = { st.teOnly = !st.teOnly; st.next(known) },
+                label = { Text("Only て / た") }, colors = chipColors())
+            FilterChip(selected = st.onlyKnown, onClick = { st.onlyKnown = !st.onlyKnown; st.next(known) },
+                label = { Text("Only ones I know") }, colors = chipColors())
+        }
         Row(verticalAlignment = Alignment.Bottom) {
             Text(v.kanji, color = Ink, fontSize = 48.sp)
             Spacer(Modifier.width(12.dp))
@@ -292,6 +294,10 @@ fun BuildScreen(st: VerbQuizState, known: Set<Form>) {
         Para("\"${v.meaning}\"  +  ${st.form.english}", Ink, 17)
         // The ending stays hidden until you answer; otherwise it gives the answer away.
         Text(if (st.picked == null) "?" else st.form.label, color = Accent, fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
+        if (st.picked == null && st.form !in known) Panel(border = FitClose) {
+            Text("New form", color = FitClose, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Para(st.form.use, Ink, 14)
+        }
 
         st.options.forEach { w ->
             val isRight = w == answer
@@ -319,6 +325,7 @@ fun BuildScreen(st: VerbQuizState, known: Set<Form>) {
             Panel(border = Accent) {
                 Text(answer.label, color = Ink, fontSize = 18.sp)
                 Para(Conj.explain(v, st.form), Ink, 15)
+                Para(st.form.use, Muted, 14)
                 if (v.note.isNotEmpty()) Para(v.note, FitClose, 14)
             }
         }

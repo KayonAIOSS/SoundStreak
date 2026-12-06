@@ -21,30 +21,28 @@ data class Word(val kanji: String, val kana: String) {
 }
 
 /** In learning order: the forms most people meet first come first. */
-enum class Form(val label: String, val english: String) {
+enum class Form(val label: String, val english: String, val use: String) {
     // The five most charts show, one per stem: ない (a), ます (i), dictionary (u), potential (e), let's (o).
-    NEG("ない", "not"),
-    POLITE("ます", "polite"),
-    POTENTIAL("can", "can do (potential)"),
-    VOLITIONAL("う / よう", "let's / I'll"),
-    WANT("たい", "want to"),
-    TE("て", "and / please (te-form)"),
-    TA("た", "did (past)"),
-    POLITE_NEG("ません", "polite, not"),
-    POLITE_PAST("ました", "polite, did"),
-    TEIRU("ている", "is doing"),
-    TARA("たら", "if / when (after)"),
-    NOT_WANT("たくない", "don't want to"),
-    PAST_NEG("なかった", "didn't"),
-    WHILE("ながら", "while doing"),
-    BA("ば", "if"),
-    PASSIVE("passive", "is done (to someone)"),
-    CAUSATIVE("causative", "make / let someone do"),
-    IMPERATIVE("command", "do it! (blunt)"),
+    NEG("ない", "not", "Plain \"don't\". Casual speech, and inside longer sentences even when the end is polite."),
+    POLITE("ます", "polite", "Polite present or future. The default with strangers, shops, teachers."),
+    POTENTIAL("can", "can do (potential)", "\"Can do\". What you can do usually takes が: ピアノが弾ける, \"can play piano\"."),
+    VOLITIONAL("う / よう", "let's / I'll", "\"Let's ___\" to others, or \"I'll ___\" to yourself. With と思う: \"I'm thinking of ___ing\"."),
+    WANT("たい", "want to", "\"I want to ___\", about yourself. It conjugates like an い-adjective (たくない, たかった)."),
+    TE("て", "and / please (te-form)", "Joins actions (\"and then\"), makes requests (てください), and builds other forms (ている, てもいい)."),
+    TA("た", "did (past)", "Plain past. Also goes before nouns: 昨日撮った写真, \"the photo I took yesterday\"."),
+    POLITE_NEG("ません", "polite, not", "Polite \"don't\"."),
+    POLITE_PAST("ました", "polite, did", "Polite past."),
+    TEIRU("ている", "is doing", "An action going on now (雨が降っている, it's raining), or a state that stays after it happened (結婚している, is married)."),
+    TARA("たら", "if / when (after)", "\"If / once ___ happens, then…\". The most general \"if\"; also \"when I did X, Y happened\"."),
+    NOT_WANT("たくない", "don't want to", "\"Don't want to ___\". たい is an い-adjective, so it says no the way い-adjectives do."),
+    PAST_NEG("なかった", "didn't", "Plain \"didn't\"."),
+    WHILE("ながら", "while doing", "One person doing two things at once: 歩きながら電話する, \"talk on the phone while walking\"."),
+    BA("ば", "if", "\"If ___\" as a condition. Common in advice: 頼めばいい, \"you should just ask\"."),
+    PASSIVE("passive", "is done (to someone)", "\"Gets ___ed\". Also the annoyed passive: 雨に降られた, \"I got rained on\"."),
+    CAUSATIVE("causative", "make / let someone do", "\"Make or let someone ___\". 休ませてください, \"please let me rest\"."),
+    IMPERATIVE("command", "do it! (blunt)", "A blunt order. Rude in normal talk; you hear it in anime, sports, signs and anger. Normal requests use てください."),
 }
 
-/** What Kayo already knew on 2026-12-04: the usual five-stem chart (ない, ます, る, potential, let's), plus たい, て and た. */
-val DEFAULT_KNOWN_VERB_FORMS = setOf(Form.NEG, Form.POLITE, Form.POTENTIAL, Form.VOLITIONAL, Form.WANT, Form.TE, Form.TA)
 
 private val ROWS = mapOf(
     'う' to "わいうえお", 'く' to "かきくけこ", 'ぐ' to "がぎぐげご", 'す' to "さしすせそ", 'つ' to "たちつてと",

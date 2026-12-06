@@ -136,7 +136,7 @@ fun AdjFormsScreen(known: Set<AForm>, toggle: (AForm) -> Unit) {
             }
         }
         item {
-            Para("Forms you know come first. Tap \"new\" when one feels easy; Build only asks about forms marked \"know it\".", Muted, 13)
+            Para("Forms you know come first. Mark one \"know it\" when it feels easy. Build asks about every form; the ones marked new come with a hint.", Muted, 13)
         }
         items(order) { f ->
             val w = AdjConj.of(a, f)
@@ -149,6 +149,7 @@ fun AdjFormsScreen(known: Set<AForm>, toggle: (AForm) -> Unit) {
                 Text(w.kanji, color = Ink, fontSize = 22.sp)
                 if (w.kanji != w.kana) Text(w.kana, color = Muted, fontSize = 14.sp)
                 Text(AdjConj.explain(a, f), color = Muted, fontSize = 13.sp)
+                Text(f.use, color = FitClose, fontSize = 13.sp)
             }
         }
         item { Spacer(Modifier.height(8.dp)) }
@@ -159,6 +160,7 @@ fun AdjFormsScreen(known: Set<AForm>, toggle: (AForm) -> Unit) {
 
 class AdjQuizState {
     var adj by mutableStateOf<Adj?>(null)
+    var onlyKnown by mutableStateOf(false)
     var form by mutableStateOf(AForm.NEG)
     var options by mutableStateOf<List<Word>>(emptyList())
     var picked by mutableStateOf<Word?>(null)
@@ -166,7 +168,7 @@ class AdjQuizState {
     var total by mutableIntStateOf(0)
 
     fun next(known: Set<AForm>) {
-        val forms = if (known.isNotEmpty()) known.toList() else AForm.entries.toList()
+        val forms = if (onlyKnown && known.isNotEmpty()) known.toList() else AForm.entries.toList()
         var a: Adj
         var f: AForm
         do {
@@ -193,10 +195,8 @@ fun AdjBuildScreen(st: AdjQuizState, known: Set<AForm>) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Text(
-            if (known.isEmpty()) "Asking about every form (none marked in Forms)" else "Asking about the ${known.size} forms you know",
-            color = Muted, fontSize = 13.sp,
-        )
+        FilterChip(selected = st.onlyKnown, onClick = { st.onlyKnown = !st.onlyKnown; st.next(known) },
+            label = { Text("Only ones I know") }, colors = chipColors())
         Row(verticalAlignment = Alignment.Bottom) {
             Text(a.kanji, color = Ink, fontSize = 48.sp)
             if (a.kanji != a.reading) {
@@ -205,6 +205,10 @@ fun AdjBuildScreen(st: AdjQuizState, known: Set<AForm>) {
             }
         }
         Para("\"${a.meaning}\"  →  ${st.form.english}", Ink, 17)
+        if (st.picked == null && st.form !in known) Panel(border = FitClose) {
+            Text("New form", color = FitClose, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Para(st.form.use, Ink, 14)
+        }
 
         st.options.forEach { w ->
             val isRight = w == answer
@@ -232,6 +236,7 @@ fun AdjBuildScreen(st: AdjQuizState, known: Set<AForm>) {
             Panel(border = Accent) {
                 Text(answer.label, color = Ink, fontSize = 18.sp)
                 Para(AdjConj.explain(a, st.form), Ink, 15)
+                Para(st.form.use, Muted, 14)
                 if (a.note.isNotEmpty()) Para(a.note, FitClose, 14)
             }
         }

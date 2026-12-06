@@ -16,19 +16,19 @@ data class Adj(
 )
 
 /** In learning order. */
-enum class AForm(val label: String, val english: String) {
-    POLITE("です", "is (polite)"),
-    NEG("not", "isn't"),
-    PAST("past", "was"),
-    PAST_NEG("past not", "wasn't"),
-    POLITE_NEG("polite not", "isn't (polite)"),
-    POLITE_PAST("polite past", "was (polite)"),
-    NOUN_MOD("before a noun", "a ___ thing"),
-    TE("て", "and… (joins to the next part)"),
-    ADVERB("adverb", "___-ly"),
-    SOU("そう", "looks ___"),
-    TARA("たら", "if / when it's ___"),
-    BA("ば / なら", "if it's ___"),
+enum class AForm(val label: String, val english: String, val use: String) {
+    POLITE("です", "is (polite)", "Polite \"is ___\". This です ends the sentence; nothing polite goes after it."),
+    NEG("not", "isn't", "Plain \"isn't ___\"."),
+    PAST("past", "was", "Plain \"was ___\"."),
+    PAST_NEG("past not", "wasn't", "Plain \"wasn't ___\"."),
+    POLITE_NEG("polite not", "isn't (polite)", "Polite \"isn't ___\". The です on the end is the politeness itself, so there's never a second です."),
+    POLITE_PAST("polite past", "was (polite)", "Polite \"was ___\"."),
+    NOUN_MOD("before a noun", "a ___ thing", "Describing a noun directly: 長い髪, 素敵な部屋."),
+    TE("て", "and… (joins to the next part)", "Joins descriptions: 広くて明るい, \"spacious and bright\". Also gives a reason: 眠くて…, \"I'm sleepy, so…\"."),
+    ADVERB("adverb", "___-ly", "How something is done (早く走る, 上手に話す), and before なる, \"become\": 暗くなる."),
+    SOU("そう", "looks ___", "\"Looks ___\" when you're guessing from appearance: おいしそう. Not for things you see at a glance, like pretty or cute."),
+    TARA("たら", "if / when it's ___", "\"If / when it's ___\". The general \"if\"."),
+    BA("ば / なら", "if it's ___", "\"If it's ___\". With な-adjectives this is なら."),
 }
 
 object AdjConj {
@@ -77,7 +77,7 @@ object AdjConj {
             AForm.NEG -> "+ じゃない (formal: ではない)"
             AForm.PAST -> "+ だった, the past of だ"
             AForm.PAST_NEG -> "+ じゃなかった"
-            AForm.POLITE_NEG -> "+ じゃないです (formal: ではありません)"
+            AForm.POLITE_NEG -> "+ じゃない + です. That です is the polite ending, so the sentence stops there (formal: ではありません)"
             AForm.POLITE_PAST -> "+ でした, the polite past of です"
             AForm.NOUN_MOD -> "+ な before a noun; that's where the name comes from"
             AForm.TE -> "+ で"
@@ -93,7 +93,7 @@ object AdjConj {
             AForm.NEG -> "$drop + くない"
             AForm.PAST -> "$drop + かった (never いでした)"
             AForm.PAST_NEG -> "$drop + くなかった"
-            AForm.POLITE_NEG -> "$drop + くないです (or くありません)"
+            AForm.POLITE_NEG -> "$drop + くない + です. That です is the polite ending, so the sentence stops there (or くありません)"
             AForm.POLITE_PAST -> "$drop + かったです; never ${a.kanji}でした"
             AForm.NOUN_MOD -> "the plain form goes straight before the noun"
             AForm.TE -> "$drop + くて"
@@ -132,7 +132,7 @@ val ADJECTIVES = listOf(
     Adj("難しい", "むずかしい", "difficult", AType.I),
     Adj("寒い", "さむい", "cold (weather)", AType.I),
     Adj("暑い", "あつい", "hot (weather)", AType.I),
-    Adj("可愛い", "かわいい", "cute", AType.I),
+    Adj("可愛い", "かわいい", "cute", AType.I, "かわいそう is a different word, \"pitiful, poor thing\" (可哀想). For \"looks cute\" people just say かわいい."),
     Adj("怖い", "こわい", "scary", AType.I),
     Adj("優しい", "やさしい", "kind, gentle", AType.I),
     Adj("悲しい", "かなしい", "sad", AType.I),

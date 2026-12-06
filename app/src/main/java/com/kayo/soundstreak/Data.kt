@@ -5,7 +5,13 @@ import org.json.JSONObject
 
 enum class Fit { SAME, CLOSE, BRANCH, ODD }
 
-data class Member(val kanji: String, val reading: String, val meaning: String, val fit: Fit)
+/** A piece of a kanji and its name. */
+data class Part(val glyph: String, val name: String)
+
+data class Member(val kanji: String, val reading: String, val meaning: String, val fit: Fit, val parts: List<Part> = emptyList())
+
+/** A word written with two or more kanji. */
+data class Compound(val word: String, val reading: String, val meaning: String)
 
 data class Family(
     val id: Int,
@@ -30,7 +36,7 @@ data class Family(
 
 data class MeaningPart(val glyph: String, val meaning: String)
 
-class KanjiData(val families: List<Family>, val meaningParts: List<MeaningPart>) {
+class KanjiData(val families: List<Family>, val meaningParts: List<MeaningPart>, val compounds: List<Compound>) {
     val allReadings: List<String> =
         families.flatMap { f -> listOf(f.sound) + f.members.map { it.reading } }.distinct()
 
@@ -50,7 +56,11 @@ class KanjiData(val families: List<Family>, val meaningParts: List<MeaningPart>)
                     note = f.getString("note"),
                     members = (0 until ms.length()).map { j ->
                         val m = ms.getJSONObject(j)
-                        Member(m.getString("k"), m.getString("r"), m.getString("m"), Fit.valueOf(m.getString("f").uppercase()))
+                        val ps = m.optJSONArray("p")
+                        val parts = if (ps == null) emptyList() else (0 until ps.length()).map { n ->
+                            val p = ps.getJSONArray(n); Part(p.getString(0), p.getString(1))
+                        }
+                        Member(m.getString("k"), m.getString("r"), m.getString("m"), Fit.valueOf(m.getString("f").uppercase()), parts)
                     },
                 )
             }.sortedWith(Family.ORDER)
@@ -59,7 +69,12 @@ class KanjiData(val families: List<Family>, val meaningParts: List<MeaningPart>)
                 val p = parts.getJSONObject(it)
                 MeaningPart(p.getString("k"), p.getString("m"))
             }
-            return KanjiData(families, meaningParts)
+            val cs = root.optJSONArray("compounds")
+            val compounds = if (cs == null) emptyList() else (0 until cs.length()).map {
+                val c = cs.getJSONObject(it)
+                Compound(c.getString("w"), c.getString("r"), c.getString("m"))
+            }
+            return KanjiData(families, meaningParts, compounds)
         }
     }
 }
@@ -67,8 +82,10 @@ class KanjiData(val families: List<Family>, val meaningParts: List<MeaningPart>)
 /** Which families are marked "got it". Kept on the phone only. */
 class GotStore(context: Context) {
     private val prefs = context.getSharedPreferences("soundstreak", Context.MODE_PRIVATE)
-    fun load(): Set<String> = prefs.getStringSet("got", emptySet())!!.toSet()
-    fun save(got: Set<String>) = prefs.edit().putStringSet("got", got.toSet()).apply()
+    fun load(): Set<String> = prefs.getStringSet(KEY, emptySet())!!.toSet()
+    fun save(got: Set<String>) = prefs.edit().putStringSet(KEY, got.toSet()).apply()
+    // A new key (2026-12-06) so marks start empty again; the old "got" set is no longer read.
+    private companion object { const val KEY = "got2" }
 }
 
 /** Small string-set settings kept on the phone. */

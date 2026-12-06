@@ -10,37 +10,97 @@
      "k": "清",
      "r": "セイ",
      "m": "pure",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "青",
+       "blue"
+      ]
+     ]
     },
     {
      "k": "晴",
      "r": "セイ",
      "m": "clear weather",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "青",
+       "blue"
+      ]
+     ]
     },
     {
      "k": "精",
      "r": "セイ",
      "m": "spirit, refined",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "米",
+       "rice, grain"
+      ],
+      [
+       "青",
+       "blue"
+      ]
+     ]
     },
     {
      "k": "静",
      "r": "セイ",
      "m": "quiet",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "青",
+       "blue"
+      ],
+      [
+       "争",
+       "contend"
+      ]
+     ]
     },
     {
      "k": "請",
      "r": "セイ",
      "m": "request",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "青",
+       "blue"
+      ]
+     ]
     },
     {
      "k": "情",
      "r": "ジョウ",
      "m": "feelings",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "青",
+       "blue"
+      ]
+     ]
     }
    ]
   },
@@ -54,37 +114,97 @@
      "k": "時",
      "r": "ジ",
      "m": "time",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "寺",
+       "temple"
+      ]
+     ]
     },
     {
      "k": "持",
      "r": "ジ",
      "m": "hold",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "寺",
+       "temple"
+      ]
+     ]
     },
     {
      "k": "侍",
      "r": "ジ",
      "m": "samurai",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "寺",
+       "temple"
+      ]
+     ]
     },
     {
      "k": "詩",
      "r": "シ",
      "m": "poem",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "寺",
+       "temple"
+      ]
+     ]
     },
     {
      "k": "特",
      "r": "トク",
      "m": "special",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "牛",
+       "cow"
+      ],
+      [
+       "寺",
+       "temple"
+      ]
+     ]
     },
     {
      "k": "等",
      "r": "トウ",
      "m": "equal, etc.",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "竹",
+       "bamboo"
+      ],
+      [
+       "寺",
+       "temple"
+      ]
+     ]
     }
    ]
   },
@@ -98,25 +218,65 @@
      "k": "性",
      "r": "セイ",
      "m": "nature, sex",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "生",
+       "life"
+      ]
+     ]
     },
     {
      "k": "星",
      "r": "セイ",
      "m": "star",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "生",
+       "life"
+      ]
+     ]
     },
     {
      "k": "姓",
      "r": "セイ",
      "m": "surname",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "女",
+       "woman"
+      ],
+      [
+       "生",
+       "life"
+      ]
+     ]
     },
     {
      "k": "牲",
      "r": "セイ",
      "m": "sacrifice",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "牛",
+       "cow"
+      ],
+      [
+       "生",
+       "life"
+      ]
+     ]
     }
    ]
   },
@@ -130,31 +290,85 @@
      "k": "政",
      "r": "セイ",
      "m": "politics",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "正",
+       "correct"
+      ],
+      [
+       "攵",
+       "strike, action"
+      ]
+     ]
     },
     {
      "k": "整",
      "r": "セイ",
      "m": "arrange",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "束",
+       "bundle"
+      ],
+      [
+       "攵",
+       "strike, action"
+      ],
+      [
+       "正",
+       "correct"
+      ]
+     ]
     },
     {
      "k": "征",
      "r": "セイ",
      "m": "conquer",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "彳",
+       "going, path"
+      ],
+      [
+       "正",
+       "correct"
+      ]
+     ]
     },
     {
      "k": "証",
      "r": "ショウ",
      "m": "proof",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "正",
+       "correct"
+      ]
+     ]
     },
     {
      "k": "症",
      "r": "ショウ",
      "m": "symptom",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "疒",
+       "illness"
+      ],
+      [
+       "正",
+       "correct"
+      ]
+     ]
     }
    ]
   },
@@ -168,19 +382,49 @@
      "k": "誠",
      "r": "セイ",
      "m": "sincerity",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "成",
+       "become"
+      ]
+     ]
     },
     {
      "k": "盛",
      "r": "セイ",
      "m": "prosper, heap",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "成",
+       "become"
+      ],
+      [
+       "皿",
+       "dish"
+      ]
+     ]
     },
     {
      "k": "城",
      "r": "ジョウ",
      "m": "castle",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "土",
+       "earth, ground"
+      ],
+      [
+       "成",
+       "become"
+      ]
+     ]
     }
    ]
   },
@@ -194,49 +438,129 @@
      "k": "放",
      "r": "ホウ",
      "m": "release",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "方",
+       "direction"
+      ],
+      [
+       "攵",
+       "strike, action"
+      ]
+     ]
     },
     {
      "k": "訪",
      "r": "ホウ",
      "m": "visit",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "方",
+       "direction"
+      ]
+     ]
     },
     {
      "k": "芳",
      "r": "ホウ",
      "m": "fragrant",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "方",
+       "direction"
+      ]
+     ]
     },
     {
      "k": "防",
      "r": "ボウ",
      "m": "defend",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "阝",
+       "hill"
+      ],
+      [
+       "方",
+       "direction"
+      ]
+     ]
     },
     {
      "k": "妨",
      "r": "ボウ",
      "m": "obstruct",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "女",
+       "woman"
+      ],
+      [
+       "方",
+       "direction"
+      ]
+     ]
     },
     {
      "k": "房",
      "r": "ボウ",
      "m": "room, tassel",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "戸",
+       "door"
+      ],
+      [
+       "方",
+       "direction"
+      ]
+     ]
     },
     {
      "k": "肪",
      "r": "ボウ",
      "m": "fat",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "方",
+       "direction"
+      ]
+     ]
     },
     {
      "k": "紡",
      "r": "ボウ",
      "m": "spin thread",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "方",
+       "direction"
+      ]
+     ]
     }
    ]
   },
@@ -250,31 +574,81 @@
      "k": "抱",
      "r": "ホウ",
      "m": "embrace",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "包",
+       "wrap"
+      ]
+     ]
     },
     {
      "k": "泡",
      "r": "ホウ",
      "m": "bubble",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "包",
+       "wrap"
+      ]
+     ]
     },
     {
      "k": "胞",
      "r": "ホウ",
      "m": "cell (biology)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "包",
+       "wrap"
+      ]
+     ]
     },
     {
      "k": "砲",
      "r": "ホウ",
      "m": "cannon",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "石",
+       "stone"
+      ],
+      [
+       "包",
+       "wrap"
+      ]
+     ]
     },
     {
      "k": "飽",
      "r": "ホウ",
      "m": "full, bored",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "飠",
+       "food"
+      ],
+      [
+       "包",
+       "wrap"
+      ]
+     ]
     }
    ]
   },
@@ -288,31 +662,81 @@
      "k": "校",
      "r": "コウ",
      "m": "school",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "交",
+       "mix"
+      ]
+     ]
     },
     {
      "k": "効",
      "r": "コウ",
      "m": "effect",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "交",
+       "mix"
+      ],
+      [
+       "力",
+       "strength"
+      ]
+     ]
     },
     {
      "k": "郊",
      "r": "コウ",
      "m": "suburb",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "交",
+       "mix"
+      ],
+      [
+       "阝",
+       "town"
+      ]
+     ]
     },
     {
      "k": "絞",
      "r": "コウ",
      "m": "wring",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "交",
+       "mix"
+      ]
+     ]
     },
     {
      "k": "較",
      "r": "カク",
      "m": "compare",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "車",
+       "vehicle"
+      ],
+      [
+       "交",
+       "mix"
+      ]
+     ]
     }
    ]
   },
@@ -326,43 +750,117 @@
      "k": "功",
      "r": "コウ",
      "m": "achievement",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "工",
+       "craft"
+      ],
+      [
+       "力",
+       "strength"
+      ]
+     ]
     },
     {
      "k": "紅",
      "r": "コウ",
      "m": "crimson",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "工",
+       "craft"
+      ]
+     ]
     },
     {
      "k": "攻",
      "r": "コウ",
      "m": "attack",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "工",
+       "craft"
+      ],
+      [
+       "攵",
+       "strike, action"
+      ]
+     ]
     },
     {
      "k": "江",
      "r": "コウ",
      "m": "inlet",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "工",
+       "craft"
+      ]
+     ]
     },
     {
      "k": "項",
      "r": "コウ",
      "m": "item, clause",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "工",
+       "craft"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     },
     {
      "k": "控",
      "r": "コウ",
      "m": "hold back",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "穴",
+       "hole"
+      ],
+      [
+       "工",
+       "craft"
+      ]
+     ]
     },
     {
      "k": "空",
      "r": "クウ",
      "m": "sky, empty",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "穴",
+       "hole"
+      ],
+      [
+       "工",
+       "craft"
+      ]
+     ]
     }
    ]
   },
@@ -376,37 +874,105 @@
      "k": "固",
      "r": "コ",
      "m": "hard, firm",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "囗",
+       "enclosure"
+      ],
+      [
+       "古",
+       "old"
+      ]
+     ]
     },
     {
      "k": "個",
      "r": "コ",
      "m": "individual",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "囗",
+       "enclosure"
+      ],
+      [
+       "古",
+       "old"
+      ]
+     ]
     },
     {
      "k": "故",
      "r": "コ",
      "m": "reason; the late",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "古",
+       "old"
+      ],
+      [
+       "攵",
+       "strike, action"
+      ]
+     ]
     },
     {
      "k": "湖",
      "r": "コ",
      "m": "lake",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "古",
+       "old"
+      ],
+      [
+       "月",
+       "body (or moon)"
+      ]
+     ]
     },
     {
      "k": "枯",
      "r": "コ",
      "m": "wither",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "古",
+       "old"
+      ]
+     ]
     },
     {
      "k": "苦",
      "r": "ク",
      "m": "suffering",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "古",
+       "old"
+      ]
+     ]
     }
    ]
   },
@@ -420,19 +986,49 @@
      "k": "花",
      "r": "カ",
      "m": "flower",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "化",
+       "change"
+      ]
+     ]
     },
     {
      "k": "貨",
      "r": "カ",
      "m": "goods",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "化",
+       "change"
+      ],
+      [
+       "貝",
+       "money (once shells)"
+      ]
+     ]
     },
     {
      "k": "靴",
      "r": "カ",
      "m": "shoes",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "革",
+       "leather"
+      ],
+      [
+       "化",
+       "change"
+      ]
+     ]
     }
    ]
   },
@@ -446,25 +1042,69 @@
      "k": "何",
      "r": "カ",
      "m": "what",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "可",
+       "possible"
+      ]
+     ]
     },
     {
      "k": "河",
      "r": "カ",
      "m": "river",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "可",
+       "possible"
+      ]
+     ]
     },
     {
      "k": "歌",
      "r": "カ",
      "m": "song",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "可",
+       "possible"
+      ],
+      [
+       "欠",
+       "yawn, lacking"
+      ]
+     ]
     },
     {
      "k": "荷",
      "r": "カ",
      "m": "cargo",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "可",
+       "possible"
+      ]
+     ]
     }
    ]
   },
@@ -478,13 +1118,33 @@
      "k": "課",
      "r": "カ",
      "m": "section, lesson",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "果",
+       "fruit, result"
+      ]
+     ]
     },
     {
      "k": "菓",
      "r": "カ",
      "m": "sweets",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "果",
+       "fruit, result"
+      ]
+     ]
     }
    ]
   },
@@ -498,13 +1158,33 @@
      "k": "架",
      "r": "カ",
      "m": "shelf, bridge",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "加",
+       "add"
+      ],
+      [
+       "木",
+       "tree, wood"
+      ]
+     ]
     },
     {
      "k": "賀",
      "r": "ガ",
      "m": "congratulations",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "加",
+       "add"
+      ],
+      [
+       "貝",
+       "money (once shells)"
+      ]
+     ]
     }
    ]
   },
@@ -518,31 +1198,85 @@
      "k": "招",
      "r": "ショウ",
      "m": "invite",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "召",
+       "summon"
+      ]
+     ]
     },
     {
      "k": "紹",
      "r": "ショウ",
      "m": "introduce",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "召",
+       "summon"
+      ]
+     ]
     },
     {
      "k": "照",
      "r": "ショウ",
      "m": "illuminate",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "召",
+       "summon"
+      ],
+      [
+       "灬",
+       "fire (bottom form)"
+      ]
+     ]
     },
     {
      "k": "昭",
      "r": "ショウ",
      "m": "bright (Shōwa)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "召",
+       "summon"
+      ]
+     ]
     },
     {
      "k": "沼",
      "r": "ショウ",
      "m": "swamp",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "召",
+       "summon"
+      ]
+     ]
     }
    ]
   },
@@ -556,19 +1290,49 @@
      "k": "張",
      "r": "チョウ",
      "m": "stretch",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "弓",
+       "bow"
+      ],
+      [
+       "長",
+       "long"
+      ]
+     ]
     },
     {
      "k": "帳",
      "r": "チョウ",
      "m": "notebook",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "巾",
+       "cloth"
+      ],
+      [
+       "長",
+       "long"
+      ]
+     ]
     },
     {
      "k": "脹",
      "r": "チョウ",
      "m": "swell",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "長",
+       "long"
+      ]
+     ]
     }
    ]
   },
@@ -582,19 +1346,49 @@
      "k": "管",
      "r": "カン",
      "m": "pipe, manage",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "竹",
+       "bamboo"
+      ],
+      [
+       "官",
+       "official"
+      ]
+     ]
     },
     {
      "k": "館",
      "r": "カン",
      "m": "building, hall",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "飠",
+       "food"
+      ],
+      [
+       "官",
+       "official"
+      ]
+     ]
     },
     {
      "k": "棺",
      "r": "カン",
      "m": "coffin",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "官",
+       "official"
+      ]
+     ]
     }
    ]
   },
@@ -608,19 +1402,49 @@
      "k": "問",
      "r": "モン",
      "m": "question",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "門",
+       "gate"
+      ],
+      [
+       "口",
+       "mouth"
+      ]
+     ]
     },
     {
      "k": "悶",
      "r": "モン",
      "m": "agony",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "門",
+       "gate"
+      ],
+      [
+       "心",
+       "heart (bottom)"
+      ]
+     ]
     },
     {
      "k": "聞",
      "r": "ブン",
      "m": "hear",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "門",
+       "gate"
+      ],
+      [
+       "耳",
+       "ear"
+      ]
+     ]
     }
    ]
   },
@@ -634,37 +1458,97 @@
      "k": "坂",
      "r": "ハン",
      "m": "slope",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "土",
+       "earth, ground"
+      ],
+      [
+       "反",
+       "oppose"
+      ]
+     ]
     },
     {
      "k": "板",
      "r": "ハン",
      "m": "board",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "反",
+       "oppose"
+      ]
+     ]
     },
     {
      "k": "版",
      "r": "ハン",
      "m": "edition, printing",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "片",
+       "piece, one side"
+      ],
+      [
+       "反",
+       "oppose"
+      ]
+     ]
     },
     {
      "k": "飯",
      "r": "ハン",
      "m": "meal, rice",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "飠",
+       "food"
+      ],
+      [
+       "反",
+       "oppose"
+      ]
+     ]
     },
     {
      "k": "販",
      "r": "ハン",
      "m": "sell",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "貝",
+       "money (once shells)"
+      ],
+      [
+       "反",
+       "oppose"
+      ]
+     ]
     },
     {
      "k": "返",
      "r": "ヘン",
      "m": "return",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "反",
+       "oppose"
+      ]
+     ]
     }
    ]
   },
@@ -678,19 +1562,49 @@
      "k": "判",
      "r": "ハン",
      "m": "judge",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "半",
+       "half"
+      ],
+      [
+       "刂",
+       "knife, cutting"
+      ]
+     ]
     },
     {
      "k": "伴",
      "r": "ハン",
      "m": "accompany",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "半",
+       "half"
+      ]
+     ]
     },
     {
      "k": "畔",
      "r": "ハン",
      "m": "shore",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "田",
+       "rice field"
+      ],
+      [
+       "半",
+       "half"
+      ]
+     ]
     }
    ]
   },
@@ -704,31 +1618,81 @@
      "k": "泊",
      "r": "ハク",
      "m": "stay overnight",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "白",
+       "white"
+      ]
+     ]
     },
     {
      "k": "拍",
      "r": "ハク",
      "m": "clap, beat",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "白",
+       "white"
+      ]
+     ]
     },
     {
      "k": "迫",
      "r": "ハク",
      "m": "press, urge",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "白",
+       "white"
+      ]
+     ]
     },
     {
      "k": "舶",
      "r": "ハク",
      "m": "ship",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "舟",
+       "boat"
+      ],
+      [
+       "白",
+       "white"
+      ]
+     ]
     },
     {
      "k": "伯",
      "r": "ハク",
      "m": "count; aunt/uncle",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "白",
+       "white"
+      ]
+     ]
     }
    ]
   },
@@ -742,25 +1706,65 @@
      "k": "銅",
      "r": "ドウ",
      "m": "copper",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "同",
+       "same"
+      ]
+     ]
     },
     {
      "k": "洞",
      "r": "ドウ",
      "m": "cave",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "同",
+       "same"
+      ]
+     ]
     },
     {
      "k": "胴",
      "r": "ドウ",
      "m": "torso",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "同",
+       "same"
+      ]
+     ]
     },
     {
      "k": "筒",
      "r": "トウ",
      "m": "tube",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "竹",
+       "bamboo"
+      ],
+      [
+       "同",
+       "same"
+      ]
+     ]
     }
    ]
   },
@@ -774,19 +1778,49 @@
      "k": "仲",
      "r": "チュウ",
      "m": "relationship",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "中",
+       "middle"
+      ]
+     ]
     },
     {
      "k": "沖",
      "r": "チュウ",
      "m": "offshore",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "中",
+       "middle"
+      ]
+     ]
     },
     {
      "k": "忠",
      "r": "チュウ",
      "m": "loyalty",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "中",
+       "middle"
+      ],
+      [
+       "心",
+       "heart (bottom)"
+      ]
+     ]
     }
    ]
   },
@@ -800,25 +1834,65 @@
      "k": "住",
      "r": "ジュウ",
      "m": "live, reside",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "主",
+       "master"
+      ]
+     ]
     },
     {
      "k": "注",
      "r": "チュウ",
      "m": "pour, note",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "主",
+       "master"
+      ]
+     ]
     },
     {
      "k": "柱",
      "r": "チュウ",
      "m": "pillar",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "主",
+       "master"
+      ]
+     ]
     },
     {
      "k": "駐",
      "r": "チュウ",
      "m": "park, be stationed",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "馬",
+       "horse"
+      ],
+      [
+       "主",
+       "master"
+      ]
+     ]
     }
    ]
   },
@@ -832,19 +1906,49 @@
      "k": "神",
      "r": "シン",
      "m": "god",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "礻",
+       "gods, ritual"
+      ],
+      [
+       "申",
+       "say (humbly)"
+      ]
+     ]
     },
     {
      "k": "紳",
      "r": "シン",
      "m": "gentleman",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "申",
+       "say (humbly)"
+      ]
+     ]
     },
     {
      "k": "伸",
      "r": "シン",
      "m": "stretch",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "申",
+       "say (humbly)"
+      ]
+     ]
     }
    ]
   },
@@ -858,13 +1962,33 @@
      "k": "慎",
      "r": "シン",
      "m": "careful",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "真",
+       "true"
+      ]
+     ]
     },
     {
      "k": "鎮",
      "r": "チン",
      "m": "calm, suppress",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "真",
+       "true"
+      ]
+     ]
     }
    ]
   },
@@ -878,19 +2002,49 @@
      "k": "議",
      "r": "ギ",
      "m": "discuss",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "義",
+       "righteousness"
+      ]
+     ]
     },
     {
      "k": "儀",
      "r": "ギ",
      "m": "ceremony",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "義",
+       "righteousness"
+      ]
+     ]
     },
     {
      "k": "犠",
      "r": "ギ",
      "m": "sacrifice",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "牛",
+       "cow"
+      ],
+      [
+       "義",
+       "righteousness"
+      ]
+     ]
     }
    ]
   },
@@ -904,7 +2058,17 @@
      "k": "餓",
      "r": "ガ",
      "m": "starve",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "飠",
+       "food"
+      ],
+      [
+       "我",
+       "I, self"
+      ]
+     ]
     }
    ]
   },
@@ -918,13 +2082,33 @@
      "k": "描",
      "r": "ビョウ",
      "m": "draw",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "苗",
+       "seedling"
+      ]
+     ]
     },
     {
      "k": "猫",
      "r": "ビョウ",
      "m": "cat",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "犭",
+       "animal"
+      ],
+      [
+       "苗",
+       "seedling"
+      ]
+     ]
     }
    ]
   },
@@ -938,31 +2122,81 @@
      "k": "冷",
      "r": "レイ",
      "m": "cold",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "冫",
+       "ice"
+      ],
+      [
+       "令",
+       "order"
+      ]
+     ]
     },
     {
      "k": "齢",
      "r": "レイ",
      "m": "age",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "歯",
+       "tooth"
+      ],
+      [
+       "令",
+       "order"
+      ]
+     ]
     },
     {
      "k": "零",
      "r": "レイ",
      "m": "zero",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "雨",
+       "weather"
+      ],
+      [
+       "令",
+       "order"
+      ]
+     ]
     },
     {
      "k": "鈴",
      "r": "レイ",
      "m": "bell",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "令",
+       "order"
+      ]
+     ]
     },
     {
      "k": "領",
      "r": "リョウ",
      "m": "territory",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "令",
+       "order"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     }
    ]
   },
@@ -976,19 +2210,49 @@
      "k": "理",
      "r": "リ",
      "m": "reason, logic",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "王",
+       "jewel"
+      ],
+      [
+       "里",
+       "village"
+      ]
+     ]
     },
     {
      "k": "裏",
      "r": "リ",
      "m": "back side",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "衣",
+       "clothing"
+      ],
+      [
+       "里",
+       "village"
+      ]
+     ]
     },
     {
      "k": "埋",
      "r": "マイ",
      "m": "bury",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "土",
+       "earth, ground"
+      ],
+      [
+       "里",
+       "village"
+      ]
+     ]
     }
    ]
   },
@@ -1002,19 +2266,49 @@
      "k": "烈",
      "r": "レツ",
      "m": "violent",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "列",
+       "row"
+      ],
+      [
+       "灬",
+       "fire (bottom form)"
+      ]
+     ]
     },
     {
      "k": "裂",
      "r": "レツ",
      "m": "split",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "列",
+       "row"
+      ],
+      [
+       "衣",
+       "clothing"
+      ]
+     ]
     },
     {
      "k": "例",
      "r": "レイ",
      "m": "example",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "列",
+       "row"
+      ]
+     ]
     }
    ]
   },
@@ -1028,19 +2322,49 @@
      "k": "輪",
      "r": "リン",
      "m": "ring, wheel",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "車",
+       "vehicle"
+      ],
+      [
+       "侖",
+       "(order)"
+      ]
+     ]
     },
     {
      "k": "倫",
      "r": "リン",
      "m": "ethics",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "侖",
+       "(order)"
+      ]
+     ]
     },
     {
      "k": "論",
      "r": "ロン",
      "m": "argument, theory",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "侖",
+       "(order)"
+      ]
+     ]
     }
    ]
   },
@@ -1054,13 +2378,33 @@
      "k": "級",
      "r": "キュウ",
      "m": "rank, class",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "及",
+       "reach"
+      ]
+     ]
     },
     {
      "k": "吸",
      "r": "キュウ",
      "m": "inhale",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "口",
+       "mouth"
+      ],
+      [
+       "及",
+       "reach"
+      ]
+     ]
     }
    ]
   },
@@ -1074,13 +2418,33 @@
      "k": "球",
      "r": "キュウ",
      "m": "ball",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "王",
+       "jewel"
+      ],
+      [
+       "求",
+       "seek"
+      ]
+     ]
     },
     {
      "k": "救",
      "r": "キュウ",
      "m": "rescue",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "求",
+       "seek"
+      ],
+      [
+       "攵",
+       "strike, action"
+      ]
+     ]
     }
    ]
   },
@@ -1094,19 +2458,49 @@
      "k": "採",
      "r": "サイ",
      "m": "pick, adopt",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "采",
+       "gather"
+      ]
+     ]
     },
     {
      "k": "菜",
      "r": "サイ",
      "m": "vegetable",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "采",
+       "gather"
+      ]
+     ]
     },
     {
      "k": "彩",
      "r": "サイ",
      "m": "colour",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "采",
+       "gather"
+      ],
+      [
+       "彡",
+       "hair, decoration"
+      ]
+     ]
     }
    ]
   },
@@ -1120,13 +2514,33 @@
      "k": "材",
      "r": "ザイ",
      "m": "material",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "才",
+       "talent"
+      ]
+     ]
     },
     {
      "k": "財",
      "r": "ザイ",
      "m": "wealth",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "貝",
+       "money (once shells)"
+      ],
+      [
+       "才",
+       "talent"
+      ]
+     ]
     }
    ]
   },
@@ -1140,25 +2554,69 @@
      "k": "詞",
      "r": "シ",
      "m": "words; part of speech",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "司",
+       "administer"
+      ]
+     ]
     },
     {
      "k": "飼",
      "r": "シ",
      "m": "keep (animals)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "飠",
+       "food"
+      ],
+      [
+       "司",
+       "administer"
+      ]
+     ]
     },
     {
      "k": "伺",
      "r": "シ",
      "m": "ask (humbly)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "司",
+       "administer"
+      ]
+     ]
     },
     {
      "k": "嗣",
      "r": "シ",
      "m": "heir",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "口",
+       "mouth"
+      ],
+      [
+       "冊",
+       "book (tied slips)"
+      ],
+      [
+       "司",
+       "administer"
+      ]
+     ]
     }
    ]
   },
@@ -1172,19 +2630,53 @@
      "k": "姿",
      "r": "シ",
      "m": "figure, form",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "次",
+       "next"
+      ],
+      [
+       "女",
+       "woman"
+      ]
+     ]
     },
     {
      "k": "資",
      "r": "シ",
      "m": "resources",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "次",
+       "next"
+      ],
+      [
+       "貝",
+       "money (once shells)"
+      ]
+     ]
     },
     {
      "k": "諮",
      "r": "シ",
      "m": "consult",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "次",
+       "next"
+      ],
+      [
+       "口",
+       "mouth"
+      ]
+     ]
     }
    ]
   },
@@ -1198,25 +2690,69 @@
      "k": "府",
      "r": "フ",
      "m": "government office",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "广",
+       "building"
+      ],
+      [
+       "付",
+       "attach"
+      ]
+     ]
     },
     {
      "k": "符",
      "r": "フ",
      "m": "sign, ticket",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "竹",
+       "bamboo"
+      ],
+      [
+       "付",
+       "attach"
+      ]
+     ]
     },
     {
      "k": "附",
      "r": "フ",
      "m": "attach",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "阝",
+       "hill"
+      ],
+      [
+       "付",
+       "attach"
+      ]
+     ]
     },
     {
      "k": "腐",
      "r": "フ",
      "m": "rot",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "广",
+       "building"
+      ],
+      [
+       "付",
+       "attach"
+      ],
+      [
+       "肉",
+       "meat, flesh"
+      ]
+     ]
     }
    ]
   },
@@ -1230,25 +2766,69 @@
      "k": "復",
      "r": "フク",
      "m": "return, restore",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "彳",
+       "going, path"
+      ],
+      [
+       "复",
+       "(repeat)"
+      ]
+     ]
     },
     {
      "k": "腹",
      "r": "フク",
      "m": "belly",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "复",
+       "(repeat)"
+      ]
+     ]
     },
     {
      "k": "複",
      "r": "フク",
      "m": "multiple",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "衤",
+       "clothing"
+      ],
+      [
+       "复",
+       "(repeat)"
+      ]
+     ]
     },
     {
      "k": "覆",
      "r": "フク",
      "m": "overturn, cover",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "覀",
+       "cover"
+      ],
+      [
+       "彳",
+       "going, path"
+      ],
+      [
+       "复",
+       "(repeat)"
+      ]
+     ]
     }
    ]
   },
@@ -1262,25 +2842,65 @@
      "k": "福",
      "r": "フク",
      "m": "fortune",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "礻",
+       "gods, ritual"
+      ],
+      [
+       "畐",
+       "(full)"
+      ]
+     ]
     },
     {
      "k": "副",
      "r": "フク",
      "m": "vice-, secondary",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "畐",
+       "(full)"
+      ],
+      [
+       "刂",
+       "knife, cutting"
+      ]
+     ]
     },
     {
      "k": "幅",
      "r": "フク",
      "m": "width",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "巾",
+       "cloth"
+      ],
+      [
+       "畐",
+       "(full)"
+      ]
+     ]
     },
     {
      "k": "富",
      "r": "フ",
      "m": "wealth",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "畐",
+       "(full)"
+      ]
+     ]
     }
    ]
   },
@@ -1294,25 +2914,65 @@
      "k": "構",
      "r": "コウ",
      "m": "construct",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "冓",
+       "(framework)"
+      ]
+     ]
     },
     {
      "k": "講",
      "r": "コウ",
      "m": "lecture",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "冓",
+       "(framework)"
+      ]
+     ]
     },
     {
      "k": "購",
      "r": "コウ",
      "m": "purchase",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "貝",
+       "money (once shells)"
+      ],
+      [
+       "冓",
+       "(framework)"
+      ]
+     ]
     },
     {
      "k": "溝",
      "r": "コウ",
      "m": "ditch",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "冓",
+       "(framework)"
+      ]
+     ]
     }
    ]
   },
@@ -1326,25 +2986,65 @@
      "k": "検",
      "r": "ケン",
      "m": "examine",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "㑒",
+       "all, together (old form 僉)"
+      ]
+     ]
     },
     {
      "k": "険",
      "r": "ケン",
      "m": "steep, danger",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "阝",
+       "hill"
+      ],
+      [
+       "㑒",
+       "all, together (old form 僉)"
+      ]
+     ]
     },
     {
      "k": "験",
      "r": "ケン",
      "m": "test",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "馬",
+       "horse"
+      ],
+      [
+       "㑒",
+       "all, together (old form 僉)"
+      ]
+     ]
     },
     {
      "k": "剣",
      "r": "ケン",
      "m": "sword",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "㑒",
+       "all, together (old form 僉)"
+      ],
+      [
+       "刂",
+       "knife, cutting"
+      ]
+     ]
     }
    ]
   },
@@ -1358,13 +3058,33 @@
      "k": "健",
      "r": "ケン",
      "m": "health",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "建",
+       "build"
+      ]
+     ]
     },
     {
      "k": "鍵",
      "r": "ケン",
      "m": "key",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "建",
+       "build"
+      ]
+     ]
     }
    ]
   },
@@ -1378,19 +3098,49 @@
      "k": "嫌",
      "r": "ケン",
      "m": "dislike",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "女",
+       "woman"
+      ],
+      [
+       "兼",
+       "concurrently"
+      ]
+     ]
     },
     {
      "k": "謙",
      "r": "ケン",
      "m": "modest",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "兼",
+       "concurrently"
+      ]
+     ]
     },
     {
      "k": "廉",
      "r": "レン",
      "m": "cheap, honest",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "广",
+       "building"
+      ],
+      [
+       "兼",
+       "concurrently"
+      ]
+     ]
     }
    ]
   },
@@ -1404,13 +3154,33 @@
      "k": "締",
      "r": "テイ",
      "m": "tighten",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "帝",
+       "emperor"
+      ]
+     ]
     },
     {
      "k": "諦",
      "r": "テイ",
      "m": "give up",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "帝",
+       "emperor"
+      ]
+     ]
     }
    ]
   },
@@ -1424,13 +3194,33 @@
      "k": "庭",
      "r": "テイ",
      "m": "garden",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "广",
+       "building"
+      ],
+      [
+       "廷",
+       "court"
+      ]
+     ]
     },
     {
      "k": "艇",
      "r": "テイ",
      "m": "boat",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "舟",
+       "boat"
+      ],
+      [
+       "廷",
+       "court"
+      ]
+     ]
     }
    ]
   },
@@ -1444,13 +3234,33 @@
      "k": "標",
      "r": "ヒョウ",
      "m": "sign, mark",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "票",
+       "ballot"
+      ]
+     ]
     },
     {
      "k": "漂",
      "r": "ヒョウ",
      "m": "drift",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "票",
+       "ballot"
+      ]
+     ]
     }
    ]
   },
@@ -1464,25 +3274,65 @@
      "k": "適",
      "r": "テキ",
      "m": "suitable",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "啇",
+       "(base)"
+      ]
+     ]
     },
     {
      "k": "敵",
      "r": "テキ",
      "m": "enemy",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "啇",
+       "(base)"
+      ],
+      [
+       "攵",
+       "strike, action"
+      ]
+     ]
     },
     {
      "k": "摘",
      "r": "テキ",
      "m": "pluck",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "啇",
+       "(base)"
+      ]
+     ]
     },
     {
      "k": "滴",
      "r": "テキ",
      "m": "drop",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "啇",
+       "(base)"
+      ]
+     ]
     }
    ]
   },
@@ -1496,13 +3346,33 @@
      "k": "側",
      "r": "ソク",
      "m": "side",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "則",
+       "rule"
+      ]
+     ]
     },
     {
      "k": "測",
      "r": "ソク",
      "m": "measure",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "則",
+       "rule"
+      ]
+     ]
     }
    ]
   },
@@ -1516,19 +3386,49 @@
      "k": "担",
      "r": "タン",
      "m": "carry, bear",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "旦",
+       "dawn"
+      ]
+     ]
     },
     {
      "k": "胆",
      "r": "タン",
      "m": "gall, nerve",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "旦",
+       "dawn"
+      ]
+     ]
     },
     {
      "k": "但",
      "r": "タン",
      "m": "however",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "旦",
+       "dawn"
+      ]
+     ]
     }
    ]
   },
@@ -1542,25 +3442,65 @@
      "k": "鑑",
      "r": "カン",
      "m": "mirror, model",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "監",
+       "oversee"
+      ]
+     ]
     },
     {
      "k": "艦",
      "r": "カン",
      "m": "warship",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "舟",
+       "boat"
+      ],
+      [
+       "監",
+       "oversee"
+      ]
+     ]
     },
     {
      "k": "濫",
      "r": "ラン",
      "m": "overflow",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "監",
+       "oversee"
+      ]
+     ]
     },
     {
      "k": "藍",
      "r": "ラン",
      "m": "indigo",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "監",
+       "oversee"
+      ]
+     ]
     }
    ]
   },
@@ -1574,37 +3514,109 @@
      "k": "刊",
      "r": "カン",
      "m": "publish",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "干",
+       "dry"
+      ],
+      [
+       "刂",
+       "knife, cutting"
+      ]
+     ]
     },
     {
      "k": "汗",
      "r": "カン",
      "m": "sweat",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "干",
+       "dry"
+      ]
+     ]
     },
     {
      "k": "幹",
      "r": "カン",
      "m": "trunk",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "十",
+       "ten"
+      ],
+      [
+       "人",
+       "person"
+      ],
+      [
+       "干",
+       "dry"
+      ]
+     ]
     },
     {
      "k": "肝",
      "r": "カン",
      "m": "liver",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "干",
+       "dry"
+      ]
+     ]
     },
     {
      "k": "岸",
      "r": "ガン",
      "m": "shore",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "山",
+       "mountain"
+      ],
+      [
+       "厂",
+       "cliff"
+      ],
+      [
+       "干",
+       "dry"
+      ]
+     ]
     },
     {
      "k": "軒",
      "r": "ケン",
      "m": "eaves",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "車",
+       "vehicle"
+      ],
+      [
+       "干",
+       "dry"
+      ]
+     ]
     }
    ]
   },
@@ -1618,13 +3630,33 @@
      "k": "換",
      "r": "カン",
      "m": "exchange",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "奂",
+       "(bright)"
+      ]
+     ]
     },
     {
      "k": "喚",
      "r": "カン",
      "m": "call out",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "口",
+       "mouth"
+      ],
+      [
+       "奂",
+       "(bright)"
+      ]
+     ]
     }
    ]
   },
@@ -1638,25 +3670,65 @@
      "k": "記",
      "r": "キ",
      "m": "record",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "己",
+       "self"
+      ]
+     ]
     },
     {
      "k": "紀",
      "r": "キ",
      "m": "chronicle",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "己",
+       "self"
+      ]
+     ]
     },
     {
      "k": "起",
      "r": "キ",
      "m": "wake, rise",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "走",
+       "run"
+      ],
+      [
+       "己",
+       "self"
+      ]
+     ]
     },
     {
      "k": "忌",
      "r": "キ",
      "m": "mourning, avoid",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "己",
+       "self"
+      ],
+      [
+       "心",
+       "heart (bottom)"
+      ]
+     ]
     }
    ]
   },
@@ -1670,19 +3742,49 @@
      "k": "寄",
      "r": "キ",
      "m": "approach, drop by",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "奇",
+       "strange"
+      ]
+     ]
     },
     {
      "k": "騎",
      "r": "キ",
      "m": "ride (a horse)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "馬",
+       "horse"
+      ],
+      [
+       "奇",
+       "strange"
+      ]
+     ]
     },
     {
      "k": "椅",
      "r": "イ",
      "m": "chair",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "奇",
+       "strange"
+      ]
+     ]
     }
    ]
   },
@@ -1696,31 +3798,81 @@
      "k": "期",
      "r": "キ",
      "m": "period",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "其",
+       "(that)"
+      ],
+      [
+       "月",
+       "body (or moon)"
+      ]
+     ]
     },
     {
      "k": "旗",
      "r": "キ",
      "m": "flag",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "方",
+       "direction"
+      ],
+      [
+       "其",
+       "(that)"
+      ]
+     ]
     },
     {
      "k": "棋",
      "r": "キ",
      "m": "shogi",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "其",
+       "(that)"
+      ]
+     ]
     },
     {
      "k": "基",
      "r": "キ",
      "m": "foundation",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "其",
+       "(that)"
+      ],
+      [
+       "土",
+       "earth, ground"
+      ]
+     ]
     },
     {
      "k": "欺",
      "r": "ギ",
      "m": "deceive",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "其",
+       "(that)"
+      ],
+      [
+       "欠",
+       "yawn, lacking"
+      ]
+     ]
     }
    ]
   },
@@ -1734,13 +3886,33 @@
      "k": "拒",
      "r": "キョ",
      "m": "refuse",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "巨",
+       "huge"
+      ]
+     ]
     },
     {
      "k": "距",
      "r": "キョ",
      "m": "distance",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "⻊",
+       "foot, moving"
+      ],
+      [
+       "巨",
+       "huge"
+      ]
+     ]
     }
    ]
   },
@@ -1754,13 +3926,33 @@
      "k": "境",
      "r": "キョウ",
      "m": "border",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "土",
+       "earth, ground"
+      ],
+      [
+       "竟",
+       "after all"
+      ]
+     ]
     },
     {
      "k": "鏡",
      "r": "キョウ",
      "m": "mirror",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "竟",
+       "after all"
+      ]
+     ]
     }
    ]
   },
@@ -1774,13 +3966,33 @@
      "k": "候",
      "r": "コウ",
      "m": "season, candidate",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "侯",
+       "marquis"
+      ],
+      [
+       "丨",
+       "line"
+      ]
+     ]
     },
     {
      "k": "喉",
      "r": "コウ",
      "m": "throat",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "口",
+       "mouth"
+      ],
+      [
+       "侯",
+       "marquis"
+      ]
+     ]
     }
    ]
   },
@@ -1794,7 +4006,17 @@
      "k": "酵",
      "r": "コウ",
      "m": "ferment",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "酉",
+       "sake jar, brewing"
+      ],
+      [
+       "孝",
+       "filial piety"
+      ]
+     ]
     }
    ]
   },
@@ -1808,19 +4030,49 @@
      "k": "遠",
      "r": "エン",
      "m": "far",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "袁",
+       "(long robe)"
+      ]
+     ]
     },
     {
      "k": "園",
      "r": "エン",
      "m": "garden",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "囗",
+       "enclosure"
+      ],
+      [
+       "袁",
+       "(long robe)"
+      ]
+     ]
     },
     {
      "k": "猿",
      "r": "エン",
      "m": "monkey",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "犭",
+       "animal"
+      ],
+      [
+       "袁",
+       "(long robe)"
+      ]
+     ]
     }
    ]
   },
@@ -1834,13 +4086,33 @@
      "k": "泳",
      "r": "エイ",
      "m": "swim",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "永",
+       "eternal"
+      ]
+     ]
     },
     {
      "k": "詠",
      "r": "エイ",
      "m": "recite (a poem)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "永",
+       "eternal"
+      ]
+     ]
     }
    ]
   },
@@ -1854,7 +4126,17 @@
      "k": "案",
      "r": "アン",
      "m": "plan, proposal",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "安",
+       "peace, cheap"
+      ],
+      [
+       "木",
+       "tree, wood"
+      ]
+     ]
     }
    ]
   },
@@ -1868,25 +4150,65 @@
      "k": "違",
      "r": "イ",
      "m": "differ",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "韋",
+       "(leather)"
+      ]
+     ]
     },
     {
      "k": "偉",
      "r": "イ",
      "m": "great",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "韋",
+       "(leather)"
+      ]
+     ]
     },
     {
      "k": "緯",
      "r": "イ",
      "m": "latitude",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "韋",
+       "(leather)"
+      ]
+     ]
     },
     {
      "k": "衛",
      "r": "エイ",
      "m": "guard",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "行",
+       "go, road"
+      ],
+      [
+       "韋",
+       "(leather)"
+      ]
+     ]
     }
    ]
   },
@@ -1900,13 +4222,33 @@
      "k": "掘",
      "r": "クツ",
      "m": "dig",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "屈",
+       "bend"
+      ]
+     ]
     },
     {
      "k": "窟",
      "r": "クツ",
      "m": "cave",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "穴",
+       "hole"
+      ],
+      [
+       "屈",
+       "bend"
+      ]
+     ]
     }
    ]
   },
@@ -1920,31 +4262,85 @@
      "k": "作",
      "r": "サク",
      "m": "make",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "乍",
+       "(sudden)"
+      ]
+     ]
     },
     {
      "k": "昨",
      "r": "サク",
      "m": "yesterday, last",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "乍",
+       "(sudden)"
+      ]
+     ]
     },
     {
      "k": "酢",
      "r": "サク",
      "m": "vinegar",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "酉",
+       "sake jar, brewing"
+      ],
+      [
+       "乍",
+       "(sudden)"
+      ]
+     ]
     },
     {
      "k": "搾",
      "r": "サク",
      "m": "squeeze",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "穴",
+       "hole"
+      ],
+      [
+       "乍",
+       "(sudden)"
+      ]
+     ]
     },
     {
      "k": "詐",
      "r": "サ",
      "m": "deceive",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "乍",
+       "(sudden)"
+      ]
+     ]
     }
    ]
   },
@@ -1958,7 +4354,17 @@
      "k": "授",
      "r": "ジュ",
      "m": "grant, teach",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "受",
+       "receive"
+      ]
+     ]
     }
    ]
   },
@@ -1972,7 +4378,17 @@
      "k": "抹",
      "r": "マツ",
      "m": "erase; powder (抹茶)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "末",
+       "end"
+      ]
+     ]
     }
    ]
   },
@@ -1986,7 +4402,17 @@
      "k": "腰",
      "r": "ヨウ",
      "m": "waist, lower back",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "要",
+       "need"
+      ]
+     ]
     }
    ]
   },
@@ -2000,7 +4426,17 @@
      "k": "像",
      "r": "ゾウ",
      "m": "statue, image",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "象",
+       "elephant, image"
+      ]
+     ]
     }
    ]
   },
@@ -2014,7 +4450,17 @@
      "k": "酷",
      "r": "コク",
      "m": "cruel",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "酉",
+       "sake jar, brewing"
+      ],
+      [
+       "告",
+       "announce"
+      ]
+     ]
     }
    ]
   },
@@ -2028,7 +4474,17 @@
      "k": "係",
      "r": "ケイ",
      "m": "person in charge",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "系",
+       "system"
+      ]
+     ]
     }
    ]
   },
@@ -2042,19 +4498,49 @@
      "k": "味",
      "r": "ミ",
      "m": "taste",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "口",
+       "mouth"
+      ],
+      [
+       "未",
+       "not yet"
+      ]
+     ]
     },
     {
      "k": "魅",
      "r": "ミ",
      "m": "charm",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "鬼",
+       "demon, ghost"
+      ],
+      [
+       "未",
+       "not yet"
+      ]
+     ]
     },
     {
      "k": "妹",
      "r": "マイ",
      "m": "younger sister",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "女",
+       "woman"
+      ],
+      [
+       "未",
+       "not yet"
+      ]
+     ]
     }
    ]
   },
@@ -2068,13 +4554,33 @@
      "k": "慢",
      "r": "マン",
      "m": "lazy, arrogant",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "曼",
+       "(long)"
+      ]
+     ]
     },
     {
      "k": "漫",
      "r": "マン",
      "m": "rambling (漫画 manga)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "曼",
+       "(long)"
+      ]
+     ]
     }
    ]
   },
@@ -2088,19 +4594,49 @@
      "k": "噴",
      "r": "フン",
      "m": "erupt",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "口",
+       "mouth"
+      ],
+      [
+       "賁",
+       "(decorate)"
+      ]
+     ]
     },
     {
      "k": "墳",
      "r": "フン",
      "m": "burial mound",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "土",
+       "earth, ground"
+      ],
+      [
+       "賁",
+       "(decorate)"
+      ]
+     ]
     },
     {
      "k": "憤",
      "r": "フン",
      "m": "resent",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "賁",
+       "(decorate)"
+      ]
+     ]
     }
    ]
   },
@@ -2114,19 +4650,49 @@
      "k": "壁",
      "r": "ヘキ",
      "m": "wall",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "辟",
+       "(avoid)"
+      ],
+      [
+       "土",
+       "earth, ground"
+      ]
+     ]
     },
     {
      "k": "癖",
      "r": "ヘキ",
      "m": "habit",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "疒",
+       "illness"
+      ],
+      [
+       "辟",
+       "(avoid)"
+      ]
+     ]
     },
     {
      "k": "避",
      "r": "ヒ",
      "m": "avoid",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "辟",
+       "(avoid)"
+      ]
+     ]
     }
    ]
   },
@@ -2140,13 +4706,33 @@
      "k": "想",
      "r": "ソウ",
      "m": "think, imagine (妄想)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "相",
+       "mutual"
+      ],
+      [
+       "心",
+       "heart (bottom)"
+      ]
+     ]
     },
     {
      "k": "霜",
      "r": "ソウ",
      "m": "frost",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "雨",
+       "weather"
+      ],
+      [
+       "相",
+       "mutual"
+      ]
+     ]
     }
    ]
   },
@@ -2160,7 +4746,17 @@
      "k": "創",
      "r": "ソウ",
      "m": "create",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "倉",
+       "storehouse"
+      ],
+      [
+       "刂",
+       "knife, cutting"
+      ]
+     ]
     }
    ]
   },
@@ -2174,19 +4770,49 @@
      "k": "積",
      "r": "セキ",
      "m": "pile up",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "禾",
+       "grain crop"
+      ],
+      [
+       "責",
+       "blame"
+      ]
+     ]
     },
     {
      "k": "績",
      "r": "セキ",
      "m": "achievement",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "責",
+       "blame"
+      ]
+     ]
     },
     {
      "k": "債",
      "r": "サイ",
      "m": "debt",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "責",
+       "blame"
+      ]
+     ]
     }
    ]
   },
@@ -2200,13 +4826,33 @@
      "k": "珠",
      "r": "シュ",
      "m": "pearl",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "王",
+       "jewel"
+      ],
+      [
+       "朱",
+       "vermilion"
+      ]
+     ]
     },
     {
      "k": "殊",
      "r": "シュ",
      "m": "especially",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "歹",
+       "bones, death"
+      ],
+      [
+       "朱",
+       "vermilion"
+      ]
+     ]
     }
    ]
   },
@@ -2220,19 +4866,49 @@
      "k": "凍",
      "r": "トウ",
      "m": "freeze",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "冫",
+       "ice"
+      ],
+      [
+       "東",
+       "east"
+      ]
+     ]
     },
     {
      "k": "棟",
      "r": "トウ",
      "m": "ridge, building",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "東",
+       "east"
+      ]
+     ]
     },
     {
      "k": "陳",
      "r": "チン",
      "m": "exhibit, state",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "阝",
+       "hill"
+      ],
+      [
+       "東",
+       "east"
+      ]
+     ]
     }
    ]
   },
@@ -2246,19 +4922,57 @@
      "k": "代",
      "r": "ダイ",
      "m": "generation, replace",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "弋",
+       "(stake)"
+      ]
+     ]
     },
     {
      "k": "貸",
      "r": "タイ",
      "m": "lend",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "弋",
+       "(stake)"
+      ],
+      [
+       "貝",
+       "money (once shells)"
+      ]
+     ]
     },
     {
      "k": "袋",
      "r": "タイ",
      "m": "bag",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "弋",
+       "(stake)"
+      ],
+      [
+       "衣",
+       "clothing"
+      ]
+     ]
     }
    ]
   },
@@ -2272,13 +4986,33 @@
      "k": "線",
      "r": "セン",
      "m": "line",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "泉",
+       "spring (water)"
+      ]
+     ]
     },
     {
      "k": "腺",
      "r": "セン",
      "m": "gland",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "泉",
+       "spring (water)"
+      ]
+     ]
     }
    ]
   },
@@ -2292,31 +5026,81 @@
      "k": "浅",
      "r": "セン",
      "m": "shallow",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "戋",
+       "(small)"
+      ]
+     ]
     },
     {
      "k": "銭",
      "r": "セン",
      "m": "coin",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "戋",
+       "(small)"
+      ]
+     ]
     },
     {
      "k": "践",
      "r": "セン",
      "m": "put into practice",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "⻊",
+       "foot, moving"
+      ],
+      [
+       "戋",
+       "(small)"
+      ]
+     ]
     },
     {
      "k": "残",
      "r": "ザン",
      "m": "remain",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "歹",
+       "bones, death"
+      ],
+      [
+       "戋",
+       "(small)"
+      ]
+     ]
     },
     {
      "k": "桟",
      "r": "サン",
      "m": "pier",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "戋",
+       "(small)"
+      ]
+     ]
     }
    ]
   },
@@ -2330,13 +5114,33 @@
      "k": "源",
      "r": "ゲン",
      "m": "source",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "原",
+       "origin, plain"
+      ]
+     ]
     },
     {
      "k": "願",
      "r": "ガン",
      "m": "wish",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "原",
+       "origin, plain"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     }
    ]
   },
@@ -2350,25 +5154,69 @@
      "k": "頑",
      "r": "ガン",
      "m": "stubborn",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "元",
+       "origin"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     },
     {
      "k": "玩",
      "r": "ガン",
      "m": "toy",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "王",
+       "jewel"
+      ],
+      [
+       "元",
+       "origin"
+      ]
+     ]
     },
     {
      "k": "完",
      "r": "カン",
      "m": "complete",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "元",
+       "origin"
+      ]
+     ]
     },
     {
      "k": "院",
      "r": "イン",
      "m": "institution",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "阝",
+       "hill"
+      ],
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "元",
+       "origin"
+      ]
+     ]
     }
    ]
   },
@@ -2382,31 +5230,81 @@
      "k": "僧",
      "r": "ソウ",
      "m": "monk",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "曽",
+       "formerly"
+      ]
+     ]
     },
     {
      "k": "層",
      "r": "ソウ",
      "m": "layer",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "尸",
+       "body (lying down)"
+      ],
+      [
+       "曽",
+       "formerly"
+      ]
+     ]
     },
     {
      "k": "増",
      "r": "ゾウ",
      "m": "increase",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "土",
+       "earth, ground"
+      ],
+      [
+       "曽",
+       "formerly"
+      ]
+     ]
     },
     {
      "k": "憎",
      "r": "ゾウ",
      "m": "hate",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "曽",
+       "formerly"
+      ]
+     ]
     },
     {
      "k": "贈",
      "r": "ゾウ",
      "m": "give (a gift)",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "貝",
+       "money (once shells)"
+      ],
+      [
+       "曽",
+       "formerly"
+      ]
+     ]
     }
    ]
   },
@@ -2420,19 +5318,49 @@
      "k": "供",
      "r": "キョウ",
      "m": "offer, companion",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "共",
+       "together"
+      ]
+     ]
     },
     {
      "k": "恭",
      "r": "キョウ",
      "m": "respectful",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "共",
+       "together"
+      ],
+      [
+       "㣺",
+       "heart (bottom form)"
+      ]
+     ]
     },
     {
      "k": "洪",
      "r": "コウ",
      "m": "flood",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "共",
+       "together"
+      ]
+     ]
     }
    ]
   },
@@ -2446,13 +5374,33 @@
      "k": "警",
      "r": "ケイ",
      "m": "warn",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "敬",
+       "respect"
+      ],
+      [
+       "言",
+       "words, speech"
+      ]
+     ]
     },
     {
      "k": "驚",
      "r": "キョウ",
      "m": "surprise",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "敬",
+       "respect"
+      ],
+      [
+       "馬",
+       "horse"
+      ]
+     ]
     }
    ]
   },
@@ -2466,31 +5414,81 @@
      "k": "経",
      "r": "ケイ",
      "m": "pass through; sutra",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "圣",
+       "(warp thread)"
+      ]
+     ]
     },
     {
      "k": "軽",
      "r": "ケイ",
      "m": "light (weight)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "車",
+       "vehicle"
+      ],
+      [
+       "圣",
+       "(warp thread)"
+      ]
+     ]
     },
     {
      "k": "径",
      "r": "ケイ",
      "m": "path, diameter",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "彳",
+       "going, path"
+      ],
+      [
+       "圣",
+       "(warp thread)"
+      ]
+     ]
     },
     {
      "k": "茎",
      "r": "ケイ",
      "m": "stem",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "圣",
+       "(warp thread)"
+      ]
+     ]
     },
     {
      "k": "怪",
      "r": "カイ",
      "m": "strange, mysterious",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "圣",
+       "(warp thread)"
+      ]
+     ]
     }
    ]
   },
@@ -2504,19 +5502,53 @@
      "k": "景",
      "r": "ケイ",
      "m": "scenery",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "京",
+       "capital"
+      ]
+     ]
     },
     {
      "k": "鯨",
      "r": "ゲイ",
      "m": "whale",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "魚",
+       "fish"
+      ],
+      [
+       "京",
+       "capital"
+      ]
+     ]
     },
     {
      "k": "影",
      "r": "エイ",
      "m": "shadow",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "京",
+       "capital"
+      ],
+      [
+       "彡",
+       "hair, decoration"
+      ]
+     ]
     }
    ]
   },
@@ -2530,13 +5562,33 @@
      "k": "詰",
      "r": "キツ",
      "m": "pack, cram",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "吉",
+       "luck"
+      ]
+     ]
     },
     {
      "k": "結",
      "r": "ケツ",
      "m": "tie, bind",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "吉",
+       "luck"
+      ]
+     ]
     }
    ]
   },
@@ -2550,13 +5602,33 @@
      "k": "録",
      "r": "ロク",
      "m": "record",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "彔",
+       "(carve)"
+      ]
+     ]
     },
     {
      "k": "緑",
      "r": "リョク",
      "m": "green",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "彔",
+       "(carve)"
+      ]
+     ]
     }
    ]
   },
@@ -2570,19 +5642,49 @@
      "k": "瞳",
      "r": "ドウ",
      "m": "pupil (of the eye)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "目",
+       "eye"
+      ],
+      [
+       "童",
+       "child"
+      ]
+     ]
     },
     {
      "k": "憧",
      "r": "ショウ",
      "m": "yearn (憧れ)",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "童",
+       "child"
+      ]
+     ]
     },
     {
      "k": "鐘",
      "r": "ショウ",
      "m": "bell",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "童",
+       "child"
+      ]
+     ]
     }
    ]
   },
@@ -2596,13 +5698,33 @@
      "k": "俸",
      "r": "ホウ",
      "m": "salary",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "奉",
+       "offer"
+      ]
+     ]
     },
     {
      "k": "棒",
      "r": "ボウ",
      "m": "stick",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "奉",
+       "offer"
+      ]
+     ]
     }
    ]
   },
@@ -2616,13 +5738,33 @@
      "k": "群",
      "r": "グン",
      "m": "group, flock",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "君",
+       "you, lord"
+      ],
+      [
+       "羊",
+       "sheep"
+      ]
+     ]
     },
     {
      "k": "郡",
      "r": "グン",
      "m": "county",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "君",
+       "you, lord"
+      ],
+      [
+       "阝",
+       "town"
+      ]
+     ]
     }
    ]
   },
@@ -2636,31 +5778,85 @@
      "k": "忙",
      "r": "ボウ",
      "m": "busy",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "亡",
+       "die, lose"
+      ]
+     ]
     },
     {
      "k": "忘",
      "r": "ボウ",
      "m": "forget",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亡",
+       "die, lose"
+      ],
+      [
+       "心",
+       "heart (bottom)"
+      ]
+     ]
     },
     {
      "k": "望",
      "r": "ボウ",
      "m": "hope (also モウ)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亡",
+       "die, lose"
+      ],
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "王",
+       "jewel"
+      ]
+     ]
     },
     {
      "k": "盲",
      "r": "モウ",
      "m": "blind",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "亡",
+       "die, lose"
+      ],
+      [
+       "目",
+       "eye"
+      ]
+     ]
     },
     {
      "k": "妄",
      "r": "モウ",
      "m": "delusion (妄想)",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "亡",
+       "die, lose"
+      ],
+      [
+       "女",
+       "woman"
+      ]
+     ]
     }
    ]
   },
@@ -2674,55 +5870,153 @@
      "k": "格",
      "r": "カク",
      "m": "status, case",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     },
     {
      "k": "閣",
      "r": "カク",
      "m": "tower, cabinet",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "門",
+       "gate"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     },
     {
      "k": "客",
      "r": "キャク",
      "m": "guest",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     },
     {
      "k": "額",
      "r": "ガク",
      "m": "forehead, amount",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "各",
+       "each"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     },
     {
      "k": "落",
      "r": "ラク",
      "m": "fall",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     },
     {
      "k": "絡",
      "r": "ラク",
      "m": "entwine",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     },
     {
      "k": "酪",
      "r": "ラク",
      "m": "dairy",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "酉",
+       "sake jar, brewing"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     },
     {
      "k": "略",
      "r": "リャク",
      "m": "abbreviate",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "田",
+       "rice field"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     },
     {
      "k": "路",
      "r": "ロ",
      "m": "road",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "⻊",
+       "foot, moving"
+      ],
+      [
+       "各",
+       "each"
+      ]
+     ]
     }
    ]
   },
@@ -2736,43 +6030,117 @@
      "k": "彼",
      "r": "ヒ",
      "m": "he, that",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "彳",
+       "going, path"
+      ],
+      [
+       "皮",
+       "skin"
+      ]
+     ]
     },
     {
      "k": "被",
      "r": "ヒ",
      "m": "suffer, cover",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "衤",
+       "clothing"
+      ],
+      [
+       "皮",
+       "skin"
+      ]
+     ]
     },
     {
      "k": "疲",
      "r": "ヒ",
      "m": "tired",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "疒",
+       "illness"
+      ],
+      [
+       "皮",
+       "skin"
+      ]
+     ]
     },
     {
      "k": "披",
      "r": "ヒ",
      "m": "open, reveal",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "皮",
+       "skin"
+      ]
+     ]
     },
     {
      "k": "波",
      "r": "ハ",
      "m": "wave",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "皮",
+       "skin"
+      ]
+     ]
     },
     {
      "k": "破",
      "r": "ハ",
      "m": "tear, break",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "石",
+       "stone"
+      ],
+      [
+       "皮",
+       "skin"
+      ]
+     ]
     },
     {
      "k": "婆",
      "r": "バ",
      "m": "old woman",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "皮",
+       "skin"
+      ],
+      [
+       "女",
+       "woman"
+      ]
+     ]
     }
    ]
   },
@@ -2786,37 +6154,97 @@
      "k": "悲",
      "r": "ヒ",
      "m": "sad",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "非",
+       "not, wrong"
+      ],
+      [
+       "心",
+       "heart (bottom)"
+      ]
+     ]
     },
     {
      "k": "扉",
      "r": "ヒ",
      "m": "door",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "戸",
+       "door"
+      ],
+      [
+       "非",
+       "not, wrong"
+      ]
+     ]
     },
     {
      "k": "俳",
      "r": "ハイ",
      "m": "actor, haiku",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "非",
+       "not, wrong"
+      ]
+     ]
     },
     {
      "k": "排",
      "r": "ハイ",
      "m": "expel",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "非",
+       "not, wrong"
+      ]
+     ]
     },
     {
      "k": "輩",
      "r": "ハイ",
      "m": "fellow (先輩)",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "非",
+       "not, wrong"
+      ],
+      [
+       "車",
+       "vehicle"
+      ]
+     ]
     },
     {
      "k": "罪",
      "r": "ザイ",
      "m": "crime",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "罒",
+       "net"
+      ],
+      [
+       "非",
+       "not, wrong"
+      ]
+     ]
     }
    ]
   },
@@ -2830,31 +6258,81 @@
      "k": "挑",
      "r": "チョウ",
      "m": "challenge",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "兆",
+       "omen; trillion"
+      ]
+     ]
     },
     {
      "k": "眺",
      "r": "チョウ",
      "m": "gaze",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "目",
+       "eye"
+      ],
+      [
+       "兆",
+       "omen; trillion"
+      ]
+     ]
     },
     {
      "k": "跳",
      "r": "チョウ",
      "m": "leap",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "⻊",
+       "foot, moving"
+      ],
+      [
+       "兆",
+       "omen; trillion"
+      ]
+     ]
     },
     {
      "k": "桃",
      "r": "トウ",
      "m": "peach",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "兆",
+       "omen; trillion"
+      ]
+     ]
     },
     {
      "k": "逃",
      "r": "トウ",
      "m": "escape",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "兆",
+       "omen; trillion"
+      ]
+     ]
     }
    ]
   },
@@ -2868,19 +6346,49 @@
      "k": "週",
      "r": "シュウ",
      "m": "week",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "周",
+       "around"
+      ]
+     ]
     },
     {
      "k": "調",
      "r": "チョウ",
      "m": "tune, investigate",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "周",
+       "around"
+      ]
+     ]
     },
     {
      "k": "彫",
      "r": "チョウ",
      "m": "carve",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "周",
+       "around"
+      ],
+      [
+       "彡",
+       "hair, decoration"
+      ]
+     ]
     }
    ]
   },
@@ -2894,31 +6402,81 @@
      "k": "粉",
      "r": "フン",
      "m": "powder",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "米",
+       "rice, grain"
+      ],
+      [
+       "分",
+       "divide"
+      ]
+     ]
     },
     {
      "k": "紛",
      "r": "フン",
      "m": "confuse, mix up",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "分",
+       "divide"
+      ]
+     ]
     },
     {
      "k": "雰",
      "r": "フン",
      "m": "atmosphere",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "雨",
+       "weather"
+      ],
+      [
+       "分",
+       "divide"
+      ]
+     ]
     },
     {
      "k": "盆",
      "r": "ボン",
      "m": "tray; Obon",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "分",
+       "divide"
+      ],
+      [
+       "皿",
+       "dish"
+      ]
+     ]
     },
     {
      "k": "貧",
      "r": "ヒン",
      "m": "poor",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "分",
+       "divide"
+      ],
+      [
+       "貝",
+       "money (once shells)"
+      ]
+     ]
     }
    ]
   },
@@ -2932,49 +6490,129 @@
      "k": "漠",
      "r": "バク",
      "m": "desert, vague",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "莫",
+       "(none)"
+      ]
+     ]
     },
     {
      "k": "幕",
      "r": "マク",
      "m": "curtain",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "莫",
+       "(none)"
+      ],
+      [
+       "巾",
+       "cloth"
+      ]
+     ]
     },
     {
      "k": "膜",
      "r": "マク",
      "m": "membrane",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "莫",
+       "(none)"
+      ]
+     ]
     },
     {
      "k": "模",
      "r": "モ",
      "m": "imitate, pattern",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "莫",
+       "(none)"
+      ]
+     ]
     },
     {
      "k": "募",
      "r": "ボ",
      "m": "recruit",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "莫",
+       "(none)"
+      ],
+      [
+       "力",
+       "strength"
+      ]
+     ]
     },
     {
      "k": "墓",
      "r": "ボ",
      "m": "grave",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "莫",
+       "(none)"
+      ],
+      [
+       "土",
+       "earth, ground"
+      ]
+     ]
     },
     {
      "k": "暮",
      "r": "ボ",
      "m": "live; evening",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "莫",
+       "(none)"
+      ],
+      [
+       "日",
+       "sun, day, time"
+      ]
+     ]
     },
     {
      "k": "慕",
      "r": "ボ",
      "m": "yearn for",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "莫",
+       "(none)"
+      ],
+      [
+       "㣺",
+       "heart (bottom form)"
+      ]
+     ]
     }
    ]
   },
@@ -2988,25 +6626,69 @@
      "k": "浪",
      "r": "ロウ",
      "m": "wave, wander",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "良",
+       "good"
+      ]
+     ]
     },
     {
      "k": "朗",
      "r": "ロウ",
      "m": "cheerful",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "良",
+       "good"
+      ],
+      [
+       "月",
+       "body (or moon)"
+      ]
+     ]
     },
     {
      "k": "郎",
      "r": "ロウ",
      "m": "son, man",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "良",
+       "good"
+      ],
+      [
+       "阝",
+       "town"
+      ]
+     ]
     },
     {
      "k": "廊",
      "r": "ロウ",
      "m": "corridor",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "广",
+       "building"
+      ],
+      [
+       "良",
+       "good"
+      ],
+      [
+       "阝",
+       "town"
+      ]
+     ]
     }
    ]
   },
@@ -3020,13 +6702,33 @@
      "k": "映",
      "r": "エイ",
      "m": "reflect, project",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "央",
+       "centre"
+      ]
+     ]
     },
     {
      "k": "英",
      "r": "エイ",
      "m": "excellent; England",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "央",
+       "centre"
+      ]
+     ]
     }
    ]
   },
@@ -3040,13 +6742,33 @@
      "k": "億",
      "r": "オク",
      "m": "hundred million",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "意",
+       "mind"
+      ]
+     ]
     },
     {
      "k": "憶",
      "r": "オク",
      "m": "memory",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "意",
+       "mind"
+      ]
+     ]
     }
    ]
   },
@@ -3060,13 +6782,33 @@
      "k": "勉",
      "r": "ベン",
      "m": "effort, study",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "免",
+       "excuse"
+      ],
+      [
+       "力",
+       "strength"
+      ]
+     ]
     },
     {
      "k": "晩",
      "r": "バン",
      "m": "evening",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "免",
+       "excuse"
+      ]
+     ]
     }
    ]
   },
@@ -3080,25 +6822,73 @@
      "k": "泌",
      "r": "ヒツ",
      "m": "secrete",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "必",
+       "certain"
+      ]
+     ]
     },
     {
      "k": "秘",
      "r": "ヒ",
      "m": "secret",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "禾",
+       "grain crop"
+      ],
+      [
+       "必",
+       "certain"
+      ]
+     ]
     },
     {
      "k": "密",
      "r": "ミツ",
      "m": "dense, secret",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "必",
+       "certain"
+      ],
+      [
+       "山",
+       "mountain"
+      ]
+     ]
     },
     {
      "k": "蜜",
      "r": "ミツ",
      "m": "honey",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "宀",
+       "roof, house"
+      ],
+      [
+       "必",
+       "certain"
+      ],
+      [
+       "虫",
+       "insect"
+      ]
+     ]
     }
    ]
   },
@@ -3112,25 +6902,65 @@
      "k": "植",
      "r": "ショク",
      "m": "plant",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "直",
+       "straight"
+      ]
+     ]
     },
     {
      "k": "殖",
      "r": "ショク",
      "m": "multiply",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "歹",
+       "bones, death"
+      ],
+      [
+       "直",
+       "straight"
+      ]
+     ]
     },
     {
      "k": "値",
      "r": "チ",
      "m": "value, price",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "直",
+       "straight"
+      ]
+     ]
     },
     {
      "k": "置",
      "r": "チ",
      "m": "put, place",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "罒",
+       "net"
+      ],
+      [
+       "直",
+       "straight"
+      ]
+     ]
     }
    ]
   },
@@ -3144,19 +6974,49 @@
      "k": "鉄",
      "r": "テツ",
      "m": "iron",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "金",
+       "metal"
+      ],
+      [
+       "失",
+       "lose"
+      ]
+     ]
     },
     {
      "k": "迭",
      "r": "テツ",
      "m": "alternate",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "失",
+       "lose"
+      ]
+     ]
     },
     {
      "k": "秩",
      "r": "チツ",
      "m": "order",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "禾",
+       "grain crop"
+      ],
+      [
+       "失",
+       "lose"
+      ]
+     ]
     }
    ]
   },
@@ -3170,25 +7030,65 @@
      "k": "枝",
      "r": "シ",
      "m": "branch",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "支",
+       "branch, support"
+      ]
+     ]
     },
     {
      "k": "肢",
      "r": "シ",
      "m": "limb",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "支",
+       "branch, support"
+      ]
+     ]
     },
     {
      "k": "技",
      "r": "ギ",
      "m": "skill",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "支",
+       "branch, support"
+      ]
+     ]
     },
     {
      "k": "岐",
      "r": "キ",
      "m": "fork (in a road)",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "山",
+       "mountain"
+      ],
+      [
+       "支",
+       "branch, support"
+      ]
+     ]
     }
    ]
   },
@@ -3202,43 +7102,113 @@
      "k": "煮",
      "r": "シャ",
      "m": "boil",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "者",
+       "person"
+      ],
+      [
+       "灬",
+       "fire (bottom form)"
+      ]
+     ]
     },
     {
      "k": "暑",
      "r": "ショ",
      "m": "hot",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "者",
+       "person"
+      ]
+     ]
     },
     {
      "k": "署",
      "r": "ショ",
      "m": "office, station",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "罒",
+       "net"
+      ],
+      [
+       "者",
+       "person"
+      ]
+     ]
     },
     {
      "k": "諸",
      "r": "ショ",
      "m": "various",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "者",
+       "person"
+      ]
+     ]
     },
     {
      "k": "緒",
      "r": "ショ",
      "m": "cord; together",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "糸",
+       "thread, connection"
+      ],
+      [
+       "者",
+       "person"
+      ]
+     ]
     },
     {
      "k": "著",
      "r": "チョ",
      "m": "author; notable",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "艹",
+       "plant"
+      ],
+      [
+       "者",
+       "person"
+      ]
+     ]
     },
     {
      "k": "都",
      "r": "ト",
      "m": "capital",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "者",
+       "person"
+      ],
+      [
+       "阝",
+       "town"
+      ]
+     ]
     }
    ]
   },
@@ -3252,37 +7222,101 @@
      "k": "賞",
      "r": "ショウ",
      "m": "prize",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "尚",
+       "esteem"
+      ],
+      [
+       "貝",
+       "money (once shells)"
+      ]
+     ]
     },
     {
      "k": "償",
      "r": "ショウ",
      "m": "compensate",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "尚",
+       "esteem"
+      ],
+      [
+       "貝",
+       "money (once shells)"
+      ]
+     ]
     },
     {
      "k": "掌",
      "r": "ショウ",
      "m": "palm",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "尚",
+       "esteem"
+      ],
+      [
+       "手",
+       "hand"
+      ]
+     ]
     },
     {
      "k": "常",
      "r": "ジョウ",
      "m": "always, normal",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "尚",
+       "esteem"
+      ],
+      [
+       "巾",
+       "cloth"
+      ]
+     ]
     },
     {
      "k": "堂",
      "r": "ドウ",
      "m": "hall",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "尚",
+       "esteem"
+      ],
+      [
+       "土",
+       "earth, ground"
+      ]
+     ]
     },
     {
      "k": "党",
      "r": "トウ",
      "m": "political party",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "尚",
+       "esteem"
+      ],
+      [
+       "兄",
+       "older brother"
+      ]
+     ]
     }
    ]
   },
@@ -3296,31 +7330,85 @@
      "k": "洋",
      "r": "ヨウ",
      "m": "ocean; Western",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "羊",
+       "sheep"
+      ]
+     ]
     },
     {
      "k": "様",
      "r": "ヨウ",
      "m": "manner (also さま)",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "羊",
+       "sheep"
+      ],
+      [
+       "水",
+       "water"
+      ]
+     ]
     },
     {
      "k": "養",
      "r": "ヨウ",
      "m": "nourish",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "羊",
+       "sheep"
+      ],
+      [
+       "食",
+       "food, eat"
+      ]
+     ]
     },
     {
      "k": "詳",
      "r": "ショウ",
      "m": "detailed",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "羊",
+       "sheep"
+      ]
+     ]
     },
     {
      "k": "祥",
      "r": "ショウ",
      "m": "good omen",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "礻",
+       "gods, ritual"
+      ],
+      [
+       "羊",
+       "sheep"
+      ]
+     ]
     }
    ]
   },
@@ -3334,37 +7422,109 @@
      "k": "補",
      "r": "ホ",
      "m": "supplement",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "衤",
+       "clothing"
+      ],
+      [
+       "甫",
+       "(begin)"
+      ]
+     ]
     },
     {
      "k": "捕",
      "r": "ホ",
      "m": "catch",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "甫",
+       "(begin)"
+      ]
+     ]
     },
     {
      "k": "浦",
      "r": "ホ",
      "m": "bay",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "甫",
+       "(begin)"
+      ]
+     ]
     },
     {
      "k": "舗",
      "r": "ホ",
      "m": "shop; pave",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "舎",
+       "house, hut"
+      ],
+      [
+       "甫",
+       "(begin)"
+      ]
+     ]
     },
     {
      "k": "簿",
      "r": "ボ",
      "m": "register, ledger",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "⺮",
+       "bamboo"
+      ],
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "甫",
+       "(begin)"
+      ],
+      [
+       "寸",
+       "inch, measure"
+      ]
+     ]
     },
     {
      "k": "博",
      "r": "ハク",
      "m": "broad; expo",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "十",
+       "ten"
+      ],
+      [
+       "甫",
+       "(begin)"
+      ],
+      [
+       "寸",
+       "inch, measure"
+      ]
+     ]
     }
    ]
   },
@@ -3378,25 +7538,65 @@
      "k": "胎",
      "r": "タイ",
      "m": "womb",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "月",
+       "body (or moon)"
+      ],
+      [
+       "台",
+       "stand, platform"
+      ]
+     ]
     },
     {
      "k": "怠",
      "r": "タイ",
      "m": "lazy",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "台",
+       "stand, platform"
+      ],
+      [
+       "心",
+       "heart (bottom)"
+      ]
+     ]
     },
     {
      "k": "治",
      "r": "ジ",
      "m": "govern, cure",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "台",
+       "stand, platform"
+      ]
+     ]
     },
     {
      "k": "始",
      "r": "シ",
      "m": "begin",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "女",
+       "woman"
+      ],
+      [
+       "台",
+       "stand, platform"
+      ]
+     ]
     }
    ]
   },
@@ -3410,37 +7610,97 @@
      "k": "町",
      "r": "チョウ",
      "m": "town",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "田",
+       "rice field"
+      ],
+      [
+       "丁",
+       "block; counter"
+      ]
+     ]
     },
     {
      "k": "頂",
      "r": "チョウ",
      "m": "summit",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "丁",
+       "block; counter"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     },
     {
      "k": "庁",
      "r": "チョウ",
      "m": "government agency",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "广",
+       "building"
+      ],
+      [
+       "丁",
+       "block; counter"
+      ]
+     ]
     },
     {
      "k": "訂",
      "r": "テイ",
      "m": "revise",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "丁",
+       "block; counter"
+      ]
+     ]
     },
     {
      "k": "灯",
      "r": "トウ",
      "m": "lamp",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "火",
+       "fire"
+      ],
+      [
+       "丁",
+       "block; counter"
+      ]
+     ]
     },
     {
      "k": "打",
      "r": "ダ",
      "m": "hit",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "丁",
+       "block; counter"
+      ]
+     ]
     }
    ]
   },
@@ -3454,19 +7714,49 @@
      "k": "運",
      "r": "ウン",
      "m": "carry; luck",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "軍",
+       "army"
+      ]
+     ]
     },
     {
      "k": "揮",
      "r": "キ",
      "m": "wave, command",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "軍",
+       "army"
+      ]
+     ]
     },
     {
      "k": "輝",
      "r": "キ",
      "m": "shine",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "光",
+       "light"
+      ],
+      [
+       "軍",
+       "army"
+      ]
+     ]
     }
    ]
   },
@@ -3480,19 +7770,49 @@
      "k": "提",
      "r": "テイ",
      "m": "present, propose",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "是",
+       "right; this"
+      ]
+     ]
     },
     {
      "k": "堤",
      "r": "テイ",
      "m": "embankment",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "土",
+       "earth, ground"
+      ],
+      [
+       "是",
+       "right; this"
+      ]
+     ]
     },
     {
      "k": "題",
      "r": "ダイ",
      "m": "topic, title",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "是",
+       "right; this"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     }
    ]
   },
@@ -3506,31 +7826,81 @@
      "k": "喝",
      "r": "カツ",
      "m": "shout",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "口",
+       "mouth"
+      ],
+      [
+       "曷",
+       "(why)"
+      ]
+     ]
     },
     {
      "k": "渇",
      "r": "カツ",
      "m": "thirst",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "曷",
+       "(why)"
+      ]
+     ]
     },
     {
      "k": "褐",
      "r": "カツ",
      "m": "brown",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "衤",
+       "clothing"
+      ],
+      [
+       "曷",
+       "(why)"
+      ]
+     ]
     },
     {
      "k": "掲",
      "r": "ケイ",
      "m": "post, display",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "扌",
+       "hand, action"
+      ],
+      [
+       "曷",
+       "(why)"
+      ]
+     ]
     },
     {
      "k": "謁",
      "r": "エツ",
      "m": "audience (with a ruler)",
-     "f": "odd"
+     "f": "odd",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "曷",
+       "(why)"
+      ]
+     ]
     }
    ]
   },
@@ -3544,19 +7914,49 @@
      "k": "雲",
      "r": "ウン",
      "m": "cloud",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "雨",
+       "weather"
+      ],
+      [
+       "云",
+       "say"
+      ]
+     ]
     },
     {
      "k": "転",
      "r": "テン",
      "m": "roll, turn over",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "車",
+       "vehicle"
+      ],
+      [
+       "云",
+       "say"
+      ]
+     ]
     },
     {
      "k": "伝",
      "r": "デン",
      "m": "transmit",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "亻",
+       "person"
+      ],
+      [
+       "云",
+       "say"
+      ]
+     ]
     }
    ]
   },
@@ -3570,13 +7970,33 @@
      "k": "暗",
      "r": "アン",
      "m": "dark",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "日",
+       "sun, day, time"
+      ],
+      [
+       "音",
+       "sound"
+      ]
+     ]
     },
     {
      "k": "韻",
      "r": "イン",
      "m": "rhyme",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "音",
+       "sound"
+      ],
+      [
+       "員",
+       "member"
+      ]
+     ]
     }
    ]
   },
@@ -3590,25 +8010,65 @@
      "k": "根",
      "r": "コン",
      "m": "root",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "木",
+       "tree, wood"
+      ],
+      [
+       "艮",
+       "(stubborn)"
+      ]
+     ]
     },
     {
      "k": "恨",
      "r": "コン",
      "m": "grudge",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "忄",
+       "heart, feelings"
+      ],
+      [
+       "艮",
+       "(stubborn)"
+      ]
+     ]
     },
     {
      "k": "眼",
      "r": "ガン",
      "m": "eye",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "目",
+       "eye"
+      ],
+      [
+       "艮",
+       "(stubborn)"
+      ]
+     ]
     },
     {
      "k": "限",
      "r": "ゲン",
      "m": "limit",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "阝",
+       "hill"
+      ],
+      [
+       "艮",
+       "(stubborn)"
+      ]
+     ]
     }
    ]
   },
@@ -3622,13 +8082,33 @@
      "k": "済",
      "r": "サイ",
      "m": "finish, settle",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "斉",
+       "equal"
+      ]
+     ]
     },
     {
      "k": "剤",
      "r": "ザイ",
      "m": "medicine, agent",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "斉",
+       "equal"
+      ],
+      [
+       "刂",
+       "knife, cutting"
+      ]
+     ]
     }
    ]
   },
@@ -3642,19 +8122,49 @@
      "k": "粋",
      "r": "スイ",
      "m": "chic, pure",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "米",
+       "rice, grain"
+      ],
+      [
+       "卒",
+       "graduate"
+      ]
+     ]
     },
     {
      "k": "酔",
      "r": "スイ",
      "m": "drunk",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "酉",
+       "sake jar, brewing"
+      ],
+      [
+       "卒",
+       "graduate"
+      ]
+     ]
     },
     {
      "k": "砕",
      "r": "サイ",
      "m": "smash",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "石",
+       "stone"
+      ],
+      [
+       "卒",
+       "graduate"
+      ]
+     ]
     }
    ]
   },
@@ -3668,19 +8178,49 @@
      "k": "弾",
      "r": "ダン",
      "m": "bullet; play (an instrument)",
-     "f": "close"
+     "f": "close",
+     "p": [
+      [
+       "弓",
+       "bow"
+      ],
+      [
+       "単",
+       "single"
+      ]
+     ]
     },
     {
      "k": "戦",
      "r": "セン",
      "m": "war, battle",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "単",
+       "single"
+      ],
+      [
+       "戈",
+       "halberd"
+      ]
+     ]
     },
     {
      "k": "禅",
      "r": "ゼン",
      "m": "Zen",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "礻",
+       "gods, ritual"
+      ],
+      [
+       "単",
+       "single"
+      ]
+     ]
     }
    ]
   },
@@ -3694,13 +8234,33 @@
      "k": "淡",
      "r": "タン",
      "m": "faint, pale",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "炎",
+       "flame"
+      ]
+     ]
     },
     {
      "k": "談",
      "r": "ダン",
      "m": "talk",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "言",
+       "words, speech"
+      ],
+      [
+       "炎",
+       "flame"
+      ]
+     ]
     }
    ]
   },
@@ -3714,19 +8274,49 @@
      "k": "預",
      "r": "ヨ",
      "m": "deposit",
-     "f": "same"
+     "f": "same",
+     "p": [
+      [
+       "予",
+       "in advance"
+      ],
+      [
+       "頁",
+       "head"
+      ]
+     ]
     },
     {
      "k": "序",
      "r": "ジョ",
      "m": "order; preface",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "广",
+       "building"
+      ],
+      [
+       "予",
+       "in advance"
+      ]
+     ]
     },
     {
      "k": "野",
      "r": "ヤ",
      "m": "field",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "里",
+       "village"
+      ],
+      [
+       "予",
+       "in advance"
+      ]
+     ]
     }
    ]
   },
@@ -3740,31 +8330,85 @@
      "k": "除",
      "r": "ジョ",
      "m": "remove",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "阝",
+       "hill"
+      ],
+      [
+       "余",
+       "surplus"
+      ]
+     ]
     },
     {
      "k": "徐",
      "r": "ジョ",
      "m": "gradual",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "彳",
+       "going, path"
+      ],
+      [
+       "余",
+       "surplus"
+      ]
+     ]
     },
     {
      "k": "叙",
      "r": "ジョ",
      "m": "describe",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "余",
+       "surplus"
+      ],
+      [
+       "又",
+       "right hand, again"
+      ]
+     ]
     },
     {
      "k": "途",
      "r": "ト",
      "m": "route",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "辶",
+       "movement, road"
+      ],
+      [
+       "余",
+       "surplus"
+      ]
+     ]
     },
     {
      "k": "塗",
      "r": "ト",
      "m": "paint, smear",
-     "f": "branch"
+     "f": "branch",
+     "p": [
+      [
+       "氵",
+       "water, liquid"
+      ],
+      [
+       "余",
+       "surplus"
+      ],
+      [
+       "土",
+       "earth, ground"
+      ]
+     ]
     }
    ]
   }
@@ -3937,6 +8581,1248 @@
   {
    "k": "心",
    "m": "heart (bottom)"
+  }
+ ],
+ "compounds": [
+  {
+   "w": "清潔",
+   "r": "せいけつ",
+   "m": "clean, hygienic"
+  },
+  {
+   "w": "晴天",
+   "r": "せいてん",
+   "m": "clear sky"
+  },
+  {
+   "w": "精神",
+   "r": "せいしん",
+   "m": "mind, spirit"
+  },
+  {
+   "w": "情報",
+   "r": "じょうほう",
+   "m": "information"
+  },
+  {
+   "w": "時間",
+   "r": "じかん",
+   "m": "time"
+  },
+  {
+   "w": "持参",
+   "r": "じさん",
+   "m": "bringing along"
+  },
+  {
+   "w": "詩人",
+   "r": "しじん",
+   "m": "poet"
+  },
+  {
+   "w": "特別",
+   "r": "とくべつ",
+   "m": "special"
+  },
+  {
+   "w": "平等",
+   "r": "びょうどう",
+   "m": "equality"
+  },
+  {
+   "w": "性格",
+   "r": "せいかく",
+   "m": "personality"
+  },
+  {
+   "w": "星座",
+   "r": "せいざ",
+   "m": "constellation"
+  },
+  {
+   "w": "政治",
+   "r": "せいじ",
+   "m": "politics"
+  },
+  {
+   "w": "整理",
+   "r": "せいり",
+   "m": "sorting out, tidying"
+  },
+  {
+   "w": "証明",
+   "r": "しょうめい",
+   "m": "proof"
+  },
+  {
+   "w": "誠実",
+   "r": "せいじつ",
+   "m": "sincere"
+  },
+  {
+   "w": "放送",
+   "r": "ほうそう",
+   "m": "broadcast"
+  },
+  {
+   "w": "訪問",
+   "r": "ほうもん",
+   "m": "visit"
+  },
+  {
+   "w": "防止",
+   "r": "ぼうし",
+   "m": "prevention"
+  },
+  {
+   "w": "冷房",
+   "r": "れいぼう",
+   "m": "air conditioning"
+  },
+  {
+   "w": "細胞",
+   "r": "さいぼう",
+   "m": "cell (biology)"
+  },
+  {
+   "w": "学校",
+   "r": "がっこう",
+   "m": "school"
+  },
+  {
+   "w": "効果",
+   "r": "こうか",
+   "m": "effect"
+  },
+  {
+   "w": "比較",
+   "r": "ひかく",
+   "m": "comparison"
+  },
+  {
+   "w": "成功",
+   "r": "せいこう",
+   "m": "success"
+  },
+  {
+   "w": "攻撃",
+   "r": "こうげき",
+   "m": "attack"
+  },
+  {
+   "w": "空港",
+   "r": "くうこう",
+   "m": "airport"
+  },
+  {
+   "w": "個人",
+   "r": "こじん",
+   "m": "individual"
+  },
+  {
+   "w": "故障",
+   "r": "こしょう",
+   "m": "breakdown"
+  },
+  {
+   "w": "湖畔",
+   "r": "こはん",
+   "m": "lakeshore"
+  },
+  {
+   "w": "苦労",
+   "r": "くろう",
+   "m": "hardship"
+  },
+  {
+   "w": "花火",
+   "r": "はなび",
+   "m": "fireworks"
+  },
+  {
+   "w": "歌手",
+   "r": "かしゅ",
+   "m": "singer"
+  },
+  {
+   "w": "荷物",
+   "r": "にもつ",
+   "m": "luggage"
+  },
+  {
+   "w": "課題",
+   "r": "かだい",
+   "m": "assignment, task"
+  },
+  {
+   "w": "菓子",
+   "r": "かし",
+   "m": "sweets"
+  },
+  {
+   "w": "招待",
+   "r": "しょうたい",
+   "m": "invitation"
+  },
+  {
+   "w": "紹介",
+   "r": "しょうかい",
+   "m": "introduction"
+  },
+  {
+   "w": "照明",
+   "r": "しょうめい",
+   "m": "lighting"
+  },
+  {
+   "w": "主張",
+   "r": "しゅちょう",
+   "m": "claim, insistence"
+  },
+  {
+   "w": "手帳",
+   "r": "てちょう",
+   "m": "pocket notebook"
+  },
+  {
+   "w": "管理",
+   "r": "かんり",
+   "m": "management"
+  },
+  {
+   "w": "図書館",
+   "r": "としょかん",
+   "m": "library"
+  },
+  {
+   "w": "質問",
+   "r": "しつもん",
+   "m": "question"
+  },
+  {
+   "w": "新聞",
+   "r": "しんぶん",
+   "m": "newspaper"
+  },
+  {
+   "w": "黒板",
+   "r": "こくばん",
+   "m": "blackboard"
+  },
+  {
+   "w": "出版",
+   "r": "しゅっぱん",
+   "m": "publishing"
+  },
+  {
+   "w": "夕飯",
+   "r": "ゆうはん",
+   "m": "dinner"
+  },
+  {
+   "w": "販売",
+   "r": "はんばい",
+   "m": "sales"
+  },
+  {
+   "w": "返事",
+   "r": "へんじ",
+   "m": "reply"
+  },
+  {
+   "w": "判断",
+   "r": "はんだん",
+   "m": "judgment"
+  },
+  {
+   "w": "宿泊",
+   "r": "しゅくはく",
+   "m": "lodging, staying over"
+  },
+  {
+   "w": "拍手",
+   "r": "はくしゅ",
+   "m": "applause"
+  },
+  {
+   "w": "迫力",
+   "r": "はくりょく",
+   "m": "force, intensity"
+  },
+  {
+   "w": "青銅",
+   "r": "せいどう",
+   "m": "bronze"
+  },
+  {
+   "w": "洞窟",
+   "r": "どうくつ",
+   "m": "cave"
+  },
+  {
+   "w": "封筒",
+   "r": "ふうとう",
+   "m": "envelope"
+  },
+  {
+   "w": "仲間",
+   "r": "なかま",
+   "m": "companions, friends"
+  },
+  {
+   "w": "忠実",
+   "r": "ちゅうじつ",
+   "m": "faithful"
+  },
+  {
+   "w": "住所",
+   "r": "じゅうしょ",
+   "m": "address"
+  },
+  {
+   "w": "注意",
+   "r": "ちゅうい",
+   "m": "caution"
+  },
+  {
+   "w": "電柱",
+   "r": "でんちゅう",
+   "m": "utility pole"
+  },
+  {
+   "w": "駐車",
+   "r": "ちゅうしゃ",
+   "m": "parking"
+  },
+  {
+   "w": "神社",
+   "r": "じんじゃ",
+   "m": "shrine"
+  },
+  {
+   "w": "慎重",
+   "r": "しんちょう",
+   "m": "careful"
+  },
+  {
+   "w": "会議",
+   "r": "かいぎ",
+   "m": "meeting"
+  },
+  {
+   "w": "犠牲",
+   "r": "ぎせい",
+   "m": "sacrifice"
+  },
+  {
+   "w": "描写",
+   "r": "びょうしゃ",
+   "m": "depiction"
+  },
+  {
+   "w": "冷静",
+   "r": "れいせい",
+   "m": "calm"
+  },
+  {
+   "w": "年齢",
+   "r": "ねんれい",
+   "m": "age"
+  },
+  {
+   "w": "要領",
+   "r": "ようりょう",
+   "m": "knack, gist"
+  },
+  {
+   "w": "理由",
+   "r": "りゆう",
+   "m": "reason"
+  },
+  {
+   "w": "裏口",
+   "r": "うらぐち",
+   "m": "back door"
+  },
+  {
+   "w": "強烈",
+   "r": "きょうれつ",
+   "m": "intense"
+  },
+  {
+   "w": "分裂",
+   "r": "ぶんれつ",
+   "m": "split"
+  },
+  {
+   "w": "例外",
+   "r": "れいがい",
+   "m": "exception"
+  },
+  {
+   "w": "車輪",
+   "r": "しゃりん",
+   "m": "wheel"
+  },
+  {
+   "w": "理論",
+   "r": "りろん",
+   "m": "theory"
+  },
+  {
+   "w": "高級",
+   "r": "こうきゅう",
+   "m": "high-class"
+  },
+  {
+   "w": "呼吸",
+   "r": "こきゅう",
+   "m": "breathing"
+  },
+  {
+   "w": "地球",
+   "r": "ちきゅう",
+   "m": "the Earth"
+  },
+  {
+   "w": "救急車",
+   "r": "きゅうきゅうしゃ",
+   "m": "ambulance"
+  },
+  {
+   "w": "野菜",
+   "r": "やさい",
+   "m": "vegetables"
+  },
+  {
+   "w": "材料",
+   "r": "ざいりょう",
+   "m": "ingredients, materials"
+  },
+  {
+   "w": "財布",
+   "r": "さいふ",
+   "m": "wallet"
+  },
+  {
+   "w": "歌詞",
+   "r": "かし",
+   "m": "lyrics"
+  },
+  {
+   "w": "飼育",
+   "r": "しいく",
+   "m": "raising animals"
+  },
+  {
+   "w": "姿勢",
+   "r": "しせい",
+   "m": "posture, attitude"
+  },
+  {
+   "w": "資料",
+   "r": "しりょう",
+   "m": "materials, data"
+  },
+  {
+   "w": "政府",
+   "r": "せいふ",
+   "m": "government"
+  },
+  {
+   "w": "記号",
+   "r": "きごう",
+   "m": "symbol"
+  },
+  {
+   "w": "回復",
+   "r": "かいふく",
+   "m": "recovery"
+  },
+  {
+   "w": "複雑",
+   "r": "ふくざつ",
+   "m": "complicated"
+  },
+  {
+   "w": "幸福",
+   "r": "こうふく",
+   "m": "happiness"
+  },
+  {
+   "w": "副作用",
+   "r": "ふくさよう",
+   "m": "side effect"
+  },
+  {
+   "w": "構造",
+   "r": "こうぞう",
+   "m": "structure"
+  },
+  {
+   "w": "講義",
+   "r": "こうぎ",
+   "m": "lecture"
+  },
+  {
+   "w": "購入",
+   "r": "こうにゅう",
+   "m": "purchase"
+  },
+  {
+   "w": "検査",
+   "r": "けんさ",
+   "m": "inspection, test"
+  },
+  {
+   "w": "危険",
+   "r": "きけん",
+   "m": "danger"
+  },
+  {
+   "w": "経験",
+   "r": "けいけん",
+   "m": "experience"
+  },
+  {
+   "w": "健康",
+   "r": "けんこう",
+   "m": "health"
+  },
+  {
+   "w": "機嫌",
+   "r": "きげん",
+   "m": "mood"
+  },
+  {
+   "w": "家庭",
+   "r": "かてい",
+   "m": "household"
+  },
+  {
+   "w": "目標",
+   "r": "もくひょう",
+   "m": "goal"
+  },
+  {
+   "w": "適当",
+   "r": "てきとう",
+   "m": "suitable; half-hearted"
+  },
+  {
+   "w": "素敵",
+   "r": "すてき",
+   "m": "lovely"
+  },
+  {
+   "w": "測定",
+   "r": "そくてい",
+   "m": "measurement"
+  },
+  {
+   "w": "担当",
+   "r": "たんとう",
+   "m": "in charge of"
+  },
+  {
+   "w": "大胆",
+   "r": "だいたん",
+   "m": "bold"
+  },
+  {
+   "w": "朝刊",
+   "r": "ちょうかん",
+   "m": "morning paper"
+  },
+  {
+   "w": "幹部",
+   "r": "かんぶ",
+   "m": "executives"
+  },
+  {
+   "w": "海岸",
+   "r": "かいがん",
+   "m": "coast"
+  },
+  {
+   "w": "交換",
+   "r": "こうかん",
+   "m": "exchange"
+  },
+  {
+   "w": "日記",
+   "r": "にっき",
+   "m": "diary"
+  },
+  {
+   "w": "世紀",
+   "r": "せいき",
+   "m": "century"
+  },
+  {
+   "w": "起床",
+   "r": "きしょう",
+   "m": "getting up"
+  },
+  {
+   "w": "寄付",
+   "r": "きふ",
+   "m": "donation"
+  },
+  {
+   "w": "期待",
+   "r": "きたい",
+   "m": "expectation"
+  },
+  {
+   "w": "国旗",
+   "r": "こっき",
+   "m": "national flag"
+  },
+  {
+   "w": "将棋",
+   "r": "しょうぎ",
+   "m": "shogi"
+  },
+  {
+   "w": "基本",
+   "r": "きほん",
+   "m": "basics"
+  },
+  {
+   "w": "拒否",
+   "r": "きょひ",
+   "m": "refusal"
+  },
+  {
+   "w": "距離",
+   "r": "きょり",
+   "m": "distance"
+  },
+  {
+   "w": "環境",
+   "r": "かんきょう",
+   "m": "environment"
+  },
+  {
+   "w": "天候",
+   "r": "てんこう",
+   "m": "weather"
+  },
+  {
+   "w": "公園",
+   "r": "こうえん",
+   "m": "park"
+  },
+  {
+   "w": "水泳",
+   "r": "すいえい",
+   "m": "swimming"
+  },
+  {
+   "w": "提案",
+   "r": "ていあん",
+   "m": "proposal"
+  },
+  {
+   "w": "違反",
+   "r": "いはん",
+   "m": "violation"
+  },
+  {
+   "w": "偉大",
+   "r": "いだい",
+   "m": "great"
+  },
+  {
+   "w": "防衛",
+   "r": "ぼうえい",
+   "m": "defence"
+  },
+  {
+   "w": "作品",
+   "r": "さくひん",
+   "m": "a work (art)"
+  },
+  {
+   "w": "昨年",
+   "r": "さくねん",
+   "m": "last year"
+  },
+  {
+   "w": "教授",
+   "r": "きょうじゅ",
+   "m": "professor"
+  },
+  {
+   "w": "腰痛",
+   "r": "ようつう",
+   "m": "back pain"
+  },
+  {
+   "w": "想像",
+   "r": "そうぞう",
+   "m": "imagination"
+  },
+  {
+   "w": "残酷",
+   "r": "ざんこく",
+   "m": "cruel"
+  },
+  {
+   "w": "関係",
+   "r": "かんけい",
+   "m": "relationship"
+  },
+  {
+   "w": "意味",
+   "r": "いみ",
+   "m": "meaning"
+  },
+  {
+   "w": "魅力",
+   "r": "みりょく",
+   "m": "charm"
+  },
+  {
+   "w": "姉妹",
+   "r": "しまい",
+   "m": "sisters"
+  },
+  {
+   "w": "我慢",
+   "r": "がまん",
+   "m": "putting up with it"
+  },
+  {
+   "w": "漫画",
+   "r": "まんが",
+   "m": "manga"
+  },
+  {
+   "w": "噴水",
+   "r": "ふんすい",
+   "m": "fountain"
+  },
+  {
+   "w": "壁紙",
+   "r": "かべがみ",
+   "m": "wallpaper"
+  },
+  {
+   "w": "回避",
+   "r": "かいひ",
+   "m": "avoidance"
+  },
+  {
+   "w": "理想",
+   "r": "りそう",
+   "m": "ideal"
+  },
+  {
+   "w": "創造",
+   "r": "そうぞう",
+   "m": "creation"
+  },
+  {
+   "w": "成績",
+   "r": "せいせき",
+   "m": "grades, results"
+  },
+  {
+   "w": "特殊",
+   "r": "とくしゅ",
+   "m": "special, unusual"
+  },
+  {
+   "w": "冷凍",
+   "r": "れいとう",
+   "m": "freezing"
+  },
+  {
+   "w": "時代",
+   "r": "じだい",
+   "m": "era"
+  },
+  {
+   "w": "手袋",
+   "r": "てぶくろ",
+   "m": "gloves"
+  },
+  {
+   "w": "直線",
+   "r": "ちょくせん",
+   "m": "straight line"
+  },
+  {
+   "w": "残念",
+   "r": "ざんねん",
+   "m": "too bad"
+  },
+  {
+   "w": "資源",
+   "r": "しげん",
+   "m": "resources"
+  },
+  {
+   "w": "願望",
+   "r": "がんぼう",
+   "m": "wish, desire"
+  },
+  {
+   "w": "頑固",
+   "r": "がんこ",
+   "m": "stubborn"
+  },
+  {
+   "w": "完成",
+   "r": "かんせい",
+   "m": "completion"
+  },
+  {
+   "w": "病院",
+   "r": "びょういん",
+   "m": "hospital"
+  },
+  {
+   "w": "増加",
+   "r": "ぞうか",
+   "m": "increase"
+  },
+  {
+   "w": "提供",
+   "r": "ていきょう",
+   "m": "offer, provision"
+  },
+  {
+   "w": "警察",
+   "r": "けいさつ",
+   "m": "police"
+  },
+  {
+   "w": "経済",
+   "r": "けいざい",
+   "m": "economy"
+  },
+  {
+   "w": "半径",
+   "r": "はんけい",
+   "m": "radius"
+  },
+  {
+   "w": "景色",
+   "r": "けしき",
+   "m": "scenery"
+  },
+  {
+   "w": "影響",
+   "r": "えいきょう",
+   "m": "influence"
+  },
+  {
+   "w": "結婚",
+   "r": "けっこん",
+   "m": "marriage"
+  },
+  {
+   "w": "記録",
+   "r": "きろく",
+   "m": "record"
+  },
+  {
+   "w": "緑茶",
+   "r": "りょくちゃ",
+   "m": "green tea"
+  },
+  {
+   "w": "鉄棒",
+   "r": "てつぼう",
+   "m": "horizontal bar"
+  },
+  {
+   "w": "群衆",
+   "r": "ぐんしゅう",
+   "m": "crowd"
+  },
+  {
+   "w": "希望",
+   "r": "きぼう",
+   "m": "hope"
+  },
+  {
+   "w": "価格",
+   "r": "かかく",
+   "m": "price"
+  },
+  {
+   "w": "内閣",
+   "r": "ないかく",
+   "m": "cabinet (government)"
+  },
+  {
+   "w": "乗客",
+   "r": "じょうきゃく",
+   "m": "passenger"
+  },
+  {
+   "w": "金額",
+   "r": "きんがく",
+   "m": "amount of money"
+  },
+  {
+   "w": "連絡",
+   "r": "れんらく",
+   "m": "contact"
+  },
+  {
+   "w": "省略",
+   "r": "しょうりゃく",
+   "m": "omission"
+  },
+  {
+   "w": "道路",
+   "r": "どうろ",
+   "m": "road"
+  },
+  {
+   "w": "疲労",
+   "r": "ひろう",
+   "m": "fatigue"
+  },
+  {
+   "w": "電波",
+   "r": "でんぱ",
+   "m": "radio wave, signal"
+  },
+  {
+   "w": "破壊",
+   "r": "はかい",
+   "m": "destruction"
+  },
+  {
+   "w": "悲劇",
+   "r": "ひげき",
+   "m": "tragedy"
+  },
+  {
+   "w": "俳優",
+   "r": "はいゆう",
+   "m": "actor"
+  },
+  {
+   "w": "先輩",
+   "r": "せんぱい",
+   "m": "senior (at school, work)"
+  },
+  {
+   "w": "犯罪",
+   "r": "はんざい",
+   "m": "crime"
+  },
+  {
+   "w": "挑戦",
+   "r": "ちょうせん",
+   "m": "challenge"
+  },
+  {
+   "w": "逃走",
+   "r": "とうそう",
+   "m": "escape"
+  },
+  {
+   "w": "週末",
+   "r": "しゅうまつ",
+   "m": "weekend"
+  },
+  {
+   "w": "調子",
+   "r": "ちょうし",
+   "m": "condition, shape"
+  },
+  {
+   "w": "彫刻",
+   "r": "ちょうこく",
+   "m": "sculpture"
+  },
+  {
+   "w": "雰囲気",
+   "r": "ふんいき",
+   "m": "atmosphere"
+  },
+  {
+   "w": "貧乏",
+   "r": "びんぼう",
+   "m": "poor"
+  },
+  {
+   "w": "砂漠",
+   "r": "さばく",
+   "m": "desert"
+  },
+  {
+   "w": "模様",
+   "r": "もよう",
+   "m": "pattern"
+  },
+  {
+   "w": "募集",
+   "r": "ぼしゅう",
+   "m": "recruiting"
+  },
+  {
+   "w": "墓地",
+   "r": "ぼち",
+   "m": "cemetery"
+  },
+  {
+   "w": "朗読",
+   "r": "ろうどく",
+   "m": "reading aloud"
+  },
+  {
+   "w": "映画",
+   "r": "えいが",
+   "m": "movie"
+  },
+  {
+   "w": "英語",
+   "r": "えいご",
+   "m": "English"
+  },
+  {
+   "w": "記憶",
+   "r": "きおく",
+   "m": "memory"
+  },
+  {
+   "w": "勉強",
+   "r": "べんきょう",
+   "m": "study"
+  },
+  {
+   "w": "今晩",
+   "r": "こんばん",
+   "m": "tonight"
+  },
+  {
+   "w": "秘密",
+   "r": "ひみつ",
+   "m": "secret"
+  },
+  {
+   "w": "植物",
+   "r": "しょくぶつ",
+   "m": "plant"
+  },
+  {
+   "w": "価値",
+   "r": "かち",
+   "m": "value"
+  },
+  {
+   "w": "位置",
+   "r": "いち",
+   "m": "position"
+  },
+  {
+   "w": "地下鉄",
+   "r": "ちかてつ",
+   "m": "subway"
+  },
+  {
+   "w": "技術",
+   "r": "ぎじゅつ",
+   "m": "technology, skill"
+  },
+  {
+   "w": "署名",
+   "r": "しょめい",
+   "m": "signature"
+  },
+  {
+   "w": "著者",
+   "r": "ちょしゃ",
+   "m": "author"
+  },
+  {
+   "w": "都市",
+   "r": "とし",
+   "m": "city"
+  },
+  {
+   "w": "賞品",
+   "r": "しょうひん",
+   "m": "prize"
+  },
+  {
+   "w": "非常",
+   "r": "ひじょう",
+   "m": "emergency; extremely"
+  },
+  {
+   "w": "食堂",
+   "r": "しょくどう",
+   "m": "cafeteria"
+  },
+  {
+   "w": "政党",
+   "r": "せいとう",
+   "m": "political party"
+  },
+  {
+   "w": "洋服",
+   "r": "ようふく",
+   "m": "clothes"
+  },
+  {
+   "w": "栄養",
+   "r": "えいよう",
+   "m": "nutrition"
+  },
+  {
+   "w": "詳細",
+   "r": "しょうさい",
+   "m": "details"
+  },
+  {
+   "w": "補助",
+   "r": "ほじょ",
+   "m": "assistance"
+  },
+  {
+   "w": "逮捕",
+   "r": "たいほ",
+   "m": "arrest"
+  },
+  {
+   "w": "店舗",
+   "r": "てんぽ",
+   "m": "store"
+  },
+  {
+   "w": "博物館",
+   "r": "はくぶつかん",
+   "m": "museum"
+  },
+  {
+   "w": "開始",
+   "r": "かいし",
+   "m": "start"
+  },
+  {
+   "w": "頂上",
+   "r": "ちょうじょう",
+   "m": "summit"
+  },
+  {
+   "w": "官庁",
+   "r": "かんちょう",
+   "m": "government office"
+  },
+  {
+   "w": "訂正",
+   "r": "ていせい",
+   "m": "correction"
+  },
+  {
+   "w": "電灯",
+   "r": "でんとう",
+   "m": "electric light"
+  },
+  {
+   "w": "運転",
+   "r": "うんてん",
+   "m": "driving"
+  },
+  {
+   "w": "発揮",
+   "r": "はっき",
+   "m": "showing (ability)"
+  },
+  {
+   "w": "問題",
+   "r": "もんだい",
+   "m": "problem"
+  },
+  {
+   "w": "掲示板",
+   "r": "けいじばん",
+   "m": "bulletin board"
+  },
+  {
+   "w": "伝統",
+   "r": "でんとう",
+   "m": "tradition"
+  },
+  {
+   "w": "暗号",
+   "r": "あんごう",
+   "m": "code, cipher"
+  },
+  {
+   "w": "根本",
+   "r": "こんぽん",
+   "m": "root, foundation"
+  },
+  {
+   "w": "眼科",
+   "r": "がんか",
+   "m": "eye doctor"
+  },
+  {
+   "w": "限界",
+   "r": "げんかい",
+   "m": "limit"
+  },
+  {
+   "w": "返済",
+   "r": "へんさい",
+   "m": "repayment"
+  },
+  {
+   "w": "作戦",
+   "r": "さくせん",
+   "m": "strategy"
+  },
+  {
+   "w": "冗談",
+   "r": "じょうだん",
+   "m": "joke"
+  },
+  {
+   "w": "予約",
+   "r": "よやく",
+   "m": "reservation"
+  },
+  {
+   "w": "順序",
+   "r": "じゅんじょ",
+   "m": "order, sequence"
+  },
+  {
+   "w": "野球",
+   "r": "やきゅう",
+   "m": "baseball"
+  },
+  {
+   "w": "掃除",
+   "r": "そうじ",
+   "m": "cleaning"
+  },
+  {
+   "w": "途中",
+   "r": "とちゅう",
+   "m": "on the way"
+  },
+  {
+   "w": "冷淡",
+   "r": "れいたん",
+   "m": "cold-hearted"
+  },
+  {
+   "w": "相談",
+   "r": "そうだん",
+   "m": "consultation, talking it over"
   }
  ]
 }

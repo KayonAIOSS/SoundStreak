@@ -1,6 +1,13 @@
 package com.kayo.soundstreak
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -12,6 +19,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -290,6 +298,7 @@ class KanjiQuizState {
     var picked by mutableStateOf<String?>(null)
     var right by mutableIntStateOf(0)
     var total by mutableIntStateOf(0)
+    var showParts by mutableStateOf(false)
 }
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -298,9 +307,11 @@ fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit, st: 
     fun next() {
         st.question = makeQuestion(data, got, st.onlyGot, st.noBranch, st.question?.member)
         st.picked = null
+        st.showParts = false
     }
     if (st.question == null) next()
 
+    Box(Modifier.fillMaxSize()) {
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -317,8 +328,9 @@ fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit, st: 
             Para("Nothing to ask with these settings.", Muted)
             return@Column
         }
-        Text(q.member.kanji, color = Ink, fontSize = 120.sp, modifier = Modifier.clickable { lookUp(q.member.kanji) })
+        Text(q.member.kanji, color = Ink, fontSize = 120.sp, modifier = Modifier.clickable { st.showParts = true })
         Para("means \"${q.member.meaning}\". Which part gives the sound?", Muted, 15)
+        Text("Tap the kanji to see its parts", color = Muted, fontSize = 12.sp)
 
         FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
             verticalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
@@ -364,6 +376,52 @@ fun QuizScreen(data: KanjiData, got: Set<String>, lookUp: (String) -> Unit, st: 
         ) { Text("Next →", fontSize = 16.sp) }
         Spacer(Modifier.height(8.dp))
     }
+    st.question?.let { q -> PartsDrawer(st.showParts, q.member, { st.showParts = false }, lookUp) }
+    }
+}
+
+/**
+ * Slides in from the left and names each part of a kanji. It deliberately doesn't say which part
+ * gives the sound and which the meaning: working that out is the quiz.
+ */
+@Composable
+private fun PartsDrawer(open: Boolean, m: Member, close: () -> Unit, lookUp: (String) -> Unit) {
+    AnimatedVisibility(open, enter = fadeIn(), exit = fadeOut()) {
+        Box(
+            Modifier.fillMaxSize().background(Black.copy(alpha = 0.6f))
+                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { close() },
+        )
+    }
+    AnimatedVisibility(open, enter = slideInHorizontally { -it }, exit = slideOutHorizontally { -it }) {
+        Surface(
+            modifier = Modifier.fillMaxHeight().fillMaxWidth(0.72f)
+                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {},
+            color = Card,
+            border = BorderStroke(1.dp, Line),
+            shape = RoundedCornerShape(topEnd = 18.dp, bottomEnd = 18.dp),
+        ) {
+            Column(
+                Modifier.verticalScroll(rememberScrollState()).padding(20.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                Text(m.kanji, color = Ink, fontSize = 64.sp)
+                Text("Parts", color = Accent, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
+                if (m.parts.isEmpty()) Para("No breakdown for this one.", Muted, 14)
+                m.parts.forEach { p ->
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(p.glyph, color = Ink, fontSize = 36.sp, modifier = Modifier.widthIn(min = 52.dp))
+                        Spacer(Modifier.width(10.dp))
+                        Text(p.name, color = Muted, fontSize = 15.sp)
+                    }
+                }
+                Spacer(Modifier.height(4.dp))
+                OutlinedButton(onClick = { lookUp(m.kanji) }, border = BorderStroke(1.dp, Line)) {
+                    Text("Look up in Jisho", color = Accent)
+                }
+                OutlinedButton(onClick = close, border = BorderStroke(1.dp, Line)) { Text("Close", color = Muted) }
+            }
+        }
+    }
 }
 
 // ---------------------------------------------------------------- Meaning parts
@@ -388,6 +446,52 @@ fun PartsScreen(data: KanjiData, lookUp: (String) -> Unit) {
                 Text(p.glyph, color = Ink, fontSize = 24.sp, modifier = Modifier.widthIn(min = 40.dp))
                 Spacer(Modifier.width(8.dp))
                 Text(p.meaning, color = Muted, fontSize = 14.sp)
+            }
+        }
+    }
+}
+
+// ---------------------------------------------------------------- Words
+
+/** Kanji working together: common words built from the kanji in the families. Tap one for Jisho. */
+@Composable
+fun WordsScreen(data: KanjiData, lookUp: (String) -> Unit) {
+    var query by rememberSaveable { mutableStateOf("") }
+    val q = query.trim().lowercase()
+    val shown = if (q.isEmpty()) data.compounds
+        else data.compounds.filter { (it.word + it.reading + it.meaning).lowercase().contains(q) }
+    LazyVerticalGrid(
+        columns = GridCells.Adaptive(160.dp),
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(16.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        item(span = { GridItemSpan(maxLineSpan) }) {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Para("Kanji in pairs. Inside a word like these, kanji mostly use their sound reading, so the families help here. Tap a word for Jisho.", Muted, 14)
+                OutlinedTextField(
+                    value = query,
+                    onValueChange = { query = it },
+                    placeholder = { Text("Search word, reading or meaning", color = Muted) },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = OutlinedTextFieldDefaults.colors(
+                        focusedBorderColor = Accent, unfocusedBorderColor = Line, cursorColor = Accent,
+                        focusedTextColor = Ink, unfocusedTextColor = Ink,
+                    ),
+                )
+                Text("${shown.size} words", color = Muted, fontSize = 13.sp)
+            }
+        }
+        items(shown) { c ->
+            Column(
+                Modifier.border(1.dp, Line, RoundedCornerShape(10.dp)).clickable { lookUp(c.word) }
+                    .padding(horizontal = 12.dp, vertical = 8.dp).fillMaxWidth(),
+            ) {
+                Text(c.word, color = Ink, fontSize = 24.sp)
+                Text(c.reading, color = Accent, fontSize = 14.sp)
+                Text(c.meaning, color = Muted, fontSize = 13.sp)
             }
         }
     }

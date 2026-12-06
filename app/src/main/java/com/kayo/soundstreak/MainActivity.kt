@@ -59,10 +59,14 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+// New keys (2026-12-06): every mark starts empty again, so nothing comes from outside the app.
+private const val KNOWN_VERBS = "knownVerbForms2"
+private const val KNOWN_ADJS = "knownAdjForms2"
+
 private class Tab(val glyph: String, val label: String)
 
 private enum class Section(val glyph: String, val title: String, val tabs: List<Tab>) {
-    KANJI("漢", "Kanji", listOf(Tab("則", "The rule"), Tab("族", "Families"), Tab("問", "Guess"), Tab("部", "Meaning"))),
+    KANJI("漢", "Kanji", listOf(Tab("則", "The rule"), Tab("族", "Families"), Tab("問", "Guess"), Tab("部", "Meaning"), Tab("語", "Words"))),
     VERBS("動", "Verbs", listOf(Tab("段", "Stems"), Tab("て", "て / た"), Tab("表", "Forms"), Tab("作", "Build"))),
     ADJECTIVES("形", "Adjectives", listOf(Tab("則", "The rule"), Tab("表", "Forms"), Tab("作", "Build"))),
     KANA("あ", "Kana", listOf(Tab("あ", "Hiragana"), Tab("ア", "Katakana"))),
@@ -91,23 +95,24 @@ private fun App(data: KanjiData) {
     val verbQuiz = remember { VerbQuizState() }
     val adjQuiz = remember { AdjQuizState() }
 
-    // Which verb and adjective forms are marked "know it". Build only asks about these.
+    // Which verb and adjective forms are marked "know it", set only from the app's own controls.
+    // Everything starts unmarked, as if from scratch.
     val prefs = remember { Prefs(context) }
     var knownVerbs by remember {
-        mutableStateOf(prefs.names("knownVerbForms", DEFAULT_KNOWN_VERB_FORMS.map { it.name }.toSet())
+        mutableStateOf(prefs.names(KNOWN_VERBS, emptySet())
             .mapNotNull { n -> Form.entries.firstOrNull { it.name == n } }.toSet())
     }
     var knownAdjs by remember {
-        mutableStateOf(prefs.names("knownAdjForms", emptySet())
+        mutableStateOf(prefs.names(KNOWN_ADJS, emptySet())
             .mapNotNull { n -> AForm.entries.firstOrNull { it.name == n } }.toSet())
     }
     val toggleVerb: (Form) -> Unit = { f ->
         knownVerbs = if (f in knownVerbs) knownVerbs - f else knownVerbs + f
-        prefs.save("knownVerbForms", knownVerbs.map { it.name }.toSet())
+        prefs.save(KNOWN_VERBS, knownVerbs.map { it.name }.toSet())
     }
     val toggleAdj: (AForm) -> Unit = { f ->
         knownAdjs = if (f in knownAdjs) knownAdjs - f else knownAdjs + f
-        prefs.save("knownAdjForms", knownAdjs.map { it.name }.toSet())
+        prefs.save(KNOWN_ADJS, knownAdjs.map { it.name }.toSet())
     }
 
     val drawer = rememberDrawerState(DrawerValue.Closed)
@@ -177,7 +182,8 @@ private fun App(data: KanjiData) {
                             0 -> RuleScreen()
                             1 -> FamiliesScreen(data, got, toggle, lookUp)
                             2 -> QuizScreen(data, got, lookUp, kanjiQuiz)
-                            else -> PartsScreen(data, lookUp)
+                            3 -> PartsScreen(data, lookUp)
+                            else -> WordsScreen(data, lookUp)
                         }
                         Section.VERBS -> when (tab) {
                             0 -> StemsScreen()

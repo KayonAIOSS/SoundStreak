@@ -97,7 +97,7 @@ private fun App(data: KanjiData) {
 
     // Which verb and adjective forms are marked "know it", set only from the app's own controls.
     // Everything starts unmarked, as if from scratch.
-    val prefs = remember { Prefs(context) }
+    val prefs = remember { Prefs(context).also { it.mergeOld("knownAdjForms", KNOWN_ADJS) } }
     var knownVerbs by remember {
         mutableStateOf(prefs.names(KNOWN_VERBS, emptySet())
             .mapNotNull { n -> Form.entries.firstOrNull { it.name == n } }.toSet())

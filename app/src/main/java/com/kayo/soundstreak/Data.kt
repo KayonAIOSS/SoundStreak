@@ -82,15 +82,30 @@ class KanjiData(val families: List<Family>, val meaningParts: List<MeaningPart>,
 /** Which families are marked "got it". Kept on the phone only. */
 class GotStore(context: Context) {
     private val prefs = context.getSharedPreferences("soundstreak", Context.MODE_PRIVATE)
-    fun load(): Set<String> = prefs.getStringSet(KEY, emptySet())!!.toSet()
+    fun load(): Set<String> {
+        mergeOld(prefs, "got", KEY)
+        return prefs.getStringSet(KEY, emptySet())!!.toSet()
+    }
     fun save(got: Set<String>) = prefs.edit().putStringSet(KEY, got.toSet()).apply()
-    // A new key (2026-12-06) so marks start empty again; the old "got" set is no longer read.
     private companion object { const val KEY = "got2" }
+}
+
+/**
+ * Brings marks made under an old key into its replacement, once. The "got" families and
+ * "knownAdjForms" marks were only ever set by taps in the app, so they come back; a 2026-12-06
+ * update had moved them to new keys and hid them.
+ */
+fun mergeOld(prefs: android.content.SharedPreferences, old: String, new: String) {
+    val flag = "merged:$old"
+    if (prefs.getBoolean(flag, false)) return
+    val merged = prefs.getStringSet(new, emptySet())!! + prefs.getStringSet(old, emptySet())!!
+    prefs.edit().putStringSet(new, merged.toSet()).putBoolean(flag, true).commit()
 }
 
 /** Small string-set settings kept on the phone. */
 class Prefs(context: Context) {
     private val prefs = context.getSharedPreferences("soundstreak", Context.MODE_PRIVATE)
     fun names(key: String, default: Set<String>): Set<String> = prefs.getStringSet(key, null)?.toSet() ?: default
+    fun mergeOld(old: String, new: String) = mergeOld(prefs, old, new)
     fun save(key: String, names: Set<String>) = prefs.edit().putStringSet(key, names.toSet()).apply()
 }

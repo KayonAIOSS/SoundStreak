@@ -70,6 +70,7 @@ private enum class Section(val glyph: String, val title: String, val tabs: List<
     VERBS("動", "Verbs", listOf(Tab("段", "Stems"), Tab("て", "て / た"), Tab("表", "Forms"), Tab("作", "Build"))),
     ADJECTIVES("形", "Adjectives", listOf(Tab("則", "The rule"), Tab("表", "Forms"), Tab("作", "Build"))),
     KANA("あ", "Kana", listOf(Tab("あ", "Hiragana"), Tab("ア", "Katakana"))),
+    SONGS("歌", "Songs", listOf(Tab("歌", "Songs"))),
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -156,7 +157,7 @@ private fun App(data: KanjiData) {
                 )
             },
             bottomBar = {
-                NavigationBar(containerColor = Black) {
+                if (section.tabs.size > 1) NavigationBar(containerColor = Black) {
                     section.tabs.forEachIndexed { i, t ->
                         NavigationBarItem(
                             selected = tab == i,
@@ -197,6 +198,7 @@ private fun App(data: KanjiData) {
                             else -> AdjBuildScreen(adjQuiz, knownAdjs)
                         }
                         Section.KANA -> KanaScreen(katakana = tab == 1)
+                        Section.SONGS -> SongsScreen(lookUp)
                     }
                 }
             }

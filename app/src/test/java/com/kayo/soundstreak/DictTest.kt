@@ -46,4 +46,31 @@ class DictTest {
         assertNotNull(dict.lookup("カルテ"))
         assertNotNull(dict.lookup("ありがとう"))
     }
+
+    // Pasted lyrics. These are my own example lines, not lyrics.
+    private fun lyric(line: String) = dict.readLine(line).joinToString("") { t ->
+        if (t.note) "<${t.text}>" else t.ruby.joinToString("") { (x, r) -> if (r.isNullOrEmpty()) x else "$x($r)" }
+    }
+
+    @Test fun bracketReadingsGoOverTheKanji() {
+        assertEquals("本気(まじ)で行(い)く", lyric("本気(マジ)で行く"))
+        assertEquals("運命(さだめ)だよ", lyric("運命（さだめ）だよ"))
+        assertEquals("食(た)べた", lyric("食(た)べた"))
+        assertEquals("黎明(れいめい)の朝(あさ)", lyric("黎明(れいめい)の朝"))
+        val t = dict.readLine("本気(マジ)で").first()
+        assertEquals("本気", t.hit!!.base)
+        assertEquals("まじ", t.sung)
+    }
+
+    @Test fun singerTagsBecomeNotes() {
+        assertEquals("<【麻衣】>今日(きょう)は", lyric("【麻衣】今日は"))
+        assertEquals("<Mai:>今日(きょう)は", lyric("Mai: 今日は"))
+        assertEquals("<[Chorus]>", lyric("[Chorus]"))
+    }
+
+    @Test fun backingVocalsInBracketsAreStillWords() {
+        val ws = dict.readLine("(ずっと)待ってる").filter { it.hit != null }.map { it.hit!!.base }
+        assertEquals(listOf("ずっと", "待つ"), ws)
+        assert(dict.readLine("Hello world").none { it.hit != null })
+    }
 }

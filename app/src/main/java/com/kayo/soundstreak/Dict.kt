@@ -43,8 +43,11 @@ class Hit(val surface: String, val base: String, val steps: List<String>, val en
     val entry get() = entries.first()
 }
 
-/** One piece of a line: plain text, or a word with a reading over each kanji run. */
-class Token(val text: String, val hit: Hit?, val ruby: List<Pair<String, String?>>)
+/**
+ * One piece of a line: plain text, or a word with a reading over each kanji run.
+ * [sung] is a reading the lyrics gave in brackets, like 本気(マジ); [note] marks a tag like 【麻衣】 that isn't sung.
+ */
+class Token(val text: String, val hit: Hit?, val ruby: List<Pair<String, String?>>, val sung: String? = null, val note: Boolean = false)
 
 fun isKanji(c: Char) = c in '一'..'鿿' || c in '㐀'..'䶿' || c == '々' || c == 'ヶ'
 fun isKana(c: Char) = c in '぀'..'ヿ' || c == 'ー'
@@ -259,6 +262,73 @@ class Dict private constructor(private val entries: List<DictEntry>, private val
         return out.toList()
     }
 
+    /**
+     * Reads one line of pasted lyrics. On top of [tokenize]:
+     *  - a reading in brackets right after kanji, 本気(マジ) or 運命（さだめ）or 心《こころ》, goes over those kanji
+     *    and is dropped from the text, so lyrics sites' furigana and Kayo's own fixes both work;
+     *  - 【...】 and [...] (singer names, "Chorus") and a "Name:" at the start of the line become notes, not words.
+     */
+    fun readLine(line: String): List<Token> {
+        val out = mutableListOf<Token>()
+        val buf = StringBuilder()
+        val sung = mutableListOf<Triple<Int, Int, String>>() // start, end in buf, reading
+        fun flush() {
+            if (buf.isEmpty()) return
+            out += withSung(tokenize(buf.toString()), sung)
+            buf.clear(); sung.clear()
+        }
+        fun note(t: String) { flush(); out += Token(t, null, listOf(t to null), note = true) }
+        var i = 0
+        LABEL.find(line)?.let { note(it.groupValues[1]); i = it.range.last + 1 }
+        while (i < line.length) {
+            val c = line[i]
+            val close = READING[c] ?: NOTE[c]
+            val j = if (close != null) line.indexOf(close, i + 1) else -1
+            if (j > i) {
+                val inner = line.substring(i + 1, j)
+                var start = buf.length
+                while (start > 0 && isKanji(buf[start - 1])) start--
+                if (c in READING && inner.isNotEmpty() && inner.length <= 16 && inner.all(::isKana) && start < buf.length) {
+                    sung += Triple(start, buf.length, toHiragana(inner)); i = j + 1; continue
+                }
+                if (c in NOTE) { note(line.substring(i, j + 1)); i = j + 1; continue }
+            }
+            buf.append(c); i++
+        }
+        flush()
+        return out
+    }
+
+    /** Puts the bracket readings over the kanji they belong to, splitting a piece of text where needed. */
+    private fun withSung(tokens: List<Token>, sung: List<Triple<Int, Int, String>>): List<Token> {
+        if (sung.isEmpty()) return tokens
+        var pos = 0
+        return tokens.map { t ->
+            val tStart = pos
+            pos += t.text.length
+            val mine = sung.filter { it.first < pos && it.second > tStart }
+            if (mine.isEmpty()) return@map t
+            var p = tStart
+            val ruby = t.ruby.flatMap { (text, reading) ->
+                val ps = p
+                p += text.length
+                // Cut the piece wherever a bracket reading starts or ends inside it.
+                val cuts = (listOf(ps, p) + mine.flatMap { listOf(it.first, it.second) }.filter { it in ps + 1 until p }).distinct().sorted()
+                if (cuts.size == 2 && mine.none { it.first < p && it.second > ps }) return@flatMap listOf(text to reading)
+                cuts.zipWithNext().map { (a, b) ->
+                    val s = mine.firstOrNull { it.first <= a && it.second >= b }
+                    // The reading goes over the first piece it covers; later pieces it covers get none.
+                    text.substring(a - ps, b - ps) to when {
+                        s == null -> if (a == ps && b == p) reading else null
+                        a == s.first -> s.third
+                        else -> ""
+                    }
+                }
+            }
+            Token(t.text, t.hit, ruby, mine.joinToString("・") { it.third })
+        }
+    }
+
     /** Puts the reading over each kanji run: 食べた → 食(た)べた. */
     private fun ruby(hit: Hit): List<Pair<String, String?>> {
         val s = hit.surface
@@ -284,6 +354,10 @@ class Dict private constructor(private val entries: List<DictEntry>, private val
 
     companion object {
         private const val MAX_LEN = 12
+        private val READING = mapOf('(' to ')', '（' to '）', '《' to '》')
+        private val NOTE = mapOf('【' to '】', '[' to ']', '［' to '］', '〔' to '〕')
+        /** "麻衣:" or "Mai：" at the start of a line: who sings it. */
+        private val LABEL = Regex("""^\s*([^\s:：()（）]{1,12}[:：])\s*""")
 
         fun load(context: Context): Dict = context.assets.open("dict.tsv").bufferedReader().useLines { parse(it) }
 

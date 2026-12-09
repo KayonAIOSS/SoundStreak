@@ -161,6 +161,8 @@ private fun EditSong(song: Song?, onSave: (String, String) -> Unit, onDelete: ()
             modifier = Modifier.fillMaxWidth(), colors = colors)
         OutlinedTextField(text, { text = it }, label = { Text("Lyrics (paste here)") },
             modifier = Modifier.fillMaxWidth().heightIn(min = 260.dp), colors = colors)
+        Para("Pasting from a lyrics site works as is: readings in brackets after kanji, like 本気(マジ), go over the kanji, and singer tags like 【name】 or \"name:\" are dimmed. Rōmaji and English lines are dimmed too.", Muted, 13)
+        Para("To fix a wrong reading, type the sung one in brackets right after the kanji. To split two words the app joined, put a space between them.", Muted, 13)
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Button(onClick = { onSave(title.trim(), text.trimEnd()) }, enabled = text.isNotBlank()) { Text("Save") }
             OutlinedButton(onClick = onCancel, border = BorderStroke(1.dp, Line)) { Text("Cancel", color = Muted) }
@@ -174,10 +176,10 @@ private fun EditSong(song: Song?, onSave: (String, String) -> Unit, onDelete: ()
 private fun SongReader(song: Song, dict: Dict?, lookUp: (String) -> Unit, onBack: () -> Unit, onEdit: () -> Unit) {
     BackHandler(onBack = onBack)
     var furigana by rememberSaveable { mutableStateOf(true) }
-    var picked by remember { mutableStateOf<Hit?>(null) }
+    var picked by remember { mutableStateOf<Token?>(null) }
     val lines by produceState<List<List<Token>>?>(null, song.text, dict) {
         val d = dict ?: return@produceState
-        value = withContext(Dispatchers.Default) { song.text.lines().map { d.tokenize(it) } }
+        value = withContext(Dispatchers.Default) { song.text.lines().map { d.readLine(it) } }
     }
 
     Box(Modifier.fillMaxSize()) {
@@ -199,7 +201,7 @@ private fun SongReader(song: Song, dict: Dict?, lookUp: (String) -> Unit, onBack
             itemsIndexed(lines ?: emptyList()) { _, line ->
                 if (line.isEmpty() || line.all { it.text.isBlank() }) Spacer(Modifier.height(18.dp))
                 else FlowRow(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
-                    line.forEach { t -> TokenView(t, furigana, t.hit != null && t.hit === picked) { picked = t.hit } }
+                    line.forEach { t -> TokenView(t, furigana, t === picked) { picked = t } }
                 }
             }
         }
@@ -210,6 +212,8 @@ private fun SongReader(song: Song, dict: Dict?, lookUp: (String) -> Unit, onBack
 @Composable
 private fun TokenView(t: Token, furigana: Boolean, selected: Boolean, onTap: () -> Unit) {
     val hit = t.hit
+    // Notes (【麻衣】) and lines in rōmaji or English are dimmed: there's nothing to read there.
+    val dim = t.note || (hit == null && t.text.none { isKanji(it) || isKana(it) })
     val mod = if (hit == null) Modifier else Modifier
         .clickable(onClick = onTap)
         .background(if (selected) AccentDeep else Card, RoundedCornerShape(6.dp))
@@ -217,7 +221,7 @@ private fun TokenView(t: Token, furigana: Boolean, selected: Boolean, onTap: () 
         t.ruby.forEach { (text, ruby) ->
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 if (furigana) Text(ruby ?: "", color = Accent, fontSize = 11.sp, lineHeight = 13.sp)
-                Text(text, color = Ink, fontSize = 22.sp, lineHeight = 30.sp)
+                Text(text, color = if (dim) Muted else Ink, fontSize = if (t.note) 15.sp else 22.sp, lineHeight = 30.sp)
             }
         }
     }
@@ -226,10 +230,12 @@ private fun TokenView(t: Token, furigana: Boolean, selected: Boolean, onTap: () 
 
 /** Slides up from the bottom with a tapped word's reading, form and meanings. */
 @Composable
-private fun WordPanel(hit: Hit?, lookUp: (String) -> Unit, close: () -> Unit) {
-    var last by remember { mutableStateOf<Hit?>(null) }
-    if (hit != null) last = hit
-    val h = last
+private fun WordPanel(token: Token?, lookUp: (String) -> Unit, close: () -> Unit) {
+    val hit = token?.hit
+    var last by remember { mutableStateOf<Token?>(null) }
+    if (hit != null) last = token
+    val h = last?.hit
+    val sung = last?.sung
     AnimatedVisibility(hit != null, enter = fadeIn(), exit = fadeOut()) {
         Box(Modifier.fillMaxSize().clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { close() })
     }
@@ -251,6 +257,9 @@ private fun WordPanel(hit: Hit?, lookUp: (String) -> Unit, close: () -> Unit) {
                         Spacer(Modifier.width(12.dp))
                         val reading = h.entry.readingOf(h.base)
                         if (reading != h.base) Text(reading, color = Accent, fontSize = 18.sp)
+                    }
+                    if (sung != null && sung != toHiragana(h.entry.readingOf(h.base)).take(sung.length)) {
+                        Para("Sung as $sung here. The dictionary reading is ${h.entry.readingOf(h.base)}.", FitClose, 14)
                     }
                     if (h.steps.isNotEmpty()) {
                         Para("Dictionary form: ${h.base}", Ink, 15)

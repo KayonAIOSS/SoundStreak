@@ -33,6 +33,8 @@ class DictEntry(
     val types: Int,
     val usuallyKana: Boolean,
     val meaning: String,
+    /** JMdict part-of-speech tags kept by tools/build_dict.py: v5k, v1, adj-i, adj-na, vs... */
+    val tags: Set<String> = emptySet(),
 ) {
     fun readingOf(form: String): String = kanji.firstOrNull { it.first == form }?.second ?: kana.first()
     val headword: String get() = kanji.firstOrNull()?.first ?: kana.first()
@@ -329,6 +331,10 @@ class Dict private constructor(private val entries: List<DictEntry>, private val
         }
     }
 
+    /** Every entry whose spelling is exactly [form], in kanji or kana. */
+    fun entriesFor(form: String): List<DictEntry> =
+        (listOf(form, toHiragana(form)).distinct().flatMap { index[it]?.map { i -> entries[i] } ?: emptyList() }).distinct()
+
     /** Puts the reading over each kanji run: 食べた → 食(た)べた. */
     private fun ruby(hit: Hit): List<Pair<String, String?>> {
         val s = hit.surface
@@ -372,7 +378,7 @@ class Dict private constructor(private val entries: List<DictEntry>, private val
                     val kana = f[1].split('|')
                     val tags = if (f[2].isEmpty()) emptyList() else f[2].split(',')
                     val id = entries.size
-                    entries.add(DictEntry(kanji, kana, WT.of(tags), "uk" in tags, f.getOrElse(3) { "" }))
+                    entries.add(DictEntry(kanji, kana, WT.of(tags), "uk" in tags, f.getOrElse(3) { "" }, tags.toSet()))
                     for (k in kanji) index.getOrPut(k.first) { mutableListOf() }.add(id)
                     for (k in kana) {
                         index.getOrPut(k) { mutableListOf() }.add(id)

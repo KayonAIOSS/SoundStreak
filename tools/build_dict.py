@@ -13,7 +13,7 @@ import json
 import sys
 
 PARTICLES = set("はがをにへでともの")
-KEEP_POS = {"v1", "v1-s", "vk", "vs-i", "vs-s", "vz", "adj-i", "adj-ix", "v5aru", "v5k-s", "v5r-i", "v5u-s"}
+KEEP_POS = {"adj-na", "vs", "v1", "v1-s", "vk", "vs-i", "vs-s", "vz", "adj-i", "adj-ix", "v5aru", "v5k-s", "v5r-i", "v5u-s"}
 
 
 def pos_tags(entry):

@@ -12,6 +12,8 @@ data class Verb(
     val meaning: String,
     val type: VType,
     val note: String = "",
+    /** Conjugates like 行く (て-form って) whatever its spelling: いく, 逝く. */
+    val likeIku: Boolean = false,
 )
 
 /** A word written with kanji, plus its reading in kana. */
@@ -66,7 +68,7 @@ object Conj {
     fun godanTe(v: Verb): String = when (v.kanji.last()) {
         'う', 'つ', 'る' -> "って"
         'む', 'ぶ', 'ぬ' -> "んで"
-        'く' -> if (v.kanji == "行く") "って" else "いて"
+        'く' -> if (v.kanji == "行く" || v.likeIku) "って" else "いて"
         'ぐ' -> "いで"
         'す' -> "して"
         else -> error("not a godan ending")
@@ -157,7 +159,7 @@ object Conj {
         VType.ICHIDAN -> "ichidan: drop る, add て/た"
         VType.SURU -> "する → して / した"
         VType.KURU -> "来る → 来て（きて）/ 来た（きた）"
-        VType.GODAN -> if (v.kanji == "行く") "行く is the one exception: 行って / 行った" else when (v.kanji.last()) {
+        VType.GODAN -> if (v.kanji == "行く" || v.likeIku) "行く is the one exception: 行って / 行った" else when (v.kanji.last()) {
             'う', 'つ', 'る' -> "ends in う/つ/る → って / った"
             'む', 'ぶ', 'ぬ' -> "ends in む/ぶ/ぬ → んで / んだ"
             'く' -> "ends in く → いて / いた"

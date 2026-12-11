@@ -70,6 +70,7 @@ private enum class Section(val glyph: String, val title: String, val tabs: List<
     VERBS("動", "Verbs", listOf(Tab("段", "Stems"), Tab("て", "て / た"), Tab("表", "Forms"), Tab("作", "Build"))),
     ADJECTIVES("形", "Adjectives", listOf(Tab("則", "The rule"), Tab("表", "Forms"), Tab("作", "Build"))),
     KANA("あ", "Kana", listOf(Tab("あ", "Hiragana"), Tab("ア", "Katakana"))),
+    CONJUGATE("活", "Conjugate", listOf(Tab("活", "Conjugate"))),
     SONGS("歌", "Songs", listOf(Tab("歌", "Songs"))),
 }
 
@@ -86,6 +87,9 @@ private fun App(data: KanjiData) {
     val lookUp: (String) -> Unit = { k -> Jisho.open(context, k) }
 
     var section by rememberSaveable { mutableStateOf(Section.KANJI) }
+    // What's in the Conjugate box. Songs can fill it: "All forms" on a tapped word.
+    var conjQuery by rememberSaveable { mutableStateOf("") }
+    val conjugate: (String) -> Unit = { w -> conjQuery = w; section = Section.CONJUGATE }
     val tabOf = remember { mutableStateMapOf<Section, Int>() }
     val tab = tabOf[section] ?: 0
 
@@ -198,7 +202,8 @@ private fun App(data: KanjiData) {
                             else -> AdjBuildScreen(adjQuiz, knownAdjs)
                         }
                         Section.KANA -> KanaScreen(katakana = tab == 1)
-                        Section.SONGS -> SongsScreen(lookUp)
+                        Section.CONJUGATE -> ConjugateScreen(lookUp, conjQuery) { conjQuery = it }
+                        Section.SONGS -> SongsScreen(lookUp, conjugate)
                     }
                 }
             }

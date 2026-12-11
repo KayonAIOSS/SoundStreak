@@ -86,7 +86,7 @@ object Dicts {
 }
 
 @Composable
-fun SongsScreen(lookUp: (String) -> Unit) {
+fun SongsScreen(lookUp: (String) -> Unit, conjugate: (String) -> Unit) {
     val context = LocalContext.current
     val store = remember { SongStore(context) }
     val songs = remember { mutableStateListOf<Song>().apply { addAll(store.load()) } }
@@ -112,7 +112,7 @@ fun SongsScreen(lookUp: (String) -> Unit) {
             onDelete = { songs.removeAll { it.id == editing }; store.save(songs); editId = null; openId = null },
             onCancel = { editId = null },
         )
-        open != null -> SongReader(open, dict, lookUp, onBack = { openId = null }, onEdit = { editId = open.id })
+        open != null -> SongReader(open, dict, lookUp, conjugate, onBack = { openId = null }, onEdit = { editId = open.id })
         else -> SongList(songs, onOpen = { openId = it }, onAdd = { editId = 0L })
     }
 }
@@ -173,7 +173,7 @@ private fun EditSong(song: Song?, onSave: (String, String) -> Unit, onDelete: ()
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun SongReader(song: Song, dict: Dict?, lookUp: (String) -> Unit, onBack: () -> Unit, onEdit: () -> Unit) {
+private fun SongReader(song: Song, dict: Dict?, lookUp: (String) -> Unit, conjugate: (String) -> Unit, onBack: () -> Unit, onEdit: () -> Unit) {
     BackHandler(onBack = onBack)
     var furigana by rememberSaveable { mutableStateOf(true) }
     var picked by remember { mutableStateOf<Token?>(null) }
@@ -205,7 +205,7 @@ private fun SongReader(song: Song, dict: Dict?, lookUp: (String) -> Unit, onBack
                 }
             }
         }
-        WordPanel(picked, lookUp) { picked = null }
+        WordPanel(picked, lookUp, conjugate) { picked = null }
     }
 }
 
@@ -230,7 +230,7 @@ private fun TokenView(t: Token, furigana: Boolean, selected: Boolean, onTap: () 
 
 /** Slides up from the bottom with a tapped word's reading, form and meanings. */
 @Composable
-private fun WordPanel(token: Token?, lookUp: (String) -> Unit, close: () -> Unit) {
+private fun WordPanel(token: Token?, lookUp: (String) -> Unit, conjugate: (String) -> Unit, close: () -> Unit) {
     val hit = token?.hit
     var last by remember { mutableStateOf<Token?>(null) }
     if (hit != null) last = token
@@ -275,7 +275,8 @@ private fun WordPanel(token: Token?, lookUp: (String) -> Unit, close: () -> Unit
                         }
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        OutlinedButton(onClick = { lookUp(h.base) }, border = BorderStroke(1.dp, Line)) { Text("Look up in Jisho", color = Accent) }
+                        OutlinedButton(onClick = { conjugate(h.base) }, border = BorderStroke(1.dp, Line)) { Text("All forms", color = Accent) }
+                        OutlinedButton(onClick = { lookUp(h.base) }, border = BorderStroke(1.dp, Line)) { Text("Jisho", color = Accent) }
                         OutlinedButton(onClick = close, border = BorderStroke(1.dp, Line)) { Text("Close", color = Muted) }
                     }
                 }
